@@ -2,7 +2,7 @@
 
 ## Current scope
 
-Ros currently has 509 category entries in the creator's supplied count; the audited consolidated inventory has 479 lexical forms (477 single-word spellings and two phrases) and a documented foundation for:
+Ros currently has 509 category entries in the creator's supplied count; the audited consolidated inventory has 482 lexical forms (479 single-word spellings and three phrases) and a documented foundation for:
 - Sound inventory and syllable structure
 - Penultimate stress
 - SVO word order
