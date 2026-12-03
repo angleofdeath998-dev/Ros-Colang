@@ -1,6 +1,6 @@
 # Ros Colang Vocabulary
 
-This lexicon consolidates the 500 entries supplied in the initial 100-word list and the following 400-word expansion. Final renames and removals are applied in the relevant entries below.
+This lexicon consolidates approximately 509 current entries, reflecting five retired forms, four replacement forms, and ten additional entries. Category totals overlap where words are cross-listed.
 
 ## Pronouns and question words (10)
 
@@ -71,7 +71,7 @@ Plural personal pronouns: **min** (we), **tun** (you all), **lin** (they).
 | bo | open |
 | ro | close |
 | yu | use |
-| ayu | help |
+| guyo | help |
 | ne | need |
 | ga | like |
 | bin | begin |
@@ -82,7 +82,7 @@ Plural personal pronouns: **min** (we), **tun** (you all), **lin** (they).
 | peka | wait |
 | gama | call |
 | mubi | move |
-| sepo | stop |
+| tapu | stop |
 | toga | turn |
 | busa | push |
 | pulu | pull |
@@ -94,7 +94,7 @@ Plural personal pronouns: **min** (we), **tun** (you all), **lin** (they).
 | pida | lose |
 | wina | win |
 | tenta | try |
-| dewa | allow |
+| pemu | allow |
 | dika | tell |
 | habu | talk |
 | suku | listen |
@@ -145,7 +145,7 @@ Plural personal pronouns: **min** (we), **tun** (you all), **lin** (they).
 | bendi | sell |
 | bagi | share |
 | kiso | choose |
-| desa | decide |
+| fepo | decide |
 | tuwa | answer |
 | yoku | study |
 | kuta | count |
@@ -158,7 +158,7 @@ Plural personal pronouns: **min** (we), **tun** (you all), **lin** (they).
 | nusi | smell |
 | peso | taste |
 
-Retired form: **mata** (kill). Use the phrase **fa mo** for “kill”.
+The retired form **mata** is replaced by the phrase **fa mo** for “kill”.
 
 ## People (14)
 
@@ -188,9 +188,9 @@ Retired form: **mata** (kill). Use the phrase **fa mo** for “kill”.
 | ori | ear |
 | dena | tooth |
 | lenu | tongue |
-| peli | hair |
+| tawo | hair |
 | kara | face |
-| ame | arm |
+| yafi | arm |
 | lego | leg |
 | pado | foot |
 | dedo | finger |
@@ -219,9 +219,9 @@ Retired form: **mata** (kill). Use the phrase **fa mo** for “kill”.
 | rota | stone |
 | sabu | sand |
 | hana | flower |
-| kusa | grass |
+| dumi | grass |
 | foli | leaf |
-| sema | seed |
+| kemu | seed |
 | ari | air |
 | lumi | light (brightness) |
 | umba | shadow |
@@ -284,7 +284,7 @@ Retired form: **mata** (kill). Use the phrase **fa mo** for “kill”.
 | miru | mirror |
 | toki | clock |
 
-Retired form: **kami** (paper); use **rimu**.
+
 
 ## Places and travel (18)
 
@@ -344,7 +344,7 @@ Retired form: **kami** (paper); use **rimu**.
 | gimu | sport |
 | numa | number |
 
-Retired forms: **nuwe** (news) and **sensa** (meaning); use **tidi** and **wiso** respectively.
+
 
 ## Animals (14)
 
@@ -438,7 +438,7 @@ The original ten adjectives plus the ten feelings above and the later adjective 
 | bita | bitter |
 | asu | sour |
 | gaki | strong |
-| debi | weak |
+| yade | weak |
 | segu | safe |
 | peri | dangerous |
 | meko | important |
@@ -504,11 +504,11 @@ The original ten adjectives plus the ten feelings above and the later adjective 
 | hori | hour |
 | mini | minute |
 | sekun | second |
-| aba | morning |
+| hiru | morning |
 | wesi | evening |
 | sesu | season |
 
-Retired form: **mati** (morning); use **aba**.
+
 
 ## Direction (16)
 
@@ -529,7 +529,7 @@ Retired form: **mati** (morning); use **aba**.
 | afu | outside |
 | mida | center |
 | rudo | around |
-| kiba | over |
+| ewa | over |
 
 ## Numbers (14)
 
@@ -598,11 +598,18 @@ Retired form: **mati** (morning); use **aba**.
 
 | Ros | Meaning |
 |---|---|
+| bepu | by |
+| atu | after |
+| fore | before |
+| gewi | through |
+| rudo | around |
+| ewa | over |
+| dube | some / any |
+| kada | each |
 | nehi | none |
+| ye | let's |
 
-**dube** — some / any. It appears immediately before a singular noun.
-
-Example: `Dube nin ven.` — Some person comes. The noun `nin` remains singular after `dube`.
+The additional prepositions **te indo** (into) and **da afu** (out of) are phrases.
 
 ## Additional official quantity and comparison examples
 
@@ -610,6 +617,7 @@ Example: `Dube nin ven.` — Some person comes. The noun `nin` remains singular 
 |---|---|
 | Dube nin ven. | Some person comes. |
 | Nehi nin be hi. | Nobody is here. |
+| Mula nin be hi. | Many people are here. |
 | Li be ma gura da mi. | He is bigger than me. |
 | Mi domo be gura. | My house is big. |
 
@@ -617,14 +625,9 @@ Example: `Dube nin ven.` — Some person comes. The noun `nin` remains singular 
 
 | Retired form | Current form |
 |---|---|
-| nuwe (news) | tidi |
-| sensa (meaning) | wiso |
-| mati (morning) | aba |
-| kami (paper) | rimu |
-| mata (kill) | fa mo |
-| mena (proposed meaning alternative) | not adopted |
-| dawa (proposed morning alternative) | not adopted |
-| papi (proposed paper alternative) | not adopted |
+| mata (kill) | fa mo (phrase) |
+
+Retired standalone forms removed from the active lexicon: **nuwe**, **sensa**, **mati**, **kami**, and **mata**.
 
 ## Plural reminders
 
