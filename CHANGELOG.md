@@ -14,7 +14,7 @@
 - Retained `no` as the sole general negative marker and clarified the near/far contrast between `ni` and `na`.
 - Documented pronoun-reference guidance, punctuation, capitalization, and lexicon registration policy.
 - Added approved counterfactual conditionals with particle `vu`.
-- **Version 8.0 is the active standard.** Version 7.1 is retained as historical source material.
+- **Version 8.0 is the sole authorized standard.** All active documentation and vocabulary conform to V8.0.
 
 ### V8.0 clarification pass — relative clauses, aspect, phonology, and negative nominals
 
@@ -54,4 +54,4 @@ Earlier Version 7.0 and Version 6.x revision notes are retained below as histori
 - Approved `pare` (place) and `wayo` (way/manner) as nouns supporting place and manner relative clauses.
 - Approved `mutu` (each other) as reciprocal pronoun and `oti` (self) as reflexive pronoun; neither takes personal-pronoun plural marking.
 - Added all 53 approved Batch 1 vocabulary entries, bringing the V8.0 inventory to 565 lexical forms including inherited multiword phrases.
-- Promoted V8.0 from working specification to active standard; V7.1 is preserved as historical foundation.
+- Authorized V8.0 as the sole current standard and removed legacy-version authority from active documentation.
