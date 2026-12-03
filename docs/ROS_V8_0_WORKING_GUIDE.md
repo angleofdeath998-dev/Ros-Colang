@@ -1,4 +1,4 @@
-# ROS Version 8.0 — Integrated Expanded Working Guide
+# ROS Version 8.0 — Official Integrated Language Guide
 
 > **Status:** Version 8.0 is the sole authorized and current ROS standard.
 >
@@ -185,9 +185,9 @@ Conjunctions may join independent or subordinate clauses. A subordinate clause m
 
 ## 6. Tense, aspect, habitual meaning, and modality — Decisions 30–33
 
-### 6.1 Progressive aspect: proposed `nava`
+### 6.1 Progressive aspect: `nava`
 
-`nava` is the proposed V8.0 progressive aspect particle. It presents an event as underway at the relevant time. It does not replace tense.
+`nava` is the V8.0 progressive aspect particle. It presents an event as underway at the relevant time. It does not replace tense.
 
 **Positive pattern:** subject + ( `pa` / `fu` ) + `nava` + verb. Present progressive has no tense particle.
 
@@ -246,9 +246,9 @@ Use existing `o` inside the ordinary `ka` question.
 
 `Ka tu wan aku o koma?` — Do you want water or food?
 
-### 7.3 Emphasis: proposed `yama`
+### 7.3 Emphasis: `yama`
 
-`yama` is a proposed general emphasis particle. Place it immediately before the constituent being emphasized. It does not change basic clause order.
+`yama` is the V8.0 general emphasis particle. Place it immediately before the constituent being emphasized. It does not change basic clause order.
 
 `Yama mi pa lo li.` — I myself saw him.  
 `Mi yama pa lo li.` — I really did see him.
@@ -318,7 +318,7 @@ Each lexicon record should contain:
 
 V8.0's consonant list omits `v`, even though the established V8.0 lexicon contains `ven` (“come”). V8.0 resolves this internal mismatch by adding `v` to the consonant inventory.
 
-**V8.0 consonants:** `p t k b d g m n s f h l r w y v`. Vowels remain `a e i o u`; the syllable pattern remains `(C)V(n)` and stress remains penultimate. `ven` is therefore valid under the corrected V8.0 inventory, and proposed `nava` also uses permitted sounds. This is a V8.0 correction; the historical V8.0 source remains unchanged.
+**V8.0 consonants:** `p t k b d g m n s f h l r w y v`. Vowels remain `a e i o u`; the syllable pattern remains `(C)V(n)` and stress remains penultimate. `ven` is therefore valid under the corrected V8.0 inventory, and proposed `nava` also uses permitted sounds. This is the official V8.0 sound inventory.
 
 ## 9. Practical construction workflow
 
@@ -340,7 +340,7 @@ When composing or reviewing a V8.0 sentence:
 |---|---|
 | Decisions 1–42 | Approved as the current V8.0 working design register and documented here. |
 | Relative-clause marker placement | Relative markers are fronted; embedded-question words remain in-situ. |
-| `nava` and `yama` | Proposed new forms; add to the V8.0 lexicon and validate across sentence environments. |
+| `nava` and `yama` | Approved V8.0 particles; validate extended usage across sentence environments. |
 | Progressive negation | Explicit order: `(pa/fu) + (no) + (nava) + verb`. |
 | Modal + progressive | `modal + nava + verb`; `no` before modal negates the modal. Other scope remains open. |
 | `nehi` nominal use | `nehi nin` is supported by V8.0; `nehi kosa` is a compositional extension to validate. |
@@ -351,7 +351,7 @@ When composing or reviewing a V8.0 sentence:
 | Negative expressions | `no` remains the sole negative marker; exact compositional templates for nobody/nothing/nowhere remain open. |
 | Compound morphology | Rule defined; test real compounds, especially heads ending in `n`. |
 | Counterfactual conditionals | Approved: `se` introduces the condition; `vu` marks counterfactuality in each clause. |
-| Version status | V8.0 is active; V8.0 remains as historical foundation. |
+| Version status | V8.0 is the sole authorized and current standard. |
 
 This is the active V8.0 specification. It defines the approved grammar and lexicon additions; open edge-case validation is explicitly identified rather than treated as settled.
 
@@ -366,7 +366,7 @@ Use `sugi` and `unba` in new V8.0 working material. The previous spellings are h
 
 ## Source authority
 
-The original ROS Version 7.1 Corrected Complete Guide is retained as a historical source. Where V8.0 explicitly changes or extends the inherited system, this V8.0 guide and lexicon take precedence.
+This V8.0 guide and lexicon are the complete and sole authority for ROS. No parallel legacy standard is maintained.
 
 
 ## 11. Counterfactual conditionals — approved `vu` construction
