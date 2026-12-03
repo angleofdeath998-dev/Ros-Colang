@@ -1,6 +1,6 @@
 # Ros Colang Vocabulary
 
-This lexicon consolidates approximately 509 current entries, reflecting five retired forms, four replacement forms, and ten additional entries. Category totals overlap where words are cross-listed.
+This lexicon records 509 current base vocabulary entries. The count excludes derived plural pronouns (min, tun, lin) and other inflected forms. Cross-listed grammatical uses are not counted twice.
 
 ## Pronouns and question words (10)
 
@@ -17,7 +17,7 @@ This lexicon consolidates approximately 509 current entries, reflecting five ret
 | wen | when |
 | ho | how |
 
-Plural personal pronouns: **min** (we), **tun** (you all), **lin** (they).
+Derived plural personal pronouns (excluded from the 509 base-entry count): **min** (we), **tun** (you all), **lin** (they).
 
 ## Connectors (10)
 
@@ -365,15 +365,13 @@ The retired form **mata** is replaced by the phrase **fa mo** for “kill”.
 | leon | lion |
 | oso | bear |
 
-## Feelings (10)
+## Feeling nouns (8)
 
-These also work as adjectives.
+These are nouns, not adjectives. Use them with **ha** in the stated feeling constructions.
 
 | Ros | Meaning |
 |---|---|
 | goso | joy |
-| sadi | sad |
-| iga | angry |
 | doli | pain |
 | hune | hunger |
 | sede | thirst |
@@ -382,9 +380,9 @@ These also work as adjectives.
 | fida | trust |
 | sope | surprise |
 
-## Adjectives (70)
+## Adjectives
 
-The original ten adjectives plus the ten feelings above and the later adjective set are listed here. The creator specified that feeling words also work as adjectives.
+Only **sadi** (sad) and **iga** (angry) from the former feelings list are adjectives. Other feeling concepts remain nouns.
 
 | Ros | Meaning |
 |---|---|
@@ -396,18 +394,8 @@ The original ten adjectives plus the ten feelings above and the later adjective 
 | olo | old |
 | kali | hot |
 | kolo | cold |
-| mula | many |
-| tota | all |
-| goso | joy |
 | sadi | sad |
 | iga | angry |
-| doli | pain |
-| hune | hunger |
-| sede | thirst |
-| pudo | shame |
-| obo | pride |
-| fida | trust |
-| sope | surprise |
 | lona | long |
 | kuto | short |
 | luba | wide |
@@ -459,9 +447,9 @@ The original ten adjectives plus the ten feelings above and the later adjective 
 | humi | wet |
 | tebi | warm |
 
-**Note:** The categories and counts in the source lists overlap (for example, feelings also function as adjectives). “Approximately 500 words” is the creator's current project description; categories should not be summed as if all lists were mutually exclusive.
+**Count note:** 509 base entries. Derived plural pronouns (min, tun, lin) are listed as grammatical forms, not additional vocabulary entries.
 
-## Function words (25)
+## Function words
 
 | Ros | Meaning |
 |---|---|
@@ -618,6 +606,11 @@ The additional prepositions **te indo** (into) and **da afu** (out of) are phras
 | Dube nin ven. | Some person comes. |
 | Nehi nin be hi. | Nobody is here. |
 | Mula nin be hi. | Many people are here. |
+| Tota nin ven. | All people come. |
+| Mi ha hune. | I am hungry. |
+| Li ha goso. | She is joyful. |
+| Mi be sadi. | I am sad. |
+| Li be iga. | He is angry. |
 | Li be ma gura da mi. | He is bigger than me. |
 | Mi domo be gura. | My house is big. |
 
@@ -631,7 +624,7 @@ Retired standalone forms removed from the active lexicon: **nuwe**, **sensa**, *
 
 ## Plural reminders
 
-- `mi → min`, `tu → tun`, `li → lin`.
+- `mi → min`, `tu → tun`, `li → lin` (derived forms; excluded from the 509-entry base count).
 - `babi → babin`.
 - `nin → ninin`.
 - `dua babi` — two children (noun stays singular after a number).
