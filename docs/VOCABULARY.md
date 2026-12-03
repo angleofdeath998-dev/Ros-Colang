@@ -1,21 +1,17 @@
 # ROS — Active Lexicon, Version 8.0
 
-Version 8.0 is the active lexicon. The 512-form V7.1 inventory is retained as the inherited foundation; V8.0 adds the approved Batch 1 entries below.
+Version 8.0 is the sole authorized lexicon. The active inventory contains 565 lexical forms.
 
-## Version 8.0 working spelling corrections
+## Active V8.0 spelling standards
 
-| Previous V7.1 spelling | Active V8.0 working spelling | Meaning |
+| Retired spelling | Active V8.0 spelling | Meaning |
 |---|---|---|
 | suji | sugi | dirty |
 | umba | unba | shadow |
 
-These replacements apply to the active V8.0 lexicon. The historical V7.1 source remains unchanged.
+Only the active spellings are valid in V8.0.
 
-## Count reconciliation
-
-Version 7.1 restores the complete **Nouns (30)** category omitted from Version 7.0. The active inventory contains **512 lexical forms**: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`). Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
-
-## Restored Nouns (30)
+## Core Nouns (30)
 
 | Ros | Meaning |
 |---|---|
@@ -707,4 +703,4 @@ All entries below are approved and active in V8.0. Parenthetical forms are sound
 
 ### Batch 1 count and classification
 
-10 grammar/pronoun entries, 8 time/space entries, 13 nature entries, 5 voice/language entries, 7 verbs, and 10 adjectives: **53 entries**. Combined with the inherited 512-form V7.1 inventory, the V8.0 working lexicon contains **565 lexical forms**, counting the three inherited multiword phrases.
+10 grammar/pronoun entries, 8 time/space entries, 13 nature entries, 5 voice/language entries, 7 verbs, and 10 adjectives: **53 entries**. The complete V8.0 lexicon contains **565 lexical forms**, including the three registered multiword phrases.
