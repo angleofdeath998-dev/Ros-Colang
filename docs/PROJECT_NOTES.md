@@ -40,3 +40,27 @@ Ros currently has approximately 509 entries and a documented foundation for:
 ## Editorial cautions
 
 The creator's lists are maintained as source vocabulary, including words that may overlap categories or whose part of speech is not fully specified. Approximate total vocabulary should not be calculated by simply adding category totals when a word is cross-listed. Do not invent grammatical rules beyond those explicitly stated.
+
+
+## Watch list — unchanged in Version 6.1
+
+The following similar-looking forms remain unchanged pending a later review. If finalized, choose the rarest form in each group for possible replacement:
+
+- baka / baku / baki
+- kapa / kapo / kapu
+- kuta / kuto / kuti / kota
+- sagu / saga
+- luka / loka
+- gama / gema
+- sali / salu
+- bagi / baga
+- pesi / peso
+- mese / mesa
+- basi / basu
+- bota / boto
+- foto / fotu
+- hana / hani
+- pila / pili
+- posi / poso
+- rimu / riso
+- tidi / ti / tia
