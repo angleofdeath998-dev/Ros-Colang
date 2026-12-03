@@ -64,13 +64,19 @@ Use **mula** (many) or **tota** (all) for quantity when needed.
 
 After a number, the noun remains singular: **dua babi** (two children).
 
-## 6. Possession
+## 6. Indefinite quantity word: dube
+
+**dube** means “some” or “any” and appears immediately before a **singular noun**. It does not make the noun plural.
+
+Example: `Dube nin ven.` — Some person comes.
+
+## 7. Possession
 
 The owner comes first, with no possessive particle:
 - `mi domo` — my house
 - `amiko nami` — the friend's name
 
-## 7. Adjectives
+## 8. Adjectives
 
 In a noun phrase, the adjective follows the noun:
 - `domo gura` — a big house
@@ -80,18 +86,18 @@ As a predicate, **be** remains:
 - `Li be taka.` — He is tall.
 - `Mi domo be gura.` — My house is big.
 
-## 8. Comparison
+## 9. Comparison
 
 The comparison pattern uses **be**:
 - `Li be ma gura da mi.` — He is bigger than me.
 
-## 9. Gender, articles, and copula
+## 10. Gender, articles, and copula
 
 - There is no grammatical gender.
 - There are no articles.
 - **be** links a subject to a name or a feeling and is also used in predicate adjective statements.
 
-## 10. Numbers
+## 11. Numbers
 
 The first ten numbers:
 | Ros | Number |
@@ -115,7 +121,7 @@ Additional number words:
 
 A noun after a numeral remains singular: `dua babi`.
 
-## 11. Final official vocabulary changes
+## 12. Final official vocabulary changes
 
 | English | Official Ros form | Status |
 |---|---|---|
@@ -134,6 +140,6 @@ Light distinction:
 
 The forms **wiso**, **aba**, and **rimu** are final decisions. The alternatives **mena**, **dawa**, and **papi** are not official.
 
-## 12. Notes and unresolved details
+## 13. Notes and unresolved details
 
 The examples are preserved as supplied. Any grammatical issue not explicitly defined by the creator should remain an open question rather than being silently resolved.
