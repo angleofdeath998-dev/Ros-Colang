@@ -6,16 +6,16 @@ Ros is a constructed language created by the repository owner. This repository i
 
 ## Current authority and development status
 
-**Version 8.0 is the active and approved ROS standard.** Version 7.1 is retained as the historical foundation and source record; V8.0 supersedes it wherever this repository documents a change.
+**Version 8.0 is the sole authorized and current ROS standard.**
 
-- [Version 7.1 grammar and sound system](docs/GRAMMAR.md)
-- [Version 8.0 expanded working specification](docs/ROS_V8_0_WORKING_GUIDE.md)
+- [Version 8.0 grammar and sound system](docs/GRAMMAR.md)
+- [Version 8.0 complete guide](docs/ROS_V8_0_WORKING_GUIDE.md)
 - [Vocabulary](docs/VOCABULARY.md)
 - [V8.0 quick reference](index.html)
 - [Lessons](docs/LESSONS.md)
 - [Changelog](CHANGELOG.md)
 
-The Version 7.1 inventory contains 512 lexical forms: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, `fa mo`). Version 7.1's 512-form inventory is retained as the inherited lexical foundation. V8.0 adds 53 approved entries in Batch 1 (565 total lexical forms before any future additions).
+The active V8.0 lexicon contains 565 lexical forms: the 512 established core forms plus 53 approved Batch 1 entries, including three registered multiword phrases.
 
 ## Version 8.0 working scope
 
@@ -23,9 +23,9 @@ The V8.0 working guide documents approved design decisions covering controlled w
 
 V8.0 now includes counterfactual conditionals with `vu`, sentence-initial adverbs, relative-clause nouns `pare` and `wayo`, and the approved 53-entry Batch 1 vocabulary. `nava`, `yama`, and `vu` are registered V8.0 grammar particles.
 
-## Version 7.1 restored noun category
+## Core noun inventory
 
-Version 7.1 restores all 30 nouns omitted from Version 7.0: `nin`, `mama`, `papa`, `babi`, `amiko`, `nami`, `pala`, `buku`, `mundo`, `nagu`, `domo`, `pati`, `kosa`, `dina`, `koma`, `aku`, `foga`, `tera`, `sola`, `luna`, `ti`, `dia`, `noku`, `ani`, `abo`, `koro`, `kapo`, `oko`, `mano`, and `kori`.
+The core inventory includes these 30 nouns: `nin`, `mama`, `papa`, `babi`, `amiko`, `nami`, `pala`, `buku`, `mundo`, `nagu`, `domo`, `pati`, `kosa`, `dina`, `koma`, `aku`, `foga`, `tera`, `sola`, `luna`, `ti`, `dia`, `noku`, `ani`, `abo`, `koro`, `kapo`, `oko`, `mano`, and `kori`.
 
 ## Official Version 7.1 vocabulary decisions
 
@@ -46,4 +46,4 @@ Quantifier note: `mula` means **many** and `tota` means **all/every**; both prec
 
 ## Editorial policy
 
-Creator-supplied vocabulary and examples are preserved. Do not silently alter spellings or invent grammar. Version boundaries must be explicit: V8.0 working decisions do not become official V7.1 grammar. V8.0 is the current canonical version; V7.1 material is retained for historical traceability.
+V8.0 is the sole active specification. All grammar and vocabulary entries must conform to V8.0. Do not maintain parallel legacy standards or label V8.0 as a working draft.
