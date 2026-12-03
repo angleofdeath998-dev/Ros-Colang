@@ -104,8 +104,6 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 - Yes/no questions begin with **ka**.
 - Question words (**ki**, **sa**, **we**, **wen**, **ho**) stay where the answer would go.
 - **po sa** means “why” (literally, “for what”).
-- For comparisons, **ma + adjective + da** means “more … than”; **me** means “less … than”.
-- **kuma** means “as … as”.
 - Comparisons use **be**: `Li be ma gura da mi.` and `Li be gura kuma mi.`
 - **ma + adjective + da** means “more … than”; **me + adjective + da** means “less … than”.
 - **kuma** means “as … as”.
