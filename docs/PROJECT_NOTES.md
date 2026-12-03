@@ -1,21 +1,36 @@
 # Ros Colang — Project Notes
 
-## Current scope
+## Current authority
 
-Ros Version 7.1 has 512 lexical forms (509 single-word entries and three phrases); this restores the 30-noun category omitted from Version 7.0 and a documented foundation for:
-- Sound inventory and syllable structure
-- Penultimate stress
-- SVO word order
-- Plural formation
-- Possession
-- Tense and negation particles
-- Yes/no and content questions
-- Adjective placement
-- Comparison
-- Numbers
-- Beginner lessons
+ROS Version 7.1 remains the authoritative published guide. The active inventory contains 512 lexical forms (509 single-word entries and three phrases). Version 7.1 restores the 30-noun category omitted from Version 7.0.
 
-## Current canonical examples
+## Version 8.0 working specification
+
+The repository now records an expanded V8.0 working specification in [docs/ROS_V8_0_WORKING_GUIDE.md](ROS_V8_0_WORKING_GUIDE.md). It explains the approved design decisions with use guidance, construction patterns, examples, and open validation notes.
+
+The V8.0 design covers:
+- Controlled word-class flexibility with explicit lexicon metadata
+- Hyphenated modifier–head compounds; plural marking on the final head only
+- Relative clauses reusing `ki`, `sa`, `we`, `wen`, and `ho`
+- Content clauses introduced by `na`; direct and indirect speech
+- Independent tense in reported clauses and embedded yes/no questions with `na ka`
+- Existing conjunctions `i`, `o`, and `ba` used for clause linking
+- Proposed progressive particle `nava`; habitual actions remain contextual
+- Existing modality forms retained; no automatic expansion of modal verbs
+- No question-tag particle; alternatives use `o`; proposed emphasis particle `yama`
+- `no` retained as the sole negative marker
+- Explicit near/far distinction for `ni` / `na`
+- Pronoun clarity, standard punctuation, capitalization, and lexicon registration for new forms
+
+### Boundaries and validation
+
+- Counterfactual conditionals are explicitly deferred and are not specified.
+- `nava` and `yama` are proposed V8.0 forms and need entries in the V8.0 lexicon.
+- Complex relative-clause examples need readability validation.
+- Exact compositional templates for negative meanings such as nobody/nothing/nowhere remain open.
+- V8.0 has not replaced V7.1 as the authoritative published standard.
+
+## Version 7.1 canonical examples
 
 - `Mi wan aku.` — I want water.
 - `Tun pa lo mi domo.` — You all saw my house.
@@ -34,56 +49,14 @@ Ros Version 7.1 has 512 lexical forms (509 single-word entries and three phrases
 
 ## Creator-confirmed conventions
 
-- “Ros” is the one stated exception.
+- “Ros” is the one stated exception to the syllable pattern.
 - Vowels are `a, e, i, o, u`; consonants are `p, t, k, b, d, g, m, n, s, f, h, l, r, w, y`.
-- Each syllable contains a vowel, may begin with one consonant, and may optionally end in `n`: `(C)V(n)`. Vowel-initial words are legal.
+- Syllable pattern: `(C)V(n)`; vowel-initial words are legal.
 - Stress falls on the penultimate syllable.
-- Feeling concepts are split by part of speech: goso, doli, hune, sede, pudo, obo, fida, sope are nouns used with ha; sadi and iga are adjectives used with be.
-- `liwe` is light in weight; `lumi` is light in brightness.
-- The approved near-homophone replacements are `hiru`, `ewa`, `pemu`, `guyo`, `tawo`, `yade`, `yafi`, `dumi`, `kemu`, `fepo`, and `tapu`.
-- Lesson 1's linking rule is aligned with the Version 7.1 grammar reference.
+- Feeling nouns use `ha`; `sadi` and `iga` are adjectives used with `be`.
+- `liwe` means light in weight; `lumi` means light in brightness.
+- Version 7.1 vocabulary and rename decisions remain unchanged.
 
 ## Editorial cautions
 
-The creator's lists are maintained as source vocabulary, including words that may overlap categories or whose part of speech is not fully specified. Approximate total vocabulary should not be calculated by simply adding category totals when a word is cross-listed. Do not invent grammatical rules beyond those explicitly stated. Vocabulary edits must match complete Ros entries, never substrings inside unrelated words.
-
-## Near-homophone review — no changes adopted
-
-These observations are recorded for review only. They do not authorize further renames.
-
-- `atu` (preposition: after) and `ati` (noun: art) are similar in form but have different parts of speech.
-- Mild sound clusters: `fepo / fewa / feli`; `yafi / yade / yabo / yano`; `dumi / lumi / sumi`.
-- Short-particle cluster: `ye / yo / yu`.
-- Existing watch list remains unchanged:
-  - baka / baku / baki
-  - kapa / kapo / kapu
-  - kuta / kuto / kuti / kota
-  - sagu / saga
-  - luka / loka
-  - gama / gema
-  - sali / salu
-  - bagi / baga
-  - pesi / peso
-  - mese / mesa
-  - basi / basu
-  - bota / boto
-  - foto / fotu
-  - hana / hani
-  - pila / pili
-  - posi / poso
-  - rimu / riso
-  - tidi / ti / tia
-
-
-## Version 7.1 authority update
-
-Version 7.1 is now the governing source. It restores all 30 nouns omitted from Version 7.0 and reconciles the lexicon at 512 forms: 509 single-word entries plus `te indo`, `da afu`, and `fa mo`. The restored nouns are listed in the Version 7.1 guide and in `docs/VOCABULARY.md`. `be` links a subject to a noun, adjective, name, or feeling.
-
-## Version 7.0 authority update (historical)
-
-At that time, the creator's Version 7.0 guide superseded earlier editions. Version 7.1 now replaces it. Its supplied category counts total 509. Derived plural pronouns `min`, `tun`, and `lin` are excluded as base entries. `mula` and `tota` are quantifiers only and precede singular nouns. The superlative pattern is `be + ma + adjective + da tota`. The complete preposition set includes `sin`, `po`, `sobe`, `baho`, and `enti`. Time words go at sentence start. `liwe` is light in weight; `lumi` is light in brightness. “Kill” is `fa mo`; `mata`, `sensa`, `nuwe`, `mati`, and `kami` are retired.
-
-
-## Superseded Version 7.0 audit result
-
-The 509 category total is retained as the creator-supplied category count, not represented as a unique-spelling count. The corrected active inventory contains 482 lexical forms: 479 single-word spellings and three phrases (`te indo`, `da afu`, and `fa mo`). Do not invent missing entries to force the unique count to 509. This is a historical audit result superseded by Version 7.1; current rules are defined in the Version 7.1 sections above. mula/tota are quantifiers only; feeling nouns use ha, sadi/iga use be; time words go first; superlative is be + ma + adjective + da tota; liwe/lumi are weight/brightness respectively; fa mo means kill.
+Preserve creator-supplied vocabulary and examples. Do not silently alter spellings or invent grammar. New forms must be registered and version-labelled. V8.0 working rules must not be described as official V7.1 rules.
