@@ -267,7 +267,12 @@ The first emphasizes the subject; the second emphasizes the predicate/action. Ke
 `Mi pa no kan.` — I did not eat.  
 `Mi fu no kan.` — I will not eat.
 
-Meanings such as nobody, nothing, and nowhere should be formed compositionally, not by inventing separate negative pronouns. Exact preferred templates still require a dedicated syntax decision; do not treat an improvised pattern as canonical.
+V7.1 already provides `nehi` (“none”) as a quantifier, so negative nominal meanings are not wholly unspecified.
+
+`Nehi nin be hi.` — Nobody is here. (V7.1 example.)  
+`Nehi kosa.` — Nothing / no thing. (Compositional extension using V7.1 `nehi` + `kosa` “thing”; validate its use as a standalone nominal phrase.)
+
+For “nowhere,” V7.1 has no clearly identified general noun meaning “place.” A noun meaning “place” is a candidate V8.0 lexicon addition; it is not coined or approved here. Do not invent a form before the creator selects it.
 
 ### 8.2 Demonstrative distance: `ni` and `na`
 
