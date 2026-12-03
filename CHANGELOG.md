@@ -1,0 +1,41 @@
+# Changelog
+
+## Version 6.0 — Adjectives, comparison, and final renames
+
+- Added adjective-after-noun order: `domo gura`.
+- Kept `be` for predicate adjectives: `Domo be gura`, `Li be taka`.
+- Confirmed comparison uses `be`: `Li be ma gura da mi.`
+- Finalized `around → rudo`, `over → kiba`, and `none → nehi`.
+- Added examples: `Dube nin ven.`, `Nehi nin be hi.`, `Li be ma gura da mi.`, `Mi domo be gura.`
+- Lesson 1 remains unchanged.
+- Current description: approximately 500 words, with sound system, plurals, possession, tense, questions, comparison, and numbers.
+
+## Version 5.0 — Final core vocabulary decisions and Lesson 1
+
+- Finalized `news → tidi`, `meaning → wiso`, `morning → aba`, and `paper → rimu`.
+- Replaced the single-word concept “kill” with `fa mo`; retired `mata`.
+- Recorded `liwe` as light (weight) and `lumi` as light (brightness).
+- Added Lesson 1: “Hello and I am”.
+
+## Version 4.0 — Rule clarifications
+
+- Confirmed syllable pattern `(C)V(n)`; vowel-initial words are legal.
+- Confirmed plural marking applies only to nouns and personal pronouns.
+- Nouns ending in `n` form the plural with `-in`.
+- Clarified numerals leave the following noun singular.
+- Clarified owner-first possession without a possessive particle.
+- Recorded proposed alternatives for near-homophones; these proposals were later resolved in Version 5.0.
+
+## Version 3.0 — Expanded vocabulary
+
+- Expanded the lexicon from the initial 100 entries to approximately 500 entries.
+
+## Version 2.0 — Sound system and core grammar
+
+- Recorded vowels, consonants, syllable structure, and penultimate stress.
+- Recorded SVO order, no grammatical gender, no articles, no verb conjugations, tense and negation particles, plural suffix, and question marker.
+
+## Version 1.0 — Initial vocabulary
+
+- Recorded the first 100 vocabulary entries and initial example sentences.
+- Accepted “Ros” as a stated name exception.
