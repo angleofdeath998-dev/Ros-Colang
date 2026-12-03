@@ -600,13 +600,15 @@ Retired form: **mati** (morning); use **aba**.
 |---|---|
 | nehi | none |
 
-The example sentence `Dube nin ven.` uses **dube** (“some”); this form is recorded here as an example word pending its formal category placement.
+**dube** — some / any. It appears immediately before a singular noun.
+
+Example: `Dube nin ven.` — Some person comes. The noun `nin` remains singular after `dube`.
 
 ## Additional official quantity and comparison examples
 
 | Ros | English |
 |---|---|
-| Dube nin ven. | Some people come. |
+| Dube nin ven. | Some person comes. |
 | Nehi nin be hi. | Nobody is here. |
 | Li be ma gura da mi. | He is bigger than me. |
 | Mi domo be gura. | My house is big. |
