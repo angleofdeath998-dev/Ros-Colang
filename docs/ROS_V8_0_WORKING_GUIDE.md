@@ -76,36 +76,36 @@ A relative clause describes or identifies a noun, as in “the person who came�
 
 ### 3.1 Placement and obligatory marking
 
-The relative clause immediately follows the noun phrase it modifies. The relative marker is mandatory, even when English permits omission. The marker stays in the grammatical position of the participant/object inside the relative clause; it is not automatically fronted.
+The relative clause immediately follows the noun phrase it modifies. The relative marker is mandatory, even when English permits omission. **The relative marker is fronted to the beginning of its relative clause.** This is distinct from embedded questions, where question words remain in-situ under the V7.1 rule.
 
 `Amiko ki pa ven.` — The friend who came.  
 `Buku sa mi pa lo.` — The book that I saw.  
-`Domo we mi wi.` — The house where I live.
+`Domo we mi wi.` — The house where I live. (`we` is fronted from the locative position.)
 
 ### 3.2 Grammatical roles and prepositions
 
 A relative marker may represent a subject, direct object, or object of a preposition. Put a preposition immediately before the relative marker to preserve V7.1 preposition-before-object order.
 
 `Amiko ki pa ven.` — The friend who came. (`ki` is the subject.)  
-`Buku sa mi pa lo.` — The book that I saw. (`sa` is the object.)  
-`Amiko ko ki mi pa habu.` — The friend with whom I talked. (`ko ki` = with whom.)
+`Buku sa mi pa lo.` — The book that I saw. (`sa` is fronted from the object position.)  
+`Amiko ko ki mi pa habu.` — The friend with whom I talked. (`ko ki` = the fronted “with whom” phrase.)
 
 ### 3.3 Time and manner markers
 
 Use `wen` for a time noun and `ho` for a manner/way noun. These uses are accepted in the design, but need more natural-sentence testing.
 
-Illustrative patterns:
-- `Dia wen mi pa ven.` — The day when I came.
-- `[MANNER-NOUN] ho li pa fa sa.` — The way in which he did it.
+`Dia wen mi pa ven.` — The day when I came.
 
-The bracketed manner noun is a placeholder, not a ROS word. Do not add it to the lexicon.
+The manner-marker rule is defined, but a natural example requires a registered ROS noun meaning “way/manner.” No unregistered placeholder is presented as a ROS word. Until such a noun is selected or coined, treat the manner pattern as a grammatical template only.
 
 ### 3.4 Multiple roles, nesting, compounds, and possessors
 
 Multiple markers may occur in one relative construction when they have different grammatical roles. Nesting is limited to one embedded relative-clause level. A relative clause may describe a possessor within a larger noun phrase. A relative clause following a compound modifies the compound as a whole.
 
 Structural test:
-`Amiko ki mi pa lo i mi pa habu ko ki.` — The friend whom I saw and with whom I talked.
+`Amiko ki mi pa lo i ko ki mi pa habu.` — The friend whom I saw and with whom I talked.
+
+Both relative phrases are fronted: `ki` (“whom”) and `ko ki` (“with whom”).
 
 Nested structural test:
 `Amiko ki pa lo nin ki pa ven.` — The friend who saw the person who came.
@@ -148,11 +148,21 @@ Use `na ka` before an embedded yes/no question. The complete sentence is a state
 
 ### 4.5 Embedded questions with question words
 
-Keep `ki`, `sa`, `we`, `wen`, and `ho` in the position where the answer would occur. Do not move them to the beginning of the embedded clause.
+Unlike relative clauses, embedded questions retain the V7.1 in-situ rule. Keep `ki`, `sa`, `we`, `wen`, and `ho` where the answer would occur; do not front them.
 
-`Mi pen na li wan sa.` — I think about what he wants.
+`Mi ke na li wan sa.` — I ask what he wants.
+`Mi no kon na li wan sa.` — I do not know what he wants.
 
 This follows the V7.1 pattern `Tu wan sa?` (“What do you want?”). Treat it as a model for embedded word order; validate further examples with different main verbs.
+
+### 4.6 `na` ambiguity and reading strategy
+
+Because `na` means both demonstrative “that” and content-clause “that,” a sentence can briefly be ambiguous while being read. Resolve it from the completed syntactic structure.
+
+`Mi kon na amiko pa ven.` — I know that the friend came.  
+`Mi pen na na buku be bon.` — I think that that book is good.
+
+In the second sentence, the first `na` introduces the content clause; the second is the demonstrative modifying `buku`. Test longer noun phrases for readability. If the sequence is difficult to parse, rewrite with a clearer clause boundary or repeat the noun.
 
 ## 5. Conjunctions and clause linking — Decisions 25–29
 
@@ -179,7 +189,7 @@ Conjunctions may join independent or subordinate clauses. A subordinate clause m
 
 `nava` is the proposed V8.0 progressive aspect particle. It presents an event as underway at the relevant time. It does not replace tense.
 
-**Pattern:** subject + ( `pa` / `fu` ) + `nava` + verb. Present progressive has no tense particle.
+**Positive pattern:** subject + ( `pa` / `fu` ) + `nava` + verb. Present progressive has no tense particle.
 
 `Mi nava kan.` — I am eating.  
 `Mi pa nava kan.` — I was eating.  
@@ -189,13 +199,32 @@ Use `nava` to emphasize an action in progress. Compare `Mi kan` (“I eat”) an
 
 **Lexicon note:** `nava` is not in the V7.1 active lexicon. Register it in the V8.0 lexicon as an aspect particle (PART) before final adoption.
 
-### 6.2 Habitual actions
+### 6.2 Progressive negation: explicit particle order
+
+Use the order **(pa / fu) + (no) + (nava) + lexical verb**.
+
+`Mi no nava kan.` — I am not eating.
+`Mi pa no nava kan.` — I was not eating.
+`Mi fu no nava kan.` — I will not be eating.
+
+Do not place `no` after `nava`; `Mi pa nava no kan` is not the defined pattern.
+
+### 6.3 Modals with progressive verbs
+
+V7.1 modal-like verbs `kapu`, `deba`, and `wan` take a bare verb. When the complement is progressive, `nava` precedes the lexical verb:
+
+`Mi wan nava kan.` — I want to be eating.
+`Mi no wan nava kan.` — I do not want to be eating.
+
+Here `no` negates the modal (`wan`). The combined pattern for negating only the progressive event inside a modal complement is not yet defined; avoid inventing an order for that meaning.
+
+### 6.4 Habitual actions
 
 No dedicated habitual marker is introduced. Use context and time expressions, which V7.1 places at the beginning of the sentence.
 
 `Semu mi kan koma.` — I always eat food.
 
-### 6.3 Modality
+### 6.5 Modality
 
 Retain V7.1 `kapu` (can), `deba` (must), and `wan` (want), which take a bare verb directly after them. Do not add new modal verbs without a demonstrated need and a lexicon entry.
 
@@ -282,7 +311,9 @@ Each lexicon record should contain:
 - Derivation or compound structure, if relevant
 - At least one validated example sentence
 
-All new forms must comply with the ROS sound system: vowels `a e i o u`; consonants `p t k b d g m n s f h l r w y`; syllable structure `(C)V(n)`; penultimate stress. `Ros` remains the stated exception.
+V7.1's consonant list omits `v`, even though the established V7.1 lexicon contains `ven` (“come”). V8.0 resolves this internal mismatch by adding `v` to the consonant inventory.
+
+**V8.0 consonants:** `p t k b d g m n s f h l r w y v`. Vowels remain `a e i o u`; the syllable pattern remains `(C)V(n)` and stress remains penultimate. `ven` is therefore valid under the corrected V8.0 inventory, and proposed `nava` also uses permitted sounds. This is a V8.0 correction; the historical V7.1 source remains unchanged.
 
 ## 9. Practical construction workflow
 
@@ -290,10 +321,10 @@ When composing or reviewing a V8.0 sentence:
 
 1. Identify the main clause and preserve SVO order unless a known V7.1 construction applies.
 2. Check the lexicon category; do not assume an unrecorded secondary use.
-3. Put tense immediately before the verb. For progressive meaning, put `nava` between tense and lexical verb.
-4. Apply negation with `no` in the established position.
-5. Add required subordinate markers: `na` for content clauses, `se` for conditionals, and a relative marker for relative clauses.
-6. Keep question words in answer position, including inside embedded questions.
+3. Place tense, negation, aspect, and lexical verb in the defined order: `(pa/fu) + (no) + (nava) + verb`.
+4. For modal complements, put `nava` before the lexical verb; use `no` before the modal when negating the modal.
+5. Use `na` for content clauses, `se` for conditionals, and front relative markers at the beginning of relative clauses.
+6. Keep question words in-situ in embedded questions.
 7. Use `i`, `o`, or `ba` to coordinate phrases or clauses.
 8. For compounds, use hyphens and modifier–head order; pluralize only the final head.
 9. Check pronoun reference, clause attachment, punctuation, and every new word against the lexicon.
@@ -303,7 +334,14 @@ When composing or reviewing a V8.0 sentence:
 | Area | Status |
 |---|---|
 | Decisions 1–42 | Approved as the current V8.0 working design register and documented here. |
+| Relative-clause marker placement | Relative markers are fronted; embedded-question words remain in-situ. |
 | `nava` and `yama` | Proposed new forms; add to the V8.0 lexicon and validate across sentence environments. |
+| Progressive negation | Explicit order: `(pa/fu) + (no) + (nava) + verb`. |
+| Modal + progressive | `modal + nava + verb`; `no` before modal negates the modal. Other scope remains open. |
+| `nehi` nominal use | `nehi nin` is supported by V7.1; `nehi kosa` is a compositional extension to validate. |
+| “Nowhere” | Requires a general noun meaning “place”; candidate lexicon addition, not yet coined. |
+| V8.0 phonology | Adds `v`, resolving the mismatch with existing `ven`. |
+| `na` ambiguity | Syntax resolves it; longer strings need readability testing. |
 | Relative clauses | Core placement rules defined; complex nesting and multiple-role examples need readability testing. |
 | Negative expressions | `no` remains the sole negative marker; exact compositional templates for nobody/nothing/nowhere remain open. |
 | Compound morphology | Rule defined; test real compounds, especially heads ending in `n`. |
