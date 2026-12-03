@@ -73,3 +73,8 @@ These observations are recorded for review only. They do not authorize further r
   - posi / poso
   - rimu / riso
   - tidi / ti / tia
+
+
+## Version 7.0 authority update
+
+The creator's Version 7.0 guide supersedes all earlier editions. Its supplied category counts total 509. Derived plural pronouns `min`, `tun`, and `lin` are excluded as base entries. `mula` and `tota` are quantifiers only and precede singular nouns. The superlative pattern is `be + ma + adjective + da tota`. The complete preposition set includes `sin`, `po`, `sobe`, `baho`, and `enti`. Time words go at sentence start. `liwe` is light in weight; `lumi` is light in brightness. “Kill” is `fa mo`; `mata`, `sensa`, `nuwe`, `mati`, and `kami` are retired.
