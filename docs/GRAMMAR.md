@@ -2,7 +2,7 @@
 
 ## Version authority
 
-**Version 7.1 is the authoritative published grammar.** Its rules are reproduced below. Version 8.0 additions are documented separately in [the expanded V8.0 working guide](ROS_V8_0_WORKING_GUIDE.md) and are not silently substituted into this official V7.1 reference.
+**Version 8.0 is the active ROS grammar.** The V7.1 rules below form its inherited foundation, with the V8.0 changes and additions specified in this document and the [integrated V8.0 guide](ROS_V8_0_WORKING_GUIDE.md). The historical V7.1 source remains unchanged for reference.
 
 ## 1. Sounds and spelling
 
@@ -110,4 +110,57 @@ The active inventory contains 512 lexical forms: 509 single-word entries and thr
 
 ## Version 8.0 working extension
 
-See [ROS Version 8.0 — Integrated Expanded Working Guide](ROS_V8_0_WORKING_GUIDE.md) for explanations, usage conditions, patterns, and examples for the approved V8.0 working decisions. It covers word-class metadata, compounds, relative and content clauses, reported speech, conjunctions, progressive aspect, emphasis, demonstrative distance, negation policy, reference, punctuation, and lexicon registration. Counterfactual conditionals remain deferred. V7.1 remains authoritative until formal adoption.
+See [ROS Version 8.0 — Integrated Expanded Working Guide](ROS_V8_0_WORKING_GUIDE.md) for explanations, usage conditions, patterns, and examples for the approved V8.0 working decisions. It covers word-class metadata, compounds, relative and content clauses, reported speech, conjunctions, progressive aspect, emphasis, demonstrative distance, negation policy, reference, punctuation, and lexicon registration. Counterfactual conditionals remain deferred. V8.0 is the active standard; V7.1 is retained as historical source material.
+
+
+## Version 8.0 approved grammar additions
+
+### Counterfactual conditionals — `vu`
+
+`vu` is the counterfactual/irrealis particle. It follows an optional tense particle and precedes `no`, `nava`, and the lexical verb.
+
+**Order:** `(pa/fu) + vu + no + nava + verb`. Tense is optional.
+
+- `Se mi vu ha dina, mi vu bu domo.` — If I had money, I would buy a house.
+- `Se tu pa vu ven, mi pa vu lo tu.` — If you had come, I would have seen you.
+- `Mi pa vu no lo tu.` — I would not have seen you.
+
+Use `se` to introduce the conditional clause. Mark counterfactuality with `vu` in each clause independently. Ordinary open or future-possible `se` conditionals do not require `vu`.
+
+### Sentence-initial adverbs
+
+Adverbs may appear at the beginning of a sentence, before the subject, alongside the existing sentence-initial time-expression convention.
+
+- `Denu mi fu lo tu.` — I will see you again.
+- `Yete li be hi.` — He is still here.
+
+When both a sentence adverb and a time expression occur, use sentence adverb + time expression + subject as the default order.
+
+### Place and manner nouns
+
+- `pare` — place [noun]
+- `wayo` — way/manner [noun]
+
+These nouns support place and manner relative clauses:
+
+- `Pare we mi wi be hi.` — The place where I live is here.
+- `Wayo ho li fa ni be bon.` — The way he does this is good.
+- `Mi wan go te dube pare.` — I want to go somewhere.
+
+### Reciprocal and reflexive pronouns
+
+- `mutu` — each other [reciprocal pronoun]
+- `oti` — self [reflexive pronoun]
+
+They do not take the personal-pronoun plural suffix.
+
+- `Li lo oti.` — He sees himself.
+- `Lin lo mutu.` — They see each other.
+
+### Sentence-adverb vocabulary and word-class notes
+
+Adverbs are sentence-initial when used as sentence-level modifiers. The entries `tiro` (early) and `dewo` (late) are adjectives, not adverbs.
+
+## Version status
+
+V8.0 is the active version. The original V7.1 guide is retained unchanged as a historical source; its inherited rules remain in force except where V8.0 explicitly modifies or extends them.
