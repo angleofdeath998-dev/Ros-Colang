@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ros: a quick guide</title>
+<style>
+:root{
+  --bg:#f2f5f4; --ink:#14232b; --muted:#53666e; --line:#cdd8d9;
+  --accent:#1c5f7c; --chip:#e3ecec; --ros:#0f4a63;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a1f; --ink:#e4eef0; --muted:#93a8af; --line:#2a3b43;
+    --accent:#7cc3de; --chip:#182830; --ros:#9bd6ec;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1a1f; --ink:#e4eef0; --muted:#93a8af; --line:#2a3b43;
+  --accent:#7cc3de; --chip:#182830; --ros:#9bd6ec;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+main{max-width:680px; margin:0 auto; padding:28px 18px 56px}
+h1{
+  font:700 3.2rem/1 Georgia,"Iowan Old Style","Times New Roman",serif;
+  margin:0 0 6px; color:var(--ros); letter-spacing:.01em;
+}
+.lead{margin:0 0 28px; color:var(--muted); font-size:1.05rem}
+h2{
+  font:600 1.25rem/1.3 Georgia,"Iowan Old Style",serif;
+  margin:34px 0 10px; padding-top:14px; border-top:1px solid var(--line);
+}
+p{margin:0 0 10px}
+.r{font-family:Georgia,"Iowan Old Style","Times New Roman",serif; color:var(--ros); font-weight:600}
+.pairs{display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:6px 14px; margin:8px 0 0}
+.pairs div{padding:5px 0; border-bottom:1px solid var(--line)}
+.pairs .r{margin-right:6px}
+.pairs span:last-child{color:var(--muted)}
+.ex{margin:0; padding:0; list-style:none}
+.ex li{padding:7px 0; border-bottom:1px solid var(--line)}
+.ex .en{display:block; color:var(--muted); font-size:.93rem}
+.group{margin:16px 0 0}
+.group h3{font:600 1rem/1.3 system-ui,sans-serif; margin:0 0 2px; color:var(--accent)}
+.note{background:var(--chip); border-radius:6px; padding:10px 12px; margin:10px 0 0; font-size:.95rem}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Ros</h1>
+<p class="lead">A general-purpose language with regular grammar, a small starter vocabulary and no exceptions to memorize. Learnable in a weekend.</p>
+
+<h2>Sounds and spelling</h2>
+<p>Vowels: <span class="r">a e i o u</span>. Consonants: <span class="r">p t k b d g m n s f h l r w y</span>. Every letter has one sound, and you say it as written.</p>
+<p>A syllable is <span class="r">(C)V(n)</span>: an optional consonant, a vowel, and an optional final <span class="r">n</span>. Stress falls on the second-to-last syllable. The name <span class="r">Ros</span> is the one exception.</p>
+
+<h2>Sentence basics</h2>
+<p>Word order is subject, verb, object. There are no articles, no genders and no verb endings. <span class="r">Domo</span> can mean “house”, “a house” or “the house”.</p>
+<p><span class="r">be</span> links a subject to a noun or an adjective: <span class="r">Li be sensi.</span> (She is a teacher.) <span class="r">Mi be feli.</span> (I am happy.)</p>
+
+<h2>Small words that do the work</h2>
+<div class="pairs">
+  <div><span class="r">pa</span><span>past</span></div>
+  <div><span class="r">fu</span><span>future</span></div>
+  <div><span class="r">no</span><span>not</span></div>
+  <div><span class="r">ka</span><span>yes/no question</span></div>
+  <div><span class="r">ye</span><span>let’s</span></div>
+  <div><span class="r">pele</span><span>please</span></div>
+</div>
+<p style="margin-top:12px">Particles go before the verb, and the present tense has no particle. A negative past is <span class="r">pa no</span>. Questions start with <span class="r">ka</span>. Question words stay where the answer would go: <span class="r">Tu wan sa?</span> (What do you want?)</p>
+
+<h2>Plurals and possession</h2>
+<p>Nouns and personal pronouns add <span class="r">-n</span>: <span class="r">babi → babin</span>, <span class="r">mi → min</span> (we), <span class="r">tu → tun</span> (you all), <span class="r">li → lin</span> (they). Nouns already ending in n add <span class="r">-in</span>: <span class="r">nin → ninin</span>. After a number the noun stays singular: <span class="r">dua babi</span>. Verbs, prepositions and <span class="r">ni</span>/<span class="r">na</span> never take plurals.</p>
+<p>The owner comes first, with no particle: <span class="r">mi domo</span> (my house), <span class="r">amiko nami</span> (the friend’s name).</p>
+
+<h2>Adjectives and comparing</h2>
+<p>In a phrase the adjective follows the noun: <span class="r">domo gura</span> (a big house). As a predicate, keep <span class="r">be</span>: <span class="r">Domo be gura.</span> (The house is big.)</p>
+<p><span class="r">ma</span> more, <span class="r">me</span> less, <span class="r">da</span> than, <span class="r">kuma</span> as. <span class="r">Li be ma gura da mi.</span> (He is bigger than me.) <span class="r">Li be gura kuma mi.</span> (He is as big as me.) <span class="r">Ni buku be ma bon da tota.</span> (This book is the best.)</p>
+
+<h2>Commands</h2>
+<p>Use a bare verb: <span class="r">Ven hi!</span> (Come here!) Add <span class="r">pele</span> to be polite, and <span class="r">no</span> to forbid: <span class="r">No go!</span> Suggest with <span class="r">ye</span>: <span class="r">Ye kan!</span> (Let’s eat!)</p>
+
+<h2>Numbers</h2>
+<div class="pairs">
+  <div><span class="r">sero</span><span>0</span></div>
+  <div><span class="r">uni</span><span>1</span></div>
+  <div><span class="r">dua</span><span>2</span></div>
+  <div><span class="r">tiga</span><span>3</span></div>
+  <div><span class="r">kuwa</span><span>4</span></div>
+  <div><span class="r">pano</span><span>5</span></div>
+  <div><span class="r">seki</span><span>6</span></div>
+  <div><span class="r">sapa</span><span>7</span></div>
+  <div><span class="r">oto</span><span>8</span></div>
+  <div><span class="r">nobi</span><span>9</span></div>
+  <div><span class="r">deka</span><span>10</span></div>
+  <div><span class="r">kenta</span><span>100</span></div>
+  <div><span class="r">mili</span><span>1000</span></div>
+</div>
+<p style="margin-top:12px"><span class="r">deka uni</span> is 11, <span class="r">dua deka</span> is 20, <span class="r">dua deka uni</span> is 21 and <span class="r">tiga kenta pano deka</span> is 350. The order matters: <span class="r">deka dua</span> is 12, but <span class="r">dua deka</span> is 20.</p>
+
+<h2>Prepositions and quantifiers</h2>
+<div class="pairs">
+  <div><span class="r">en</span><span>in, at</span></div>
+  <div><span class="r">su</span><span>on</span></div>
+  <div><span class="r">de</span><span>of</span></div>
+  <div><span class="r">ko</span><span>with</span></div>
+  <div><span class="r">te</span><span>to</span></div>
+  <div><span class="r">da</span><span>from, than</span></div>
+  <div><span class="r">bepu</span><span>by</span></div>
+  <div><span class="r">atu</span><span>after</span></div>
+  <div><span class="r">fore</span><span>before</span></div>
+  <div><span class="r">gewi</span><span>through</span></div>
+  <div><span class="r">rudo</span><span>around</span></div>
+  <div><span class="r">kiba</span><span>over</span></div>
+  <div><span class="r">dube</span><span>some, any</span></div>
+  <div><span class="r">tota</span><span>all, every</span></div>
+  <div><span class="r">kada</span><span>each</span></div>
+  <div><span class="r">nehi</span><span>none</span></div>
+</div>
+<p style="margin-top:12px">Quantifiers go before a singular noun: <span class="r">Dube nin ven.</span> (Some people come.)</p>
+
+<h2>Example sentences</h2>
+<ul class="ex">
+  <li><span class="r">Hola! Mi nami be Ana.</span><span class="en">Hello! My name is Ana.</span></li>
+  <li><span class="r">Mi ha dua babi.</span><span class="en">I have two children.</span></li>
+  <li><span class="r">Ayi mi pa lo amiko.</span><span class="en">Yesterday I saw a friend.</span></li>
+  <li><span class="r">Mana mi fu ven.</span><span class="en">Tomorrow I will come.</span></li>
+  <li><span class="r">Li pa no bi aku.</span><span class="en">He did not drink water.</span></li>
+  <li><span class="r">Tu wi we?</span><span class="en">Where do you live?</span></li>
+  <li><span class="r">Po sa tu no wan kan?</span><span class="en">Why don’t you want to eat?</span></li>
+  <li><span class="r">Ye go te baru.</span><span class="en">Let’s go to the market.</span></li>
+</ul>
+
+<h2>Core words</h2>
+<div class="group"><h3>Pronouns and questions</h3>
+<div class="pairs">
+  <div><span class="r">mi</span><span>I</span></div><div><span class="r">tu</span><span>you</span></div>
+  <div><span class="r">li</span><span>he, she, it</span></div><div><span class="r">ni</span><span>this</span></div>
+  <div><span class="r">na</span><span>that</span></div><div><span class="r">ki</span><span>who</span></div>
+  <div><span class="r">sa</span><span>what</span></div><div><span class="r">we</span><span>where</span></div>
+  <div><span class="r">wen</span><span>when</span></div><div><span class="r">ho</span><span>how</span></div>
+</div></div>
+<div class="group"><h3>Connectors</h3>
+<div class="pairs">
+  <div><span class="r">i</span><span>and</span></div><div><span class="r">o</span><span>or</span></div>
+  <div><span class="r">ba</span><span>but</span></div><div><span class="r">se</span><span>if</span></div>
+  <div><span class="r">ta</span><span>because</span></div><div><span class="r">po</span><span>for</span></div>
+</div></div>
+<div class="group"><h3>Verbs</h3>
+<div class="pairs">
+  <div><span class="r">be</span><span>be</span></div><div><span class="r">ha</span><span>have</span></div>
+  <div><span class="r">fa</span><span>make, do</span></div><div><span class="r">go</span><span>go</span></div>
+  <div><span class="r">ven</span><span>come</span></div><div><span class="r">lo</span><span>see</span></div>
+  <div><span class="r">son</span><span>hear</span></div><div><span class="r">di</span><span>say</span></div>
+  <div><span class="r">kon</span><span>know</span></div><div><span class="r">pen</span><span>think</span></div>
+  <div><span class="r">wan</span><span>want</span></div><div><span class="r">ama</span><span>love</span></div>
+  <div><span class="r">kan</span><span>eat</span></div><div><span class="r">bi</span><span>drink</span></div>
+  <div><span class="r">dun</span><span>sleep</span></div><div><span class="r">gi</span><span>give</span></div>
+  <div><span class="r">tan</span><span>take</span></div><div><span class="r">pon</span><span>put</span></div>
+  <div><span class="r">wi</span><span>live</span></div><div><span class="r">mo</span><span>die</span></div>
+  <div><span class="r">lan</span><span>learn</span></div><div><span class="r">ke</span><span>ask</span></div>
+  <div><span class="r">wo</span><span>work</span></div><div><span class="r">pe</span><span>play</span></div>
+  <div><span class="r">le</span><span>read</span></div><div><span class="r">ri</span><span>write</span></div>
+  <div><span class="r">wa</span><span>walk</span></div><div><span class="r">ru</span><span>run</span></div>
+  <div><span class="r">bu</span><span>buy</span></div><div><span class="r">gen</span><span>find</span></div>
+</div></div>
+<div class="group"><h3>Nouns</h3>
+<div class="pairs">
+  <div><span class="r">nin</span><span>person</span></div><div><span class="r">mama</span><span>mother</span></div>
+  <div><span class="r">papa</span><span>father</span></div><div><span class="r">babi</span><span>child</span></div>
+  <div><span class="r">amiko</span><span>friend</span></div><div><span class="r">nami</span><span>name</span></div>
+  <div><span class="r">pala</span><span>word</span></div><div><span class="r">buku</span><span>book</span></div>
+  <div><span class="r">mundo</span><span>world</span></div><div><span class="r">nagu</span><span>city</span></div>
+  <div><span class="r">domo</span><span>house</span></div><div><span class="r">pati</span><span>road</span></div>
+  <div><span class="r">kosa</span><span>thing</span></div><div><span class="r">dina</span><span>money</span></div>
+  <div><span class="r">koma</span><span>food</span></div><div><span class="r">aku</span><span>water</span></div>
+  <div><span class="r">foga</span><span>fire</span></div><div><span class="r">tera</span><span>earth</span></div>
+  <div><span class="r">sola</span><span>sun</span></div><div><span class="r">luna</span><span>moon</span></div>
+  <div><span class="r">ti</span><span>time</span></div><div><span class="r">dia</span><span>day</span></div>
+  <div><span class="r">noku</span><span>night</span></div><div><span class="r">ani</span><span>animal</span></div>
+  <div><span class="r">abo</span><span>tree</span></div><div><span class="r">koro</span><span>body</span></div>
+  <div><span class="r">kapo</span><span>head</span></div><div><span class="r">oko</span><span>eye</span></div>
+  <div><span class="r">mano</span><span>hand</span></div><div><span class="r">kori</span><span>heart</span></div>
+</div></div>
+<div class="group"><h3>Adjectives</h3>
+<div class="pairs">
+  <div><span class="r">gura</span><span>big</span></div><div><span class="r">piko</span><span>small</span></div>
+  <div><span class="r">bon</span><span>good</span></div><div><span class="r">mala</span><span>bad</span></div>
+  <div><span class="r">nowa</span><span>new</span></div><div><span class="r">olo</span><span>old</span></div>
+  <div><span class="r">kali</span><span>hot</span></div><div><span class="r">kolo</span><span>cold</span></div>
+  <div><span class="r">mula</span><span>many</span></div><div><span class="r">tota</span><span>all</span></div>
+</div></div>
+<div class="group"><h3>Everyday phrases</h3>
+<div class="pairs">
+  <div><span class="r">hola</span><span>hello</span></div><div><span class="r">adi</span><span>goodbye</span></div>
+  <div><span class="r">gasi</span><span>thanks</span></div><div><span class="r">pele</span><span>please</span></div>
+  <div><span class="r">sori</span><span>sorry</span></div><div><span class="r">si</span><span>yes</span></div>
+  <div><span class="r">hodi</span><span>today</span></div><div><span class="r">ayi</span><span>yesterday</span></div>
+  <div><span class="r">mana</span><span>tomorrow</span></div><div><span class="r">hi</span><span>here</span></div>
+</div></div>
+<p class="note">Word forms are version 0.1 and may still change as Ros grows.</p>
+</main>
+</body>
+</html>
