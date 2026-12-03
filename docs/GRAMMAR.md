@@ -98,4 +98,4 @@ Feeling adjectives used with `be`: `sadi` (sad), `iga` (angry). Examples: `Mi be
 
 ## 10. Count audit
 
-The creator-supplied category headings total 509 category entries. The deduplicated repository inventory contains 479 unique lexical forms, including the two multiword prepositional phrases. The category total and unique-form count are different; the discrepancy is recorded rather than filled with invented vocabulary.
+The creator-supplied category headings total 509 category entries. The audited repository inventory contains 482 lexical forms: 479 single-word spellings and three multiword phrases (`te indo`, `da afu`, and `fa mo`). The category total and unique-form count are different; the discrepancy is recorded rather than filled with invented vocabulary.
