@@ -20,6 +20,8 @@ Stress falls on the **second-to-last syllable** (penultimate stress).
 
 **Ros** is the one stated exception.
 
+The present tense has no tense particle. Time expressions such as **ayi** (yesterday), **hodi** (today), and **mana** (tomorrow) may be placed at the beginning of the sentence.
+
 ## 2. Basic word order
 
 The normal word order is **Subject – Verb – Object (SVO)**.
@@ -30,6 +32,8 @@ There are no verb conjugations. Particles appear immediately before the verb:
 - **pa** — past
 - **fu** — future
 - **no** — negation
+
+For a negated past or future verb, place **no** after the tense particle: **pa no** (did not) and **fu no** (will not). The present uses no tense particle, so negation is simply **no** before the verb.
 
 Examples:
 - `Tun pa lo mi domo.` — You all saw my house.
@@ -55,7 +59,7 @@ Example: `Tu nami be sa?` — What is your name?
 Only **nouns** and **personal pronouns** take plural marking.
 
 - Personal pronouns: `mi → min`, `tu → tun`, `li → lin`.
-- Nouns not ending in **n** add **-n**: `babi → babin`.
+- Nouns not ending in **n** add **-n**: `babi → babin`. After a numeral, the noun remains singular: `dua babi`.
 - Nouns ending in **n** add **-in**: `nin → ninin`.
 
 Verbs, prepositions, and demonstratives never take the plural suffix. **ni** (this) and **na** (that) remain singular.
