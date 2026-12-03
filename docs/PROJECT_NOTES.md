@@ -2,7 +2,7 @@
 
 ## Current scope
 
-Ros currently has approximately 509 entries and a documented foundation for:
+Ros currently has 509 base vocabulary entries (derived plural pronouns min, tun, lin are excluded) and a documented foundation for:
 - Sound inventory and syllable structure
 - Penultimate stress
 - SVO word order
@@ -22,6 +22,10 @@ Ros currently has approximately 509 entries and a documented foundation for:
 - `Ka li fu ven en dia?` — Will he come during the day?
 - `Dube nin ven.` — Some people come.
 - `Mula nin be hi.` — Many people are here.
+- `Mi ha hune.` — I am hungry.
+- `Li ha goso.` — She is joyful.
+- `Mi be sadi.` — I am sad.
+- `Li be iga.` — He is angry.
 - `Mi kapu go.` — I can go.
 - `Nehi nin be hi.` — Nobody is here.
 - `Mana dia be ma bon da hodi.` — Tomorrow's day is better than today.
@@ -34,7 +38,7 @@ Ros currently has approximately 509 entries and a documented foundation for:
 - Vowels are `a, e, i, o, u`; consonants are `p, t, k, b, d, g, m, n, s, f, h, l, r, w, y`.
 - Each syllable contains a vowel, may begin with one consonant, and may optionally end in `n`: `(C)V(n)`. Vowel-initial words are legal.
 - Stress falls on the penultimate syllable.
-- Feeling words also function as adjectives.
+- Feeling concepts are split by part of speech: goso, doli, hune, sede, pudo, obo, fida, sope are nouns used with ha; sadi and iga are adjectives used with be.
 - `liwe` is light in weight; `lumi` is light in brightness.
 - The approved near-homophone replacements are `hiru`, `ewa`, `pemu`, `guyo`, `tawo`, `yade`, `yafi`, `dumi`, `kemu`, `fepo`, and `tapu`.
 - Lesson 1 remains unchanged after the adjective and comparison updates.
