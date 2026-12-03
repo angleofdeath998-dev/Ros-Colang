@@ -53,7 +53,10 @@ Learn to talk about possession, past and future actions, plural nouns, and time 
 - Tense particles go before the verb: **pa** (past) and **fu** (future). The present has no tense particle.
 - To negate a past or future verb, put **no** after the tense particle: **pa no** and **fu no**.
 - **ha** means “have.”
-- Add **-n** to make a noun plural: `babi → babin`. After a number, the noun stays singular: `dua babi`.
+- Nouns not ending in **n** add **-n**: `babi → babin`.
+- Nouns ending in **n** add **-in**: `nin → ninin`.
+- Personal pronouns add **-n**: `mi → min`, `tu → tun`, `li → lin`.
+- After a number, the noun stays singular: `dua babi`.
 - There are no articles, so **domo** can mean “house,” “a house,” or “the house.”
 - Time words go at the start of the sentence: **ayi** (yesterday), **hodi** (today), **mana** (tomorrow).
 
@@ -103,7 +106,21 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 - **po sa** means “why” (literally, “for what”).
 - For comparisons, **ma + adjective + da** means “more … than”; **me** means “less … than”.
 - **kuma** means “as … as”.
+- Comparisons use **be**: `Li be ma gura da mi.` and `Li be gura kuma mi.`
+- **ma + adjective + da** means “more … than”; **me + adjective + da** means “less … than”.
+- **kuma** means “as … as”.
 - The superlative uses **ma + adjective + da tota** (“more … than all”).
+
+### Verb chains
+
+**kapu** (can), **deba** (must), and **wan** (want) take a verb directly after them:
+
+| Ros | English |
+|---|---|
+| `Mi kapu go.` | I can go. |
+| `Mi deba kan.` | I must eat. |
+| `Mi wan ven.` | I want to come. |
+| `Mi pa wan go.` | I wanted to go. |
 
 ### Commands
 
@@ -148,4 +165,4 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 1. **Ye kan koma.**
 2. **Ki ha mi buku?**
 3. **No bi aku.**
-4. **Mana be ma bon da hodi.**
+4. **Mana dia be ma bon da hodi.**
