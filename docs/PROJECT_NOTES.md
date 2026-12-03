@@ -26,8 +26,12 @@ The V8.0 design covers:
 
 - Counterfactual conditionals are explicitly deferred and are not specified.
 - `nava` and `yama` are proposed V8.0 forms and need entries in the V8.0 lexicon.
-- Complex relative-clause examples need readability validation.
-- Exact compositional templates for negative meanings such as nobody/nothing/nowhere remain open.
+- Relative markers are fronted at the start of relative clauses; embedded-question words remain in-situ.
+- Progressive negative order is `(pa/fu) + (no) + (nava) + verb`; in modal complements, `no` before the modal negates the modal.
+- V7.1 `nehi` supports `Nehi nin be hi` (“Nobody is here”); `Nehi kosa` (“Nothing”) is a compositional extension needing validation.
+- “Nowhere” still needs a general noun meaning “place”; no form has been coined or approved.
+- V8.0 adds `v` to the consonant inventory, resolving the mismatch with existing `ven`.
+- Complex relative-clause examples and longer `na` content-clause sequences need readability validation.
 - V8.0 has not replaced V7.1 as the authoritative published standard.
 
 ## Version 7.1 canonical examples
