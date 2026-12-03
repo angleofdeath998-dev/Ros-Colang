@@ -78,8 +78,7 @@ Only **nouns** and **personal pronouns** take plural marking.
 - Personal pronouns add **-n**: `mi → min`, `tu → tun`, `li → lin`.
 - Nouns not ending in **n** add **-n**: `babi → babin`.
 - Nouns ending in **n** add **-in**: `nin → ninin`.
-- Nouns not ending in **n** add **-n**: `babi → babin`. After a numeral, the noun remains singular: `dua babi`.
-- Nouns ending in **n** add **-in**: `nin → ninin`.
+- After a numeral, the noun remains singular: `dua babi`.
 
 Verbs, prepositions, and demonstratives never take the plural suffix. **ni** (this) and **na** (that) remain singular.
 
@@ -187,7 +186,7 @@ A noun after a numeral remains singular: `dua babi`.
 | paper | rimu | replaces `kami`; proposed `papi` not adopted |
 | kill | fa mo | phrase; `mata` retired |
 | around | rudo | official replacement |
-| over | ewa | replaces `ewa` |
+| over | ewa | replaces `kiba` |
 | none | nehi | official replacement |
 
 Light distinction:
