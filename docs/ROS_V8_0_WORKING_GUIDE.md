@@ -1,12 +1,12 @@
 # ROS Version 8.0 — Integrated Expanded Working Guide
 
-> **Status:** Version 8.0 is the active and approved ROS standard. Version 7.1 is retained as the historical foundation and source record.
+> **Status:** Version 8.0 is the sole authorized and current ROS standard.
 >
-> **Scope:** This file records the approved Version 8.0 design decisions with explanations, use cases, construction patterns, and examples. The original Version 7.1 grammar and lexicon remain the foundation. Counterfactual conditionals are defined in this guide under the approved `vu` construction.
+> **Scope:** This file records the approved Version 8.0 design decisions with explanations, use cases, construction patterns, and examples. The core grammar and lexicon rules are fully incorporated into this V8.0 specification. Counterfactual conditionals are defined in this guide under the approved `vu` construction.
 
 ## How to use this guide
 
-Rules identified as **V7.1 foundation** already exist in the official Version 7.1 guide. Rules identified as **V8.0 extension** are approved additions to the working specification. Examples preferentially use V7.1 vocabulary; new forms approved for V8.0 are included in the V8.0 lexicon.
+All rules in this guide are official V8.0 rules. The guide integrates the complete core system and all approved additions. All listed vocabulary is governed by the V8.0 lexicon.
 
 ## 1. Word classes and lexical records — Decision 1
 
@@ -35,7 +35,7 @@ Illustrative structure only: `amiko-buku` — friend-book, a book associated wit
 
 ### 2.2 Plural marking
 
-A compound is one noun. Attach the plural ending to the final head only, applying the V7.1 rule:
+A compound is one noun. Attach the plural ending to the final head only, applying the V8.0 rule:
 - If the head does not end in `n`, add `-n`.
 - If the head ends in `n`, add `-in`.
 
@@ -47,7 +47,7 @@ A compound may contain up to three components. A multiword phrase may be used as
 
 ### 2.4 Multiple adjectives
 
-The V7.1 adjective-after-noun rule remains. Multiple adjectives may follow the noun, and their order is flexible rather than fixed.
+The V8.0 adjective-after-noun rule remains. Multiple adjectives may follow the noun, and their order is flexible rather than fixed.
 
 `domo gura lindi` — a big beautiful house.  
 `domo lindi gura` — a beautiful big house.
@@ -64,7 +64,7 @@ The compound is a structural illustration, not a newly approved vocabulary item.
 
 ## 3. Relative clauses — Decisions 5–6 and 13–20
 
-A relative clause describes or identifies a noun, as in “the person who came” or “the book that I saw.” V8.0 reuses V7.1 question words as relative markers; no new relative-pronoun forms are needed.
+A relative clause describes or identifies a noun, as in “the person who came” or “the book that I saw.” V8.0 reuses V8.0 question words as relative markers; no new relative-pronoun forms are needed.
 
 | Marker | Relative meaning | Use |
 |---|---|---|
@@ -76,7 +76,7 @@ A relative clause describes or identifies a noun, as in “the person who came�
 
 ### 3.1 Placement and obligatory marking
 
-The relative clause immediately follows the noun phrase it modifies. The relative marker is mandatory, even when English permits omission. **The relative marker is fronted to the beginning of its relative clause.** This is distinct from embedded questions, where question words remain in-situ under the V7.1 rule.
+The relative clause immediately follows the noun phrase it modifies. The relative marker is mandatory, even when English permits omission. **The relative marker is fronted to the beginning of its relative clause.** This is distinct from embedded questions, where question words remain in-situ under the V8.0 rule.
 
 `Amiko ki pa ven.` — The friend who came.  
 `Buku sa mi pa lo.` — The book that I saw.  
@@ -84,7 +84,7 @@ The relative clause immediately follows the noun phrase it modifies. The relativ
 
 ### 3.2 Grammatical roles and prepositions
 
-A relative marker may represent a subject, direct object, or object of a preposition. Put a preposition immediately before the relative marker to preserve V7.1 preposition-before-object order.
+A relative marker may represent a subject, direct object, or object of a preposition. Put a preposition immediately before the relative marker to preserve V8.0 preposition-before-object order.
 
 `Amiko ki pa ven.` — The friend who came. (`ki` is the subject.)  
 `Buku sa mi pa lo.` — The book that I saw. (`sa` is fronted from the object position.)  
@@ -148,12 +148,12 @@ Use `na ka` before an embedded yes/no question. The complete sentence is a state
 
 ### 4.5 Embedded questions with question words
 
-Unlike relative clauses, embedded questions retain the V7.1 in-situ rule. Keep `ki`, `sa`, `we`, `wen`, and `ho` where the answer would occur; do not front them.
+Unlike relative clauses, embedded questions retain the V8.0 in-situ rule. Keep `ki`, `sa`, `we`, `wen`, and `ho` where the answer would occur; do not front them.
 
 `Mi ke na li wan sa.` — I ask what he wants.
 `Mi no kon na li wan sa.` — I do not know what he wants.
 
-This follows the V7.1 pattern `Tu wan sa?` (“What do you want?”). Treat it as a model for embedded word order; validate further examples with different main verbs.
+This follows the V8.0 pattern `Tu wan sa?` (“What do you want?”). Treat it as a model for embedded word order; validate further examples with different main verbs.
 
 ### 4.6 `na` ambiguity and reading strategy
 
@@ -166,7 +166,7 @@ In the second sentence, the first `na` introduces the content clause; the second
 
 ## 5. Conjunctions and clause linking — Decisions 25–29
 
-The forms already present in V7.1 are used: `i` = and, `o` = or, `ba` = but. V8.0 formalizes their use for words, phrases, independent clauses, and subordinate clauses. No new conjunctions are added.
+The forms already present in V8.0 are used: `i` = and, `o` = or, `ba` = but. V8.0 formalizes their use for words, phrases, independent clauses, and subordinate clauses. No new conjunctions are added.
 
 | Form | Meaning | Function |
 |---|---|---|
@@ -211,7 +211,7 @@ Do not place `no` after `nava`; `Mi pa nava no kan` is not the defined pattern.
 
 ### 6.3 Modals with progressive verbs
 
-V7.1 modal-like verbs `kapu`, `deba`, and `wan` take a bare verb. When the complement is progressive, `nava` precedes the lexical verb:
+V8.0 modal-like verbs `kapu`, `deba`, and `wan` take a bare verb. When the complement is progressive, `nava` precedes the lexical verb:
 
 `Mi wan nava kan.` — I want to be eating.
 `Mi no wan nava kan.` — I do not want to be eating.
@@ -220,13 +220,13 @@ Here `no` negates the modal (`wan`). The combined pattern for negating only the 
 
 ### 6.4 Habitual actions
 
-No dedicated habitual marker is introduced. Use context and time expressions, which V7.1 places at the beginning of the sentence.
+No dedicated habitual marker is introduced. Use context and time expressions, which V8.0 places at the beginning of the sentence.
 
 `Semu mi kan koma.` — I always eat food.
 
 ### 6.5 Modality
 
-Retain V7.1 `kapu` (can), `deba` (must), and `wan` (want), which take a bare verb directly after them. Do not add new modal verbs without a demonstrated need and a lexicon entry.
+Retain V8.0 `kapu` (can), `deba` (must), and `wan` (want), which take a bare verb directly after them. Do not add new modal verbs without a demonstrated need and a lexicon entry.
 
 `Mi kapu go.` — I can go.  
 `Mi deba kan.` — I must eat.  
@@ -261,22 +261,22 @@ The first emphasizes the subject; the second emphasizes the predicate/action. Ke
 
 ### 8.1 Negation
 
-`no` remains the sole general negative marker. Preserve V7.1 order: before the present verb; after the tense marker in past/future (`pa no`, `fu no`). No separate negative-pronoun inventory is introduced.
+`no` remains the sole general negative marker. Preserve V8.0 order: before the present verb; after the tense marker in past/future (`pa no`, `fu no`). No separate negative-pronoun inventory is introduced.
 
 `Mi no kan.` — I do not eat.  
 `Mi pa no kan.` — I did not eat.  
 `Mi fu no kan.` — I will not eat.
 
-V7.1 already provides `nehi` (“none”) as a quantifier, so negative nominal meanings are not wholly unspecified.
+V8.0 already provides `nehi` (“none”) as a quantifier, so negative nominal meanings are not wholly unspecified.
 
-`Nehi nin be hi.` — Nobody is here. (V7.1 example.)  
-`Nehi kosa.` — Nothing / no thing. (Compositional extension using V7.1 `nehi` + `kosa` “thing”; validate its use as a standalone nominal phrase.)
+`Nehi nin be hi.` — Nobody is here. (V8.0 example.)  
+`Nehi kosa.` — Nothing / no thing. (Compositional extension using V8.0 `nehi` + `kosa` “thing”; validate its use as a standalone nominal phrase.)
 
-For “nowhere,” V7.1 has no clearly identified general noun meaning “place.” A noun meaning “place” is a candidate V8.0 lexicon addition; it is not coined or approved here. Do not invent a form before the creator selects it.
+For “nowhere,” V8.0 has no clearly identified general noun meaning “place.” A noun meaning “place” is a candidate V8.0 lexicon addition; it is not coined or approved here. Do not invent a form before the creator selects it.
 
 ### 8.2 Demonstrative distance: `ni` and `na`
 
-V7.1 already defines `ni` as this and `na` as that. V8.0 makes the distance contrast explicit:
+V8.0 already defines `ni` as this and `na` as that. V8.0 makes the distance contrast explicit:
 - `ni`: this, near the speaker or current discourse center.
 - `na`: that, farther away.
 
@@ -316,15 +316,15 @@ Each lexicon record should contain:
 - Derivation or compound structure, if relevant
 - At least one validated example sentence
 
-V7.1's consonant list omits `v`, even though the established V7.1 lexicon contains `ven` (“come”). V8.0 resolves this internal mismatch by adding `v` to the consonant inventory.
+V8.0's consonant list omits `v`, even though the established V8.0 lexicon contains `ven` (“come”). V8.0 resolves this internal mismatch by adding `v` to the consonant inventory.
 
-**V8.0 consonants:** `p t k b d g m n s f h l r w y v`. Vowels remain `a e i o u`; the syllable pattern remains `(C)V(n)` and stress remains penultimate. `ven` is therefore valid under the corrected V8.0 inventory, and proposed `nava` also uses permitted sounds. This is a V8.0 correction; the historical V7.1 source remains unchanged.
+**V8.0 consonants:** `p t k b d g m n s f h l r w y v`. Vowels remain `a e i o u`; the syllable pattern remains `(C)V(n)` and stress remains penultimate. `ven` is therefore valid under the corrected V8.0 inventory, and proposed `nava` also uses permitted sounds. This is a V8.0 correction; the historical V8.0 source remains unchanged.
 
 ## 9. Practical construction workflow
 
 When composing or reviewing a V8.0 sentence:
 
-1. Identify the main clause and preserve SVO order unless a known V7.1 construction applies.
+1. Identify the main clause and preserve SVO order unless a known V8.0 construction applies.
 2. Check the lexicon category; do not assume an unrecorded secondary use.
 3. Place tense, negation, aspect, and lexical verb in the defined order: `(pa/fu) + (no) + (nava) + verb`.
 4. For modal complements, put `nava` before the lexical verb; use `no` before the modal when negating the modal.
@@ -343,7 +343,7 @@ When composing or reviewing a V8.0 sentence:
 | `nava` and `yama` | Proposed new forms; add to the V8.0 lexicon and validate across sentence environments. |
 | Progressive negation | Explicit order: `(pa/fu) + (no) + (nava) + verb`. |
 | Modal + progressive | `modal + nava + verb`; `no` before modal negates the modal. Other scope remains open. |
-| `nehi` nominal use | `nehi nin` is supported by V7.1; `nehi kosa` is a compositional extension to validate. |
+| `nehi` nominal use | `nehi nin` is supported by V8.0; `nehi kosa` is a compositional extension to validate. |
 | “Nowhere” | Requires a general noun meaning “place”; candidate lexicon addition, not yet coined. |
 | V8.0 phonology | Adds `v`, resolving the mismatch with existing `ven`. |
 | `na` ambiguity | Syntax resolves it; longer strings need readability testing. |
@@ -351,7 +351,7 @@ When composing or reviewing a V8.0 sentence:
 | Negative expressions | `no` remains the sole negative marker; exact compositional templates for nobody/nothing/nowhere remain open. |
 | Compound morphology | Rule defined; test real compounds, especially heads ending in `n`. |
 | Counterfactual conditionals | Approved: `se` introduces the condition; `vu` marks counterfactuality in each clause. |
-| Version status | V8.0 is active; V7.1 remains as historical foundation. |
+| Version status | V8.0 is active; V8.0 remains as historical foundation. |
 
 This is the active V8.0 specification. It defines the approved grammar and lexicon additions; open edge-case validation is explicitly identified rather than treated as settled.
 
