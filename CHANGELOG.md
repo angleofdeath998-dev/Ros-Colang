@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 8.0 — Expanded working specification (not yet official)
+## Version 8.0 — Active standard
 
 - Added an expanded working guide documenting approved design decisions 1–42 with explanations, use cases, construction patterns, and examples.
 - Defined controlled word-class flexibility through explicit lexicon metadata; no new word-class endings.
@@ -13,8 +13,8 @@
 - Confirmed no question-tag particle; alternative questions use `o`.
 - Retained `no` as the sole general negative marker and clarified the near/far contrast between `ni` and `na`.
 - Documented pronoun-reference guidance, punctuation, capitalization, and lexicon registration policy.
-- **Counterfactual conditionals explicitly deferred.**
-- **Version 7.1 remains the authoritative published guide.** V8.0 is a working extension pending validation and formal adoption.
+- Added approved counterfactual conditionals with particle `vu`.
+- **Version 8.0 is the active standard.** Version 7.1 is retained as historical source material.
 
 ### V8.0 clarification pass — relative clauses, aspect, phonology, and negative nominals
 
@@ -45,3 +45,13 @@
 ## Historical versions
 
 Earlier Version 7.0 and Version 6.x revision notes are retained below as historical records.
+
+
+### V8.0 approval update — grammar and Batch 1 lexicon
+
+- Approved `vu` as the counterfactual/irrealis particle, with order `(pa/fu) + vu + no + nava + verb`.
+- Approved sentence-initial adverbs; when both sentence adverb and time expression occur, default order is adverb + time + subject.
+- Approved `pare` (place) and `wayo` (way/manner) as nouns supporting place and manner relative clauses.
+- Approved `mutu` (each other) as reciprocal pronoun and `oti` (self) as reflexive pronoun; neither takes personal-pronoun plural marking.
+- Added all 53 approved Batch 1 vocabulary entries, bringing the V8.0 inventory to 565 lexical forms including inherited multiword phrases.
+- Promoted V8.0 from working specification to active standard; V7.1 is preserved as historical foundation.
