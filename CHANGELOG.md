@@ -1,5 +1,14 @@
 # Changelog
 
+## Version 7.0 — Consolidated audit and clean lexicon
+
+- Rebuilt the active lexicon as one alphabetical list with each spelling appearing once.
+- Audited the current repository tables: 477 unique single-word spellings plus two multiword prepositional phrases (479 lexical forms).
+- Preserved the creator-supplied 509 category total as a separate figure; the difference is not filled with invented vocabulary.
+- Rebuilt grammar reference and lesson alignment; corrected quantifier classification and removed obsolete mixed-feeling descriptions.
+- Added full preposition list and current vocabulary decisions.
+
+
 ## Version 7.0 — Official language guide
 
 - Declared Version 7.0 the authority, replacing all earlier versions.
