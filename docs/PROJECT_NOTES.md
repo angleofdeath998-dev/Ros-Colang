@@ -2,7 +2,7 @@
 
 ## Current scope
 
-Ros currently has 509 base vocabulary entries (derived plural pronouns min, tun, lin are excluded) and a documented foundation for:
+Ros currently has 509 category entries in the creator's supplied count; the audited consolidated inventory has 479 lexical forms (477 single-word spellings and two phrases) and a documented foundation for:
 - Sound inventory and syllable structure
 - Penultimate stress
 - SVO word order
@@ -78,3 +78,8 @@ These observations are recorded for review only. They do not authorize further r
 ## Version 7.0 authority update
 
 The creator's Version 7.0 guide supersedes all earlier editions. Its supplied category counts total 509. Derived plural pronouns `min`, `tun`, and `lin` are excluded as base entries. `mula` and `tota` are quantifiers only and precede singular nouns. The superlative pattern is `be + ma + adjective + da tota`. The complete preposition set includes `sin`, `po`, `sobe`, `baho`, and `enti`. Time words go at sentence start. `liwe` is light in weight; `lumi` is light in brightness. “Kill” is `fa mo`; `mata`, `sensa`, `nuwe`, `mati`, and `kami` are retired.
+
+
+## Version 7.0 audit result
+
+The 509 category total is retained as the creator-supplied category count, not represented as a unique-spelling count. The active table inventory deduplicates to 479 lexical forms including two phrases. Do not invent missing entries to force the unique count to 509. Version 7.0 rules govern: mula/tota are quantifiers only; feeling nouns use ha, sadi/iga use be; time words go first; superlative is be + ma + adjective + da tota; liwe/lumi are weight/brightness respectively; fa mo means kill.
