@@ -4,7 +4,7 @@ Version 7.0 is the authority and supersedes every earlier edition.
 
 ## Count reconciliation
 
-The creator-supplied category headings add to **509 category entries**. A deduplication audit of the repository's active vocabulary tables finds **479 unique lexical forms**, including the two multiword prepositional phrases below. The difference is due to cross-listing and category-count inconsistencies in the supplied source; no 30 additional forms have been invented to force a 509-unique-entry list. Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
+The creator-supplied category headings add to **509 category entries**. A deduplication audit of the repository's active vocabulary tables finds **482 lexical forms**: 479 single-word spellings and three multiword phrases (`te indo`, `da afu`, and `fa mo`). The difference is due to cross-listing and category-count inconsistencies in the supplied source; no 30 additional forms have been invented to force a 509-unique-entry list. Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
 
 ## Consolidated alphabetical lexicon
 
@@ -97,6 +97,7 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | esu | east |
 | ewa | over |
 | fa | make / do |
+| fa mo | kill (phrase) |
 | fali | file |
 | fami | family |
 | faru | far |
@@ -269,6 +270,7 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | moti | show |
 | moto | engine |
 | mu | very |
+| mula | many |
 | mubi | move |
 | muro | wall |
 | musi | music |
@@ -447,6 +449,7 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | toga | turn |
 | toki | clock |
 | tolu | crowd |
+| tota | all / every |
 | tori | bird |
 | toru | return |
 | tu | you |
