@@ -35,6 +35,8 @@ Ros is a constructed language created by the repository owner. This repository i
 
 Related distinction: `liwe` means **light (weight)**; `lumi` means **light (brightness)**.
 
+Quantifier note: `mula` means **many** and `tota` means **all/every**; both precede a singular noun and are not adjectives. The fixed expression `fa mo` means **kill**; standalone `mata` is retired.
+
 Near-homophone forms updated in this revision: `dewa → pemu`, `ayu → guyo`, `peli → tawo`, `debi → yade`, `ame → yafi`, `kusa → dumi`, `sema → kemu`, `desa → fepo`, and `sepo → tapu`. The former single-word form `mata` is retired; use `fa mo`.
 
 Other Version 7.0 decisions: `sin` (without), `po` (for), `sobe` (about), `baho` (under), and `enti` (between) are included in the preposition inventory. Time words go at the beginning of the sentence. The superlative pattern is `be + ma + adjective + da tota`.
