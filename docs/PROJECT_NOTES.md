@@ -2,7 +2,7 @@
 
 ## Current scope
 
-Ros currently has approximately 500 words and a documented foundation for:
+Ros currently has approximately 509 entries and a documented foundation for:
 - Sound inventory and syllable structure
 - Penultimate stress
 - SVO word order
@@ -21,7 +21,10 @@ Ros currently has approximately 500 words and a documented foundation for:
 - `Tun pa lo mi domo.` — You all saw my house.
 - `Ka li fu ven en dia?` — Will he come during the day?
 - `Dube nin ven.` — Some people come.
+- `Mula nin be hi.` — Many people are here.
+- `Mi kapu go.` — I can go.
 - `Nehi nin be hi.` — Nobody is here.
+- `Mana dia be ma bon da hodi.` — Tomorrow's day is better than today.
 - `Li be ma gura da mi.` — He is bigger than me.
 - `Mi domo be gura.` — My house is big.
 
@@ -31,6 +34,7 @@ Ros currently has approximately 500 words and a documented foundation for:
 - Vowel-initial words are legal under the `(C)V(n)` syllable rule.
 - Feeling words also function as adjectives.
 - `liwe` is light in weight; `lumi` is light in brightness.
+- The approved near-homophone replacements are hiru, ewa, pemu, guyo, tawo, yade, yafi, dumi, kemu, fepo, and tapu.
 - Lesson 1 remains unchanged after the adjective and comparison updates.
 
 ## Editorial cautions
