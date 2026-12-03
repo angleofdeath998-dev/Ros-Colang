@@ -625,6 +625,13 @@ Quantifiers: `dube` (some/any), `kada` (each), `nehi` (none), `tota` (all/every)
 
 The additional prepositions **te indo** (into) and **da afu** (out of) are phrases.
 
+## Comparison patterns
+
+- More than: `be + ma + adjective + da`.
+- Less than: `be + me + adjective + da`.
+- As…as: `be + adjective + kuma`.
+- Superlative: `be + ma + adjective + da tota`, as in `Ni buku be ma bon da tota.`
+
 ## Additional official quantity and comparison examples
 
 | Ros | English |
