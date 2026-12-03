@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 7.0 — Lexicon completeness correction
+
+- Added `mula` (many) and `tota` (all/every) to the consolidated lexicon; both were already defined as active quantifiers in the grammar and vocabulary notes.
+- Added the fixed expression `fa mo` (kill) to the consolidated lexicon; it was already identified as the official phrase replacing retired `mata`.
+- Corrected the audited inventory to 479 single-word spellings plus three multiword phrases (482 lexical forms total). The creator-supplied category count remains 509.
+
+
 ## Version 7.0 — Consolidated audit and clean lexicon
 
 - Rebuilt the active lexicon as one alphabetical list with each spelling appearing once.
