@@ -2,12 +2,12 @@
 
 ## Version authority
 
-**Version 8.0 is the active ROS grammar.** The V7.1 rules below form its inherited foundation, with the V8.0 changes and additions specified in this document and the [integrated V8.0 guide](ROS_V8_0_WORKING_GUIDE.md). The historical V7.1 source remains unchanged for reference.
+**Version 8.0 is the sole authorized ROS grammar.** The rules in this document and the [complete V8.0 guide](ROS_V8_0_WORKING_GUIDE.md) define the current language.
 
 ## 1. Sounds and spelling
 
 - Vowels: `a e i o u`.
-- Consonants: `p t k b d g m n s f h l r w y`.
+- Consonants: `p t k b d g m n s f h l r w y v`.
 - Syllable pattern: `(C)V(n)`. A syllable has one vowel, may begin with one consonant, and may end in `n`. Vowel-initial syllables are legal (`ama`, `oko`, `ide`).
 - Stress falls on the second-to-last syllable.
 - Each letter has one sound, spoken as written.
@@ -102,15 +102,13 @@ Feeling adjectives used with `be`: `sadi` (sad), `iga` (angry). Examples: `Mi be
 
 The active inventory contains 512 lexical forms: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`).
 
-## Version 8.0 sound and spelling additions
+## Version 8.0 sound system and lexical standards
 
-- The V7.1 consonant inventory above remains unchanged in this historical foundation.
-- V8.0 adds **v**: `p t k b d g m n s f h l r w y v`. This resolves the inherited mismatch that V7.1 already contains `ven` (“come”) although `v` is absent from its listed consonants.
-- V8.0 working spellings: `sugi` (“dirty”), replacing `suji`; and `unba` (“shadow”), replacing `umba`.
+The active consonant inventory is `p t k b d g m n s f h l r w y v`. The vowels remain `a e i o u`; syllable structure is `(C)V(n)`; stress is penultimate. The active spellings are `sugi` (dirty) and `unba` (shadow).
 
-## Version 8.0 working extension
+## Complete Version 8.0 grammar
 
-See [ROS Version 8.0 — Integrated Expanded Working Guide](ROS_V8_0_WORKING_GUIDE.md) for explanations, usage conditions, patterns, and examples for the approved V8.0 working decisions. It covers word-class metadata, compounds, relative and content clauses, reported speech, conjunctions, progressive aspect, emphasis, demonstrative distance, negation policy, reference, punctuation, and lexicon registration. Counterfactual conditionals remain deferred. V8.0 is the active standard; V7.1 is retained as historical source material.
+The [ROS Version 8.0 Complete Guide](ROS_V8_0_WORKING_GUIDE.md) defines compounds, relative and content clauses, reported speech, conjunctions, progressive aspect, emphasis, counterfactuals, sentence-initial adverbs, place/manner constructions, reciprocal/reflexive pronouns, negation, punctuation, and lexicon registration. Version 8.0 is the sole authorized standard.
 
 
 ## Version 8.0 approved grammar additions
@@ -163,4 +161,4 @@ Adverbs are sentence-initial when used as sentence-level modifiers. The entries 
 
 ## Version status
 
-V8.0 is the active version. The original V7.1 guide is retained unchanged as a historical source; its inherited rules remain in force except where V8.0 explicitly modifies or extends them.
+ROS Version 8.0 is the sole authorized and current standard. All language materials must follow this specification.
