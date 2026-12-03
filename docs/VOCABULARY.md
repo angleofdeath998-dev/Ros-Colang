@@ -382,7 +382,7 @@ These also work as adjectives.
 | fida | trust |
 | sope | surprise |
 
-## Adjectives (60)
+## Adjectives (70)
 
 The original ten adjectives plus the ten feelings above and the later adjective set are listed here. The creator specified that feeling words also work as adjectives.
 
@@ -510,7 +510,7 @@ The original ten adjectives plus the ten feelings above and the later adjective 
 
 Retired form: **mati** (morning); use **aba**.
 
-## Direction (14)
+## Direction (16)
 
 | Ros | Meaning |
 |---|---|
@@ -593,6 +593,14 @@ Retired form: **mati** (morning); use **aba**.
 | moto | engine |
 | liko | link |
 | seka | search |
+
+## Additional official words
+
+| Ros | Meaning |
+|---|---|
+| nehi | none |
+
+The example sentence `Dube nin ven.` uses **dube** (“some”); this form is recorded here as an example word pending its formal category placement.
 
 ## Additional official quantity and comparison examples
 
