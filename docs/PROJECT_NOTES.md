@@ -41,7 +41,7 @@ Ros Version 7.1 has 512 lexical forms (509 single-word entries and three phrases
 - Feeling concepts are split by part of speech: goso, doli, hune, sede, pudo, obo, fida, sope are nouns used with ha; sadi and iga are adjectives used with be.
 - `liwe` is light in weight; `lumi` is light in brightness.
 - The approved near-homophone replacements are `hiru`, `ewa`, `pemu`, `guyo`, `tawo`, `yade`, `yafi`, `dumi`, `kemu`, `fepo`, and `tapu`.
-- Lesson 1 remains unchanged after the adjective and comparison updates.
+- Lesson 1's linking rule is aligned with the Version 7.1 grammar reference.
 
 ## Editorial cautions
 
@@ -79,11 +79,11 @@ These observations are recorded for review only. They do not authorize further r
 
 Version 7.1 is now the governing source. It restores all 30 nouns omitted from Version 7.0 and reconciles the lexicon at 512 forms: 509 single-word entries plus `te indo`, `da afu`, and `fa mo`. The restored nouns are listed in the Version 7.1 guide and in `docs/VOCABULARY.md`. `be` links a subject to a noun, adjective, name, or feeling.
 
-## Version 7.0 authority update
+## Version 7.0 authority update (historical)
 
-The creator's Version 7.0 guide supersedes all earlier editions. Its supplied category counts total 509. Derived plural pronouns `min`, `tun`, and `lin` are excluded as base entries. `mula` and `tota` are quantifiers only and precede singular nouns. The superlative pattern is `be + ma + adjective + da tota`. The complete preposition set includes `sin`, `po`, `sobe`, `baho`, and `enti`. Time words go at sentence start. `liwe` is light in weight; `lumi` is light in brightness. “Kill” is `fa mo`; `mata`, `sensa`, `nuwe`, `mati`, and `kami` are retired.
+At that time, the creator's Version 7.0 guide superseded earlier editions. Version 7.1 now replaces it. Its supplied category counts total 509. Derived plural pronouns `min`, `tun`, and `lin` are excluded as base entries. `mula` and `tota` are quantifiers only and precede singular nouns. The superlative pattern is `be + ma + adjective + da tota`. The complete preposition set includes `sin`, `po`, `sobe`, `baho`, and `enti`. Time words go at sentence start. `liwe` is light in weight; `lumi` is light in brightness. “Kill” is `fa mo`; `mata`, `sensa`, `nuwe`, `mati`, and `kami` are retired.
 
 
 ## Superseded Version 7.0 audit result
 
-The 509 category total is retained as the creator-supplied category count, not represented as a unique-spelling count. The corrected active inventory contains 482 lexical forms: 479 single-word spellings and three phrases (`te indo`, `da afu`, and `fa mo`). Do not invent missing entries to force the unique count to 509. Version 7.0 rules govern: mula/tota are quantifiers only; feeling nouns use ha, sadi/iga use be; time words go first; superlative is be + ma + adjective + da tota; liwe/lumi are weight/brightness respectively; fa mo means kill.
+The 509 category total is retained as the creator-supplied category count, not represented as a unique-spelling count. The corrected active inventory contains 482 lexical forms: 479 single-word spellings and three phrases (`te indo`, `da afu`, and `fa mo`). Do not invent missing entries to force the unique count to 509. This is a historical audit result superseded by Version 7.1; current rules are defined in the Version 7.1 sections above. mula/tota are quantifiers only; feeling nouns use ha, sadi/iga use be; time words go first; superlative is be + ma + adjective + da tota; liwe/lumi are weight/brightness respectively; fa mo means kill.
