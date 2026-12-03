@@ -2,7 +2,7 @@
 
 ## Current authority
 
-ROS Version 7.1 remains the authoritative published guide. The active inventory contains 512 lexical forms (509 single-word entries and three phrases). Version 7.1 restores the 30-noun category omitted from Version 7.0.
+ROS Version 8.0 is the active standard. Version 7.1 remains the historical foundation and is preserved unchanged as a source record. The active inventory contains 512 lexical forms (509 single-word entries and three phrases). Version 7.1 restores the 30-noun category omitted from Version 7.0.
 
 ## Version 8.0 working specification
 
@@ -24,15 +24,15 @@ The V8.0 design covers:
 
 ### Boundaries and validation
 
-- Counterfactual conditionals are explicitly deferred and are not specified.
-- `nava` and `yama` are proposed V8.0 forms and need entries in the V8.0 lexicon.
+- Counterfactual conditionals are approved with `vu` following optional tense and preceding negation/aspect/verb.
+- `nava`, `yama`, and `vu` are approved V8.0 grammar particles.
 - Relative markers are fronted at the start of relative clauses; embedded-question words remain in-situ.
 - Progressive negative order is `(pa/fu) + (no) + (nava) + verb`; in modal complements, `no` before the modal negates the modal.
 - V7.1 `nehi` supports `Nehi nin be hi` (“Nobody is here”); `Nehi kosa` (“Nothing”) is a compositional extension needing validation.
 - “Nowhere” still needs a general noun meaning “place”; no form has been coined or approved.
 - V8.0 adds `v` to the consonant inventory, resolving the mismatch with existing `ven`.
 - Complex relative-clause examples and longer `na` content-clause sequences need readability validation.
-- V8.0 has not replaced V7.1 as the authoritative published standard.
+- V8.0 is the active standard; V7.1 is retained as historical source material.
 
 ### V8.0 spelling and phonology corrections
 
@@ -71,3 +71,12 @@ The V8.0 design covers:
 ## Editorial cautions
 
 Preserve creator-supplied vocabulary and examples. Do not silently alter spellings or invent grammar. New forms must be registered and version-labelled. V8.0 working rules must not be described as official V7.1 rules.
+
+
+### Approved V8.0 grammar and vocabulary additions
+
+- `vu` marks counterfactual/irrealis meaning: `(pa/fu) + vu + no + nava + verb`; tense is optional.
+- Sentence-level adverbs may be sentence-initial. With both an adverb and time expression, default to adverb + time + subject.
+- `pare` = place [noun]; `wayo` = way/manner [noun].
+- `mutu` = each other [reciprocal pronoun]; `oti` = self [reflexive pronoun]. These do not take personal-pronoun plural marking.
+- All 53 entries in V8.0 Batch 1 are approved and active. The inherited 512-form foundation plus 53 additions gives 565 lexical forms.
