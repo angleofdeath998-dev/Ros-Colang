@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 7.1 — Corrected complete edition
+
+- Restored the complete 30-noun category omitted from the Version 7.0 lexicon: `nin`, `mama`, `papa`, `babi`, `amiko`, `nami`, `pala`, `buku`, `mundo`, `nagu`, `domo`, `pati`, `kosa`, `dina`, `koma`, `aku`, `foga`, `tera`, `sola`, `luna`, `ti`, `dia`, `noku`, `ani`, `abo`, `koro`, `kapo`, `oko`, `mano`, and `kori`.
+- Updated the complete inventory to 512 lexical forms: 509 single-word entries and three phrases (`te indo`, `da afu`, `fa mo`).
+- Clarified that `be` links a subject to a noun, adjective, name, or feeling.
+- Version 7.1 supersedes Version 7.0 as the governing source.
+
 ## Version 7.0 — Lexicon completeness correction
 
 - Added `mula` (many) and `tota` (all/every) to the consolidated lexicon; both were already defined as active quantifiers in the grammar and vocabulary notes.
