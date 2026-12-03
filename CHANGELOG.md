@@ -1,5 +1,18 @@
 # Changelog
 
+## Version 6.1 — Consolidated rules and vocabulary corrections
+
+- Added complete number construction rules for teens, tens, hundreds, and descending place-value chains.
+- Added the full preposition set and the phrases `te indo` (into) and `da afu` (out of).
+- Added quantifier placement and singular-noun agreement for `dube`, `kada`, `nehi`, `tota`, and `mula`.
+- Documented `ye` and verb chains with `kapu`, `deba`, and `wan`.
+- Completed plural rules for pronouns and nouns ending in `n`.
+- Clarified that comparisons use `be`.
+- Corrected Lesson 3 Practice 4 to `Mana dia be ma bon da hodi.`
+- Retired `sensa`, `nuwe`, `mati`, `kami`, and `mata`; added the official replacement forms and additional function words.
+- Applied the approved near-homophone updates: `hiru`, `ewa`, `pemu`, `guyo`, `tawo`, `yade`, `yafi`, `dumi`, `kemu`, `fepo`, and `tapu`.
+- Current project description: approximately 509 entries.
+
 ## Version 6.0 — Adjectives, comparison, and final renames
 
 - Added adjective-after-noun order: `domo gura`.
@@ -8,7 +21,6 @@
 - Finalized `around → rudo`, `over → kiba`, and `none → nehi`.
 - Added examples: `Dube nin ven.`, `Nehi nin be hi.`, `Li be ma gura da mi.`, `Mi domo be gura.`
 - Lesson 1 remains unchanged.
-- Current description: approximately 500 words, with sound system, plurals, possession, tense, questions, comparison, and numbers.
 
 ## Version 5.0 — Final core vocabulary decisions and Lesson 1
 
@@ -24,7 +36,6 @@
 - Nouns ending in `n` form the plural with `-in`.
 - Clarified numerals leave the following noun singular.
 - Clarified owner-first possession without a possessive particle.
-- Recorded proposed alternatives for near-homophones; these proposals were later resolved in Version 5.0.
 
 ## Version 3.0 — Expanded vocabulary
 
