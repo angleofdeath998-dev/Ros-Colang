@@ -1,10 +1,12 @@
-# Ros Colang
+# Ros Colang — Official Language Guide, Version 7.0
 
 Ros is a constructed language created by the repository owner. This repository is the canonical home for its sound system, grammar, vocabulary, and lessons.
 
 > The creator's original project statement is retained in spirit: Ros is a language they have created, and they hope this project succeeds.
 
 ## Current status
+
+**Version 7.0 is the current authority and supersedes all earlier editions.** The supplied category totals sum to 509 entries; repeated forms appearing in multiple grammatical categories are cross-listed.
 
 - 509 current base vocabulary entries (derived plural pronouns are excluded).
 - Defined sound inventory and syllable structure.
@@ -34,6 +36,8 @@ Ros is a constructed language created by the repository owner. This repository i
 Related distinction: `liwe` means **light (weight)**; `lumi` means **light (brightness)**.
 
 Near-homophone forms updated in this revision: `dewa → pemu`, `ayu → guyo`, `peli → tawo`, `debi → yade`, `ame → yafi`, `kusa → dumi`, `sema → kemu`, `desa → fepo`, and `sepo → tapu`. The former single-word form `mata` is retired; use `fa mo`.
+
+Other Version 7.0 decisions: `sin` (without), `po` (for), `sobe` (about), `baho` (under), and `enti` (between) are included in the preposition inventory. Time words go at the beginning of the sentence. The superlative pattern is `be + ma + adjective + da tota`.
 
 ## Editorial policy
 
