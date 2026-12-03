@@ -2,6 +2,11 @@
 
 ## Version 6.1 — Consolidated rules and vocabulary corrections
 
+- Classified mula and tota as quantifiers only; both precede a singular noun.
+- Split feeling concepts into eight nouns used with ha and two adjectives (sadi, iga) used with be.
+- Corrected superlative formula to be + ma + adjective + da tota.
+- Defined the 509 count as base entries, excluding derived plural pronouns min, tun, and lin.
+
 - Added complete number construction rules for teens, tens, hundreds, and descending place-value chains.
 - Added the full preposition set and the phrases `te indo` (into) and `da afu` (out of).
 - Added quantifier placement and singular-noun agreement for `dube`, `kada`, `nehi`, `tota`, and `mula`.
