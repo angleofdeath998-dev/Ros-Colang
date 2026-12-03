@@ -2,9 +2,9 @@
 
 ## Current authority
 
-ROS Version 8.0 is the active standard. Version 7.1 remains the historical foundation and is preserved unchanged as a source record. The active inventory contains 512 lexical forms (509 single-word entries and three phrases). Version 7.1 restores the 30-noun category omitted from Version 7.0.
+ROS Version 8.0 is the sole authorized and current standard. Its active lexicon contains 565 lexical forms.
 
-## Version 8.0 working specification
+## Version 8.0 specification
 
 The repository now records an expanded V8.0 working specification in [docs/ROS_V8_0_WORKING_GUIDE.md](ROS_V8_0_WORKING_GUIDE.md). It explains the approved design decisions with use guidance, construction patterns, examples, and open validation notes.
 
@@ -15,14 +15,14 @@ The V8.0 design covers:
 - Content clauses introduced by `na`; direct and indirect speech
 - Independent tense in reported clauses and embedded yes/no questions with `na ka`
 - Existing conjunctions `i`, `o`, and `ba` used for clause linking
-- Proposed progressive particle `nava`; habitual actions remain contextual
+- Progressive particle `nava`; habitual actions remain contextual
 - Existing modality forms retained; no automatic expansion of modal verbs
-- No question-tag particle; alternatives use `o`; proposed emphasis particle `yama`
+- No question-tag particle; alternatives use `o`; emphasis particle `yama`
 - `no` retained as the sole negative marker
 - Explicit near/far distinction for `ni` / `na`
 - Pronoun clarity, standard punctuation, capitalization, and lexicon registration for new forms
 
-### Boundaries and validation
+### Remaining validation notes
 
 - Counterfactual conditionals are approved with `vu` following optional tense and preceding negation/aspect/verb.
 - `nava`, `yama`, and `vu` are approved V8.0 grammar particles.
@@ -32,7 +32,7 @@ The V8.0 design covers:
 - “Nowhere” still needs a general noun meaning “place”; no form has been coined or approved.
 - V8.0 adds `v` to the consonant inventory, resolving the mismatch with existing `ven`.
 - Complex relative-clause examples and longer `na` content-clause sequences need readability validation.
-- V8.0 is the active standard; V7.1 is retained as historical source material.
+- V8.0 is the sole authorized standard; legacy-version labels are not used in active documentation.
 
 ### V8.0 spelling and phonology corrections
 
@@ -41,7 +41,7 @@ The V8.0 design covers:
 - V8.0 adds `v` to the consonant inventory to account for inherited `ven`.
 - The original V7.1 consonant list remains unchanged as historical source material.
 
-## Version 7.1 canonical examples
+## Core ROS example sentences
 
 - `Mi wan aku.` — I want water.
 - `Tun pa lo mi domo.` — You all saw my house.
@@ -66,11 +66,11 @@ The V8.0 design covers:
 - Stress falls on the penultimate syllable.
 - Feeling nouns use `ha`; `sadi` and `iga` are adjectives used with `be`.
 - `liwe` means light in weight; `lumi` means light in brightness.
-- Version 7.1 vocabulary and rename decisions remain unchanged.
+- V8.0 spellings and vocabulary decisions govern all usage.
 
 ## Editorial cautions
 
-Preserve creator-supplied vocabulary and examples. Do not silently alter spellings or invent grammar. New forms must be registered and version-labelled. V8.0 working rules must not be described as official V7.1 rules.
+Preserve creator-supplied vocabulary and examples. Do not silently alter spellings or invent grammar. New forms must be registered and version-labelled. All active rules are V8.0 rules.
 
 
 ### Approved V8.0 grammar and vocabulary additions
