@@ -355,6 +355,15 @@ When composing or reviewing a V8.0 sentence:
 
 This is a complete working implementation of the approved design decisions, not a claim that every edge case has passed validation. Areas that still need testing are explicitly identified rather than treated as settled.
 
+## V8.0 spelling corrections
+
+| Previous spelling | Active V8.0 spelling | Meaning |
+|---|---|---|
+| `suji` | `sugi` | dirty |
+| `umba` | `unba` | shadow |
+
+Use `sugi` and `unba` in new V8.0 working material. The previous spellings are historical cross-references only.
+
 ## Source authority
 
 The original ROS Version 7.1 Corrected Complete Guide remains the governing source for the existing sound system, grammar, lessons, and 512-form active lexicon. This V8.0 file is an extension and should be read alongside that source.
