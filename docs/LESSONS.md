@@ -85,3 +85,67 @@ Learn to talk about possession, past and future actions, plural nouns, and time 
 2. **Ayi mi amiko pa bi aku.**
 3. **Mi ha tiga buku gura.**
 4. **Babin pa kan.**
+
+
+## Lesson 3 — Commands, questions, and comparisons
+
+### Goal
+
+Learn to give commands, make requests, suggest shared actions, ask different kinds of questions, and compare things.
+
+### Rules
+
+- Commands use a bare verb with no subject. Add **pele** for “please”: `Ven hi, pele.`
+- Use **no** to form a negative command: `No go!`
+- Use **ye** before the verb to mean “let’s”: `Ye kan!`
+- Yes/no questions begin with **ka**.
+- Question words (**ki**, **sa**, **we**, **wen**, **ho**) stay where the answer would go.
+- **po sa** means “why” (literally, “for what”).
+- For comparisons, **ma + adjective + da** means “more … than”; **me** means “less … than”.
+- **kuma** means “as … as”.
+- The superlative uses **ma + adjective + da tota** (“more … than all”).
+
+### Commands
+
+| Ros | English |
+|---|---|
+| `Ven hi!` | Come here! |
+| `No go!` | Don’t go! |
+| `Gi mi aku, pele.` | Give me water, please. |
+| `Ye go te baru.` | Let’s go to the market. |
+
+### Questions
+
+| Ros | English |
+|---|---|
+| `Ka tu kan?` | Are you eating? |
+| `Tu wan sa?` | What do you want? |
+| `Ki pa ven?` | Who came? |
+| `Tu wi we?` | Where do you live? |
+| `Wen li fu ven?` | When will he come? |
+| `Ho tu be?` | How are you? |
+| `Po sa tu no wan kan?` | Why don’t you want to eat? |
+
+### Comparisons
+
+| Ros | English |
+|---|---|
+| `Mi domo be ma gura da tu domo.` | My house is bigger than your house. |
+| `Luna be ma piko da sola.` | The moon is smaller than the sun. |
+| `Aku be me kali da foga.` | Water is less hot than fire. |
+| `Li be gura kuma mi.` | He is as big as me. |
+| `Ni buku be ma bon da tota.` | This book is the best. |
+
+### Practice
+
+1. Translate: “Let’s eat food.”
+2. Translate: “Who has my book?”
+3. Translate: “Don’t drink the water.”
+4. Translate: “Tomorrow’s day is better than today.”
+
+### Answers
+
+1. **Ye kan koma.**
+2. **Ki ha mi buku?**
+3. **No bi aku.**
+4. **Mana be ma bon da hodi.**
