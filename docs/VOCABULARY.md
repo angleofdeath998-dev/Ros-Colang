@@ -1,6 +1,6 @@
-# ROS — Official Lexicon, Version 7.1
+# ROS — Active Lexicon, Version 8.0
 
-Version 7.1 is the authority and supersedes every earlier edition.
+Version 8.0 is the active lexicon. The 512-form V7.1 inventory is retained as the inherited foundation; V8.0 adds the approved Batch 1 entries below.
 
 ## Version 8.0 working spelling corrections
 
@@ -9,7 +9,7 @@ Version 7.1 is the authority and supersedes every earlier edition.
 | suji | sugi | dirty |
 | umba | unba | shadow |
 
-These replacements apply to the V8.0 working lexicon. The historical V7.1 guide remains unchanged and authoritative until V8.0 is formally adopted.
+These replacements apply to the active V8.0 lexicon. The historical V7.1 source remains unchanged.
 
 ## Count reconciliation
 
@@ -643,3 +643,68 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | Li ha goso. | She is joyful. |
 | Mi be sadi. | I am sad. |
 | Li be iga. | He is angry. |
+
+
+## Version 8.0 — Approved Batch 1 (53 entries)
+
+All entries below are approved and active in V8.0. Parenthetical forms are sound/derivation references, not additional entries.
+
+| ROS | Meaning | Class |
+|---|---|---|
+| pare | place | noun |
+| wayo | way, manner | noun |
+| denu | again | adverb |
+| evo | forever | adverb |
+| yete | still, yet | adverb |
+| eda | already | adverb |
+| kunta | together | adverb |
+| bure | soon | adverb |
+| mutu | each other | reciprocal pronoun |
+| oti | self | reflexive pronoun |
+| yaro | afternoon | noun |
+| tiro | early | adjective |
+| dewo | late | adjective |
+| lado | side | noun |
+| sera | part | noun |
+| rawo | line | noun |
+| titi | point | noun |
+| hupo | edge | noun |
+| ondo | wave | noun |
+| tufa | storm | noun |
+| tuno | thunder | noun |
+| nebu | fog | noun |
+| feru | metal | noun |
+| dohe | gold | noun |
+| vidu | glass | noun |
+| dune | desert | noun |
+| vale | valley | noun |
+| hawe | garden | noun |
+| fumo | smoke | noun |
+| seni | ash | noun |
+| soga | rope | noun |
+| vosi | voice | noun |
+| lira | song | noun |
+| lingu | language | noun |
+| leta | letter | noun |
+| kusu | secret | noun |
+| beso | kiss | verb |
+| hugu | hug | verb |
+| gifa | marry | verb |
+| nuri | follow | verb |
+| nuke | happen | verb |
+| wisi | seem | verb |
+| gana | get | verb |
+| tamo | dark | adjective |
+| luso | bright | adjective |
+| mole | quiet | adjective |
+| fuwe | loud | adjective |
+| tulu | deep | adjective |
+| finu | thin | adjective |
+| gaso | sharp | adjective |
+| reko | straight | adjective |
+| weya | kind | adjective |
+| doru | brave | adjective |
+
+### Batch 1 count and classification
+
+10 grammar/pronoun entries, 8 time/space entries, 13 nature entries, 5 voice/language entries, 7 verbs, and 10 adjectives: **53 entries**. Combined with the inherited 512-form V7.1 inventory, the V8.0 working lexicon contains **565 lexical forms**, counting the three inherited multiword phrases.
