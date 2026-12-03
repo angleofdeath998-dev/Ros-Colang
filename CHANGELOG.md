@@ -28,6 +28,13 @@
 - Added guidance and examples for the two functions of `na`, and clarified that relative markers front while embedded-question words remain in-situ.
 - Replaced the malformed habitual example with `Semu mi kan koma.`
 
+### V8.0 vocabulary spelling and quick-reference alignment
+
+- Corrected `suji` → `sugi` (“dirty”) in the V8.0 working lexicon.
+- Corrected `umba` → `unba` (“shadow”) in the V8.0 working lexicon.
+- Added `v` to the V8.0 working consonant inventory for inherited `ven`; preserved the original V7.1 list.
+- Updated `index.html` to identify itself as a V8.0 working quick reference with a V7.1 authority notice.
+
 ## Version 7.1 — Corrected complete edition
 
 - Restored the complete 30-noun category omitted from the Version 7.0 lexicon.
