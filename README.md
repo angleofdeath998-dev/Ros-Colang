@@ -19,7 +19,7 @@ The active V8.0 lexicon contains 565 lexical forms: the 512 established core for
 
 ## Version 8.0 working scope
 
-The V8.0 working guide documents approved design decisions covering controlled word-class flexibility, hyphenated compounds and head-final pluralization, fronted relative-clause markers (distinct from in-situ embedded questions), content clauses and reported speech, clause linking, progressive aspect and its negation order, emphasis, questions, the existing `nehi` quantifier, demonstrative distance, pronoun reference, punctuation, and lexicon registration. V8.0 adds `v` to the consonant inventory to account for inherited `ven`; its working lexicon also corrects `suji` → `sugi` (“dirty”) and `umba` → `unba` (“shadow”). The original V7.1 consonant list remains historically unchanged.
+The official V8.0 guide documents the authorized grammar covering controlled word-class flexibility, hyphenated compounds and head-final pluralization, fronted relative-clause markers (distinct from in-situ embedded questions), content clauses and reported speech, clause linking, progressive aspect and its negation order, emphasis, questions, the existing `nehi` quantifier, demonstrative distance, pronoun reference, punctuation, and lexicon registration. V8.0 adds `v` to the consonant inventory to account for inherited `ven`; its working lexicon also corrects `suji` → `sugi` (“dirty”) and `umba` → `unba` (“shadow”). The official V8.0 consonant inventory is `p t k b d g m n s f h l r w y v`.
 
 V8.0 now includes counterfactual conditionals with `vu`, sentence-initial adverbs, relative-clause nouns `pare` and `wayo`, and the approved 53-entry Batch 1 vocabulary. `nava`, `yama`, and `vu` are registered V8.0 grammar particles.
 
