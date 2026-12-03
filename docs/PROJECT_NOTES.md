@@ -82,4 +82,4 @@ The creator's Version 7.0 guide supersedes all earlier editions. Its supplied ca
 
 ## Version 7.0 audit result
 
-The 509 category total is retained as the creator-supplied category count, not represented as a unique-spelling count. The active table inventory deduplicates to 479 lexical forms including two phrases. Do not invent missing entries to force the unique count to 509. Version 7.0 rules govern: mula/tota are quantifiers only; feeling nouns use ha, sadi/iga use be; time words go first; superlative is be + ma + adjective + da tota; liwe/lumi are weight/brightness respectively; fa mo means kill.
+The 509 category total is retained as the creator-supplied category count, not represented as a unique-spelling count. The corrected active inventory contains 482 lexical forms: 479 single-word spellings and three phrases (`te indo`, `da afu`, and `fa mo`). Do not invent missing entries to force the unique count to 509. Version 7.0 rules govern: mula/tota are quantifiers only; feeling nouns use ha, sadi/iga use be; time words go first; superlative is be + ma + adjective + da tota; liwe/lumi are weight/brightness respectively; fa mo means kill.
