@@ -166,7 +166,7 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 4. **Mana dia be ma bon da hodi.**
 
 
-## Version 7.1 — authoritative corrections
+## Version 8.0 — authoritative corrections
 
 - Restored the complete 30-noun category omitted from Version 7.0; the complete lexicon now contains 512 forms (509 single words and three phrases).
 - `be` links a subject to a noun, adjective, name, or feeling.
@@ -184,7 +184,7 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 
 ## Version 8.0 additions
 
-These lessons retain the inherited V7.1 foundations and include the approved V8.0 constructions.
+These lessons retain the inherited V8.0 foundations and include the approved V8.0 constructions.
 
 ### Counterfactuals
 
