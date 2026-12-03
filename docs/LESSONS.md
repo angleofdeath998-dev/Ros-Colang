@@ -180,3 +180,28 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 - Time words go at the beginning of the sentence.
 
 
+
+
+## Version 8.0 additions
+
+These lessons retain the inherited V7.1 foundations and include the approved V8.0 constructions.
+
+### Counterfactuals
+
+- `Se mi vu ha dina, mi vu bu domo.` — If I had money, I would buy a house.
+- `Se tu pa vu ven, mi pa vu lo tu.` — If you had come, I would have seen you.
+- Pattern: optional tense + `vu` + `no` + `nava` + lexical verb.
+
+### Sentence-initial adverbs and relative clauses
+
+- `Denu mi fu lo tu.` — I will see you again.
+- `Yete li be hi.` — He is still here.
+- `Pare we mi wi be hi.` — The place where I live is here.
+- `Wayo ho li fa ni be bon.` — The way he does this is good.
+
+### Reciprocal and reflexive pronouns
+
+- `Li lo oti.` — He sees himself.
+- `Lin lo mutu.` — They see each other.
+
+V8.0 is the active standard. Consult the V8.0 integrated guide and vocabulary for the complete rules and all 53 approved Batch 1 entries.
