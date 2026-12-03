@@ -6,7 +6,7 @@ ROS Version 8.0 is the sole authorized and current standard. Its active lexicon 
 
 ## Version 8.0 specification
 
-The repository now records an expanded V8.0 working specification in [docs/ROS_V8_0_WORKING_GUIDE.md](ROS_V8_0_WORKING_GUIDE.md). It explains the approved design decisions with use guidance, construction patterns, examples, and open validation notes.
+The repository defines the complete official V8.0 specification in [docs/ROS_V8_0_WORKING_GUIDE.md](ROS_V8_0_WORKING_GUIDE.md). It explains the approved design decisions with use guidance, construction patterns, examples, and open validation notes.
 
 The V8.0 design covers:
 - Controlled word-class flexibility with explicit lexicon metadata
@@ -28,7 +28,7 @@ The V8.0 design covers:
 - `nava`, `yama`, and `vu` are approved V8.0 grammar particles.
 - Relative markers are fronted at the start of relative clauses; embedded-question words remain in-situ.
 - Progressive negative order is `(pa/fu) + (no) + (nava) + verb`; in modal complements, `no` before the modal negates the modal.
-- V7.1 `nehi` supports `Nehi nin be hi` (“Nobody is here”); `Nehi kosa` (“Nothing”) is a compositional extension needing validation.
+- The quantifier `nehi` supports `Nehi nin be hi` (“Nobody is here”); `Nehi kosa` (“Nothing”) is a compositional extension needing validation.
 - “Nowhere” still needs a general noun meaning “place”; no form has been coined or approved.
 - V8.0 adds `v` to the consonant inventory, resolving the mismatch with existing `ven`.
 - Complex relative-clause examples and longer `na` content-clause sequences need readability validation.
