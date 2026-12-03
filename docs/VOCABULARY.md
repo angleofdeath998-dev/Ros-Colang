@@ -1,6 +1,6 @@
-# Ros Colang Vocabulary
+# ROS — Official Lexicon, Version 7.0
 
-This lexicon records 509 current base vocabulary entries. The count excludes derived plural pronouns (min, tun, lin) and other inflected forms. Cross-listed grammatical uses are not counted twice.
+Version 7.0 is authoritative and supersedes earlier editions. The supplied category counts sum to **509**. Some forms are cross-listed in more than one grammatical category; derived plural pronouns `min`, `tun`, and `lin` are grammatical forms and are not separate base entries.
 
 ## Pronouns and question words (10)
 
@@ -382,7 +382,7 @@ These are nouns, not adjectives. Use them with **ha** in the stated feeling cons
 
 ## Adjectives
 
-Only **sadi** (sad) and **iga** (angry) from the former feelings list are adjectives. Other feeling concepts remain nouns.
+`mula` (many) and `tota` (all/every) are quantifiers only, not adjectives. `sadi` (sad) and `iga` (angry) are adjectives; the other feeling concepts are nouns used with `ha`.
 
 | Ros | Meaning |
 |---|---|
@@ -447,7 +447,33 @@ Only **sadi** (sad) and **iga** (angry) from the former feelings list are adject
 | humi | wet |
 | tebi | warm |
 
-**Count note:** 509 base entries. Derived plural pronouns (min, tun, lin) are listed as grammatical forms, not additional vocabulary entries.
+**Edition count:** Version 7.0 category totals sum to 509. Cross-listed forms may appear in multiple grammatical categories; derived plural pronouns (min, tun, lin) are not additional base entries.
+
+## Prepositions and quantifiers
+
+| Ros | Meaning |
+|---|---|
+| en | in / at |
+| su | on |
+| de | of |
+| ko | with |
+| te | to |
+| da | from / than |
+| bepu | by |
+| atu | after |
+| fore | before |
+| gewi | through |
+| rudo | around |
+| ewa | over |
+| sin | without |
+| po | for |
+| sobe | about |
+| baho | under |
+| enti | between |
+| te indo | into (phrase) |
+| da afu | out of (phrase) |
+
+Quantifiers: `dube` (some/any), `kada` (each), `nehi` (none), `tota` (all/every), and `mula` (many). They precede a singular noun.
 
 ## Function words
 
@@ -613,6 +639,12 @@ The additional prepositions **te indo** (into) and **da afu** (out of) are phras
 | Li be iga. | He is angry. |
 | Li be ma gura da mi. | He is bigger than me. |
 | Mi domo be gura. | My house is big. |
+
+## Version 7.0 vocabulary notes
+
+- `liwe` = light in weight; `lumi` = light in brightness.
+- “Kill” is the phrase `fa mo`; `mata` is retired.
+- Current forms: `tidi` news, `wiso` meaning, `hiru` morning, `rimu` paper, `ewa` over, `pemu` allow, `guyo` help, `tawo` hair, `yade` weak, `yafi` arm, `dumi` grass, `kemu` seed, `fepo` decide, `tapu` stop.
 
 ## Retired or superseded forms
 
