@@ -1,670 +1,547 @@
 # ROS — Official Lexicon, Version 7.0
 
-Version 7.0 is authoritative and supersedes earlier editions. The supplied category counts sum to **509**. Some forms are cross-listed in more than one grammatical category; derived plural pronouns `min`, `tun`, and `lin` are grammatical forms and are not separate base entries.
+Version 7.0 is the authority and supersedes every earlier edition.
 
-## Pronouns and question words (10)
+## Count reconciliation
 
-| Ros | Meaning |
-|---|---|
-| mi | I |
-| tu | you |
-| li | he / she / it |
-| ni | this |
-| na | that |
-| ki | who |
-| sa | what |
-| we | where |
-| wen | when |
-| ho | how |
+The creator-supplied category headings add to **509 category entries**. A deduplication audit of the repository's active vocabulary tables finds **479 unique lexical forms**, including the two multiword prepositional phrases below. The difference is due to cross-listing and category-count inconsistencies in the supplied source; no 30 additional forms have been invented to force a 509-unique-entry list. Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
 
-Derived plural personal pronouns (excluded from the 509 base-entry count): **min** (we), **tun** (you all), **lin** (they).
+## Consolidated alphabetical lexicon
 
-## Connectors (10)
+This is the active, deduplicated list. Each spelling appears once. Retired forms are excluded.
 
 | Ros | Meaning |
 |---|---|
-| i | and |
-| o | or |
-| ba | but |
-| se | if |
-| ta | because |
-| de | of |
-| en | in |
-| su | on |
-| ko | with |
-| te | to |
-
-## Verbs (120)
-
-| Ros | Meaning |
-|---|---|
-| be | be |
-| ha | have |
-| fa | make / do |
-| go | go |
-| ven | come |
-| lo | see |
-| son | hear |
-| di | say |
-| kon | know |
-| pen | think |
-| wan | want |
-| ama | love |
-| kan | eat |
-| bi | drink |
-| dun | sleep |
-| gi | give |
-| tan | take |
-| pon | put |
-| wi | live |
-| mo | die |
-| lan | learn |
-| ke | ask |
-| wo | work |
-| pe | play |
-| le | read |
-| ri | write |
-| wa | walk |
-| ru | run |
-| bu | buy |
-| gen | find |
-| bo | open |
-| ro | close |
-| yu | use |
-| guyo | help |
-| ne | need |
-| ga | like |
-| bin | begin |
-| fi | end |
-| sen | sit |
-| tiru | stand |
-| luka | lie down |
-| peka | wait |
-| gama | call |
-| mubi | move |
-| tapu | stop |
-| toga | turn |
-| busa | push |
-| pulu | pull |
-| kari | carry |
-| tari | bring |
-| kiro | send |
-| dasi | receive |
-| guda | keep |
-| pida | lose |
-| wina | win |
-| tenta | try |
-| pemu | allow |
-| dika | tell |
-| habu | talk |
-| suku | listen |
-| loka | watch |
-| moti | show |
-| nawi | understand |
-| mimo | remember |
-| fosu | forget |
-| kero | believe |
-| sipa | hope |
-| tema | fear |
-| sinta | feel |
-| hawa | laugh |
-| buni | cry |
-| sumi | smile |
-| sali | sing |
-| dabu | dance |
-| dili | draw |
-| pinta | paint |
-| kuki | cook |
-| wasa | wash |
-| kila | clean |
-| kota | cut |
-| baki | break |
-| hena | fix |
-| bila | build |
-| gari | grow |
-| kama | change |
-| bena | become |
-| mene | belong |
-| mita | meet |
-| yisa | visit |
-| ento | enter |
-| lefu | leave |
-| ariba | arrive |
-| toru | return |
-| kaku | fall |
-| suba | rise |
-| yabo | fly |
-| nata | swim |
-| tipa | climb |
-| salu | jump |
-| toba | throw |
-| kapa | catch |
-| baku | hit |
-| sawa | save |
-| paga | pay |
-| bendi | sell |
-| bagi | share |
-| kiso | choose |
-| fepo | decide |
-| tuwa | answer |
-| yoku | study |
-| kuta | count |
-| gema | measure |
-| suno | dream |
-| wago | wake |
-| poso | rest |
-| hali | breathe |
-| taki | touch |
-| nusi | smell |
-| peso | taste |
-
-The retired form **mata** is replaced by the phrase **fa mo** for “kill”.
-
-## People (14)
-
-| Ros | Meaning |
-|---|---|
-| bani | man |
-| mela | woman |
-| sibi | sibling |
 | abu | grandparent |
-| mate | partner |
-| fami | family |
-| gupu | group |
-| tolu | crowd |
-| gesi | guest |
-| bosu | boss |
-| medi | doctor |
-| sensi | teacher |
-| kino | king |
-| waki | neighbor |
-
-## Body (15)
-
-| Ros | Meaning |
-|---|---|
-| nasa | nose |
-| boka | mouth |
-| ori | ear |
-| dena | tooth |
-| lenu | tongue |
-| tawo | hair |
-| kara | face |
-| yafi | arm |
-| lego | leg |
-| pado | foot |
-| dedo | finger |
-| baka | back |
-| kuti | skin |
-| hose | bone |
-| sagu | blood |
-
-## Nature (25)
-
-| Ros | Meaning |
-|---|---|
-| sela | sky |
-| tali | star |
-| nuba | cloud |
-| luwi | rain |
-| weno | wind |
-| nibe | snow |
-| gela | ice |
-| mari | sea |
-| riyo | river |
-| lago | lake |
-| monti | mountain |
-| hila | forest |
-| yano | field |
-| rota | stone |
-| sabu | sand |
-| hana | flower |
-| dumi | grass |
-| foli | leaf |
-| kemu | seed |
-| ari | air |
-| lumi | light (brightness) |
-| umba | shadow |
-| luti | soil |
-| ila | island |
-| hama | beach |
-
-## Food (20)
-
-| Ros | Meaning |
-|---|---|
-| pani | bread |
-| riso | rice |
-| niku | meat |
-| pesi | fish |
-| owo | egg |
-| leti | milk |
-| poma | fruit |
-| weda | vegetable |
-| sulo | salt |
-| suka | sugar |
-| oli | oil |
-| tia | tea |
-| kafe | coffee |
-| yuso | juice |
-| supa | soup |
-| tabe | meal |
-| keki | cake |
-| kesu | cheese |
-| hani | honey |
-| nuti | nut |
-
-## Home and objects (25)
-
-| Ros | Meaning |
-|---|---|
-| dowa | door |
-| wida | window |
-| ruma | room |
-| muro | wall |
-| bamu | floor |
-| teto | roof |
-| lito | bed |
-| sila | chair |
-| mesa | table |
-| kele | key |
-| dasa | knife |
-| kupa | cup |
-| disu | plate |
-| baga | bag |
-| sako | box |
-| tela | cloth |
-| hemi | shirt |
-| buti | shoe |
-| hati | hat |
-| pili | pen |
-| rimu | paper |
-| foto | picture |
-| lanpa | lamp |
-| miru | mirror |
-| toki | clock |
-
-
-
-## Places and travel (18)
-
-| Ros | Meaning |
-|---|---|
-| ale | street |
-| kuni | country |
-| wila | village |
-| lanu | school |
-| meka | shop |
-| baru | market |
-| hopi | hospital |
-| banko | bank |
-| tasi | station |
-| ponti | bridge |
-| kuru | car |
-| teno | train |
-| bota | boat |
-| hiko | plane |
-| basi | bus |
-| tiketa | ticket |
-| mapa | map |
-| tuli | trip |
-
-## Society and ideas (30)
-
-| Ros | Meaning |
-|---|---|
-| ide | idea |
-| saga | story |
-| tidi | news |
-| sati | truth / true |
-| lehe | lie |
-| kewa | question |
-| raso | reason |
-| wiso | meaning |
-| pobe | problem |
-| solu | solution |
-| nomo | rule |
-| lawa | law |
-| pasi | peace |
-| bela | war |
-| podo | power |
-| liba | freedom |
-| yusi | justice |
-| gobe | government |
-| kulu | culture |
-| tarika | history |
-| diwa | religion |
-| woka | job |
-| piso | price |
-| sana | health |
-| sute | luck |
-| yuga | game |
-| musi | music |
-| ati | art |
-| gimu | sport |
-| numa | number |
-
-
-
-## Animals (14)
-
-| Ros | Meaning |
-|---|---|
-| dogu | dog |
-| kato | cat |
-| tori | bird |
-| kaba | horse |
-| waka | cow |
-| poko | pig |
-| obi | sheep |
-| kuku | chicken |
-| rato | mouse |
-| ofi | snake |
-| buga | insect |
-| mono | monkey |
-| leon | lion |
-| oso | bear |
-
-## Feeling nouns (8)
-
-These are nouns, not adjectives. Use them with **ha** in the stated feeling constructions.
-
-| Ros | Meaning |
-|---|---|
-| goso | joy |
-| doli | pain |
-| hune | hunger |
-| sede | thirst |
-| pudo | shame |
-| obo | pride |
-| fida | trust |
-| sope | surprise |
-
-## Adjectives
-
-`mula` (many) and `tota` (all/every) are quantifiers only, not adjectives. `sadi` (sad) and `iga` (angry) are adjectives; the other feeling concepts are nouns used with `ha`.
-
-| Ros | Meaning |
-|---|---|
-| gura | big |
-| piko | small |
-| bon | good |
-| mala | bad |
-| nowa | new |
-| olo | old |
-| kali | hot |
-| kolo | cold |
-| sadi | sad |
-| iga | angry |
-| lona | long |
-| kuto | short |
-| luba | wide |
-| kise | narrow |
-| taka | high |
-| basu | low |
-| gomu | heavy |
-| liwe | light (weight) |
-| rapi | fast |
-| lenti | slow |
-| duro | hard |
-| sofe | soft |
-| fasi | easy |
-| diku | difficult |
-| kore | correct |
-| faso | wrong |
-| lindi | beautiful |
-| fewa | ugly |
-| yuni | young |
-| riko | rich |
-| poru | poor |
-| feli | happy |
-| kano | tired |
-| pena | full |
-| nulo | empty |
-| suji | dirty |
-| suwe | sweet |
-| bita | bitter |
-| asu | sour |
-| gaki | strong |
-| yade | weak |
-| segu | safe |
-| peri | dangerous |
-| meko | important |
-| ota | other |
-| sama | same |
-| difa | different |
-| rili | real |
-| posi | possible |
-| nesa | necessary |
-| pila | ready |
-| yeno | alone |
-| pole | whole |
-| pimo | first / main |
-| lasu | last |
-| sigu | next |
-| pewa | own |
-| seko | dry |
-| humi | wet |
-| tebi | warm |
-
-**Edition count:** Version 7.0 category totals sum to 509. Cross-listed forms may appear in multiple grammatical categories; derived plural pronouns (min, tun, lin) are not additional base entries.
-
-## Prepositions and quantifiers
-
-| Ros | Meaning |
-|---|---|
-| en | in / at |
-| su | on |
-| de | of |
-| ko | with |
-| te | to |
-| da | from / than |
-| bepu | by |
-| atu | after |
-| fore | before |
-| gewi | through |
-| rudo | around |
-| ewa | over |
-| sin | without |
-| po | for |
-| sobe | about |
-| baho | under |
-| enti | between |
-| te indo | into (phrase) |
-| da afu | out of (phrase) |
-
-Quantifiers: `dube` (some/any), `kada` (each), `nehi` (none), `tota` (all/every), and `mula` (many). They precede a singular noun.
-
-## Function words
-
-| Ros | Meaning |
-|---|---|
-| mu | very |
-| ma | more |
-| me | less |
-| to | also |
-| yo | only |
-| nu | now |
-| pu | then |
-| semu | always |
-| hi | here |
-| la | there |
-| si | yes |
-| hola | hello |
 | adi | goodbye |
-| gasi | thanks |
-| pele | please |
-| sori | sorry |
-| sin | without |
-| po | for |
-| sobe | about |
-| da | from |
-| baho | under |
-| enti | between |
-| kuma | like / as |
-| kapu | can |
-| deba | must |
-
-## Time (12)
-
-| Ros | Meaning |
-|---|---|
-| hodi | today |
-| ayi | yesterday |
-| mana | tomorrow |
-| wiko | week |
-| mese | month |
-| anu | year |
-| hori | hour |
-| mini | minute |
-| sekun | second |
-| hiru | morning |
-| wesi | evening |
-| sesu | season |
-
-
-
-## Direction (16)
-
-| Ros | Meaning |
-|---|---|
-| nota | north |
-| sudi | south |
-| esu | east |
-| owe | west |
-| sini | left |
-| dese | right |
-| fente | front |
-| upi | up |
-| dobe | down |
-| pega | near |
-| faru | far |
-| indo | inside |
 | afu | outside |
-| mida | center |
-| rudo | around |
-| ewa | over |
-
-## Numbers (14)
-
-| Ros | Meaning |
-|---|---|
-| sero | 0 |
-| uni | 1 |
-| dua | 2 |
-| tiga | 3 |
-| kuwa | 4 |
-| pano | 5 |
-| seki | 6 |
-| sapa | 7 |
-| oto | 8 |
-| nobi | 9 |
-| deka | 10 |
-| kenta | 100 |
-| mili | 1000 |
-| hafu | half |
-
-## Colors (10)
-
-| Ros | Meaning |
-|---|---|
-| rubi | red |
-| bilu | blue |
-| wiri | green |
-| kito | yellow |
-| nigu | black |
-| yuki | white |
-| buro | brown |
-| gisi | gray |
-| pinku | pink |
-| oran | orange |
-
-## Technology (24)
-
-| Ros | Meaning |
-|---|---|
-| konpu | computer |
-| fono | phone |
-| neto | internet |
-| sito | website |
-| misa | message |
-| meli | email |
-| fali | file |
-| pasu | password |
-| sika | screen |
-| boto | button |
-| bate | battery |
-| fotu | camera |
-| bidi | video |
-| soni | sound |
+| ale | street |
+| ama | love |
+| anu | year |
 | apu | app |
-| dato | data |
-| kodi | code |
-| robo | robot |
-| mentu | mind |
-| masin | machine |
-| elo | electricity |
-| moto | engine |
-| liko | link |
-| seka | search |
-
-## Additional official words
-
-| Ros | Meaning |
-|---|---|
-| bepu | by |
+| ari | air |
+| ariba | arrive |
+| asu | sour |
+| ati | art |
 | atu | after |
-| fore | before |
-| gewi | through |
-| rudo | around |
-| ewa | over |
+| ayi | yesterday |
+| ba | but |
+| baga | bag |
+| bagi | share |
+| baho | under |
+| baka | back |
+| baki | break |
+| baku | hit |
+| bamu | floor |
+| bani | man |
+| banko | bank |
+| baru | market |
+| basi | bus |
+| basu | low |
+| bate | battery |
+| be | be |
+| bela | war |
+| bena | become |
+| bendi | sell |
+| bepu | by |
+| bi | drink |
+| bidi | video |
+| bila | build |
+| bilu | blue |
+| bin | begin |
+| bita | bitter |
+| bo | open |
+| boka | mouth |
+| bon | good |
+| bosu | boss |
+| bota | boat |
+| boto | button |
+| bu | buy |
+| buga | insect |
+| buni | cry |
+| buro | brown |
+| busa | push |
+| buti | shoe |
+| da | from / than |
+| da afu | out of (phrase) |
+| dabu | dance |
+| dasa | knife |
+| dasi | receive |
+| dato | data |
+| de | of |
+| deba | must |
+| dedo | finger |
+| deka | 10 |
+| dena | tooth |
+| dese | right |
+| di | say |
+| difa | different |
+| dika | tell |
+| diku | difficult |
+| dili | draw |
+| disu | plate |
+| diwa | religion |
+| dobe | down |
+| dogu | dog |
+| doli | pain |
+| dowa | door |
+| dua | 2 |
 | dube | some / any |
+| dumi | grass |
+| dun | sleep |
+| duro | hard |
+| elo | electricity |
+| en | in |
+| enti | between |
+| ento | enter |
+| esu | east |
+| ewa | over |
+| fa | make / do |
+| fali | file |
+| fami | family |
+| faru | far |
+| fasi | easy |
+| faso | wrong |
+| feli | happy |
+| fente | front |
+| fepo | decide |
+| fewa | ugly |
+| fi | end |
+| fida | trust |
+| foli | leaf |
+| fono | phone |
+| fore | before |
+| fosu | forget |
+| foto | picture |
+| fotu | camera |
+| ga | like |
+| gaki | strong |
+| gama | call |
+| gari | grow |
+| gasi | thanks |
+| gela | ice |
+| gema | measure |
+| gen | find |
+| gesi | guest |
+| gewi | through |
+| gi | give |
+| gimu | sport |
+| gisi | gray |
+| go | go |
+| gobe | government |
+| gomu | heavy |
+| goso | joy |
+| guda | keep |
+| gupu | group |
+| gura | big |
+| guyo | help |
+| ha | have |
+| habu | talk |
+| hafu | half |
+| hali | breathe |
+| hama | beach |
+| hana | flower |
+| hani | honey |
+| hati | hat |
+| hawa | laugh |
+| hemi | shirt |
+| hena | fix |
+| hi | here |
+| hiko | plane |
+| hila | forest |
+| hiru | morning |
+| ho | how |
+| hodi | today |
+| hola | hello |
+| hopi | hospital |
+| hori | hour |
+| hose | bone |
+| humi | wet |
+| hune | hunger |
+| i | and |
+| ide | idea |
+| iga | angry |
+| ila | island |
+| indo | inside |
+| kaba | horse |
 | kada | each |
+| kafe | coffee |
+| kaku | fall |
+| kali | hot |
+| kama | change |
+| kan | eat |
+| kano | tired |
+| kapa | catch |
+| kapu | can |
+| kara | face |
+| kari | carry |
+| kato | cat |
+| ke | ask |
+| keki | cake |
+| kele | key |
+| kemu | seed |
+| kenta | 100 |
+| kero | believe |
+| kesu | cheese |
+| kewa | question |
+| ki | who |
+| kila | clean |
+| kino | king |
+| kiro | send |
+| kise | narrow |
+| kiso | choose |
+| kito | yellow |
+| ko | with |
+| kodi | code |
+| kolo | cold |
+| kon | know |
+| konpu | computer |
+| kore | correct |
+| kota | cut |
+| kuki | cook |
+| kuku | chicken |
+| kulu | culture |
+| kuma | like / as |
+| kuni | country |
+| kupa | cup |
+| kuru | car |
+| kuta | count |
+| kuti | skin |
+| kuto | short |
+| kuwa | 4 |
+| la | there |
+| lago | lake |
+| lan | learn |
+| lanpa | lamp |
+| lanu | school |
+| lasu | last |
+| lawa | law |
+| le | read |
+| lefu | leave |
+| lego | leg |
+| lehe | lie |
+| lenti | slow |
+| lenu | tongue |
+| leon | lion |
+| leti | milk |
+| li | he / she / it |
+| liba | freedom |
+| liko | link |
+| lindi | beautiful |
+| lito | bed |
+| liwe | light (weight) |
+| lo | see |
+| loka | watch |
+| lona | long |
+| luba | wide |
+| luka | lie down |
+| lumi | light (brightness) |
+| luti | soil |
+| luwi | rain |
+| ma | more |
+| mala | bad |
+| mana | tomorrow |
+| mapa | map |
+| mari | sea |
+| masin | machine |
+| mate | partner |
+| me | less |
+| medi | doctor |
+| meka | shop |
+| meko | important |
+| mela | woman |
+| meli | email |
+| mene | belong |
+| mentu | mind |
+| mesa | table |
+| mese | month |
+| mi | I |
+| mida | center |
+| mili | 1000 |
+| mimo | remember |
+| mini | minute |
+| miru | mirror |
+| misa | message |
+| mita | meet |
+| mo | die |
+| mono | monkey |
+| monti | mountain |
+| moti | show |
+| moto | engine |
+| mu | very |
+| mubi | move |
+| muro | wall |
+| musi | music |
+| na | that |
+| nasa | nose |
+| nata | swim |
+| nawi | understand |
+| ne | need |
 | nehi | none |
+| nesa | necessary |
+| neto | internet |
+| ni | this |
+| nibe | snow |
+| nigu | black |
+| niku | meat |
+| nobi | 9 |
+| nomo | rule |
+| nota | north |
+| nowa | new |
+| nu | now |
+| nuba | cloud |
+| nulo | empty |
+| numa | number |
+| nusi | smell |
+| nuti | nut |
+| o | or |
+| obi | sheep |
+| obo | pride |
+| ofi | snake |
+| oli | oil |
+| olo | old |
+| oran | orange |
+| ori | ear |
+| oso | bear |
+| ota | other |
+| oto | 8 |
+| owe | west |
+| owo | egg |
+| pado | foot |
+| paga | pay |
+| pani | bread |
+| pano | 5 |
+| pasi | peace |
+| pasu | password |
+| pe | play |
+| pega | near |
+| peka | wait |
+| pele | please |
+| pemu | allow |
+| pen | think |
+| pena | full |
+| peri | dangerous |
+| pesi | fish |
+| peso | taste |
+| pewa | own |
+| pida | lose |
+| piko | small |
+| pila | ready |
+| pili | pen |
+| pimo | first / main |
+| pinku | pink |
+| pinta | paint |
+| piso | price |
+| po | for |
+| pobe | problem |
+| podo | power |
+| poko | pig |
+| pole | whole |
+| poma | fruit |
+| pon | put |
+| ponti | bridge |
+| poru | poor |
+| posi | possible |
+| poso | rest |
+| pu | then |
+| pudo | shame |
+| pulu | pull |
+| rapi | fast |
+| raso | reason |
+| rato | mouse |
+| ri | write |
+| riko | rich |
+| rili | real |
+| rimu | paper |
+| riso | rice |
+| riyo | river |
+| ro | close |
+| robo | robot |
+| rota | stone |
+| ru | run |
+| rubi | red |
+| rudo | around |
+| ruma | room |
+| sa | what |
+| sabu | sand |
+| sadi | sad |
+| saga | story |
+| sagu | blood |
+| sako | box |
+| sali | sing |
+| salu | jump |
+| sama | same |
+| sana | health |
+| sapa | 7 |
+| sati | truth / true |
+| sawa | save |
+| se | if |
+| sede | thirst |
+| segu | safe |
+| seka | search |
+| seki | 6 |
+| seko | dry |
+| sekun | second |
+| sela | sky |
+| semu | always |
+| sen | sit |
+| sensi | teacher |
+| sero | 0 |
+| sesu | season |
+| si | yes |
+| sibi | sibling |
+| sigu | next |
+| sika | screen |
+| sila | chair |
+| sin | without |
+| sini | left |
+| sinta | feel |
+| sipa | hope |
+| sito | website |
+| sobe | about |
+| sofe | soft |
+| solu | solution |
+| son | hear |
+| soni | sound |
+| sope | surprise |
+| sori | sorry |
+| su | on |
+| suba | rise |
+| sudi | south |
+| suji | dirty |
+| suka | sugar |
+| suku | listen |
+| sulo | salt |
+| sumi | smile |
+| suno | dream |
+| supa | soup |
+| sute | luck |
+| suwe | sweet |
+| ta | because |
+| tabe | meal |
+| taka | high |
+| taki | touch |
+| tali | star |
+| tan | take |
+| tapu | stop |
+| tari | bring |
+| tarika | history |
+| tasi | station |
+| tawo | hair |
+| te | to |
+| te indo | into (phrase) |
+| tebi | warm |
+| tela | cloth |
+| tema | fear |
+| teno | train |
+| tenta | try |
+| teto | roof |
+| tia | tea |
+| tidi | news |
+| tiga | 3 |
+| tiketa | ticket |
+| tipa | climb |
+| tiru | stand |
+| to | also |
+| toba | throw |
+| toga | turn |
+| toki | clock |
+| tolu | crowd |
+| tori | bird |
+| toru | return |
+| tu | you |
+| tuli | trip |
+| tuwa | answer |
+| umba | shadow |
+| uni | 1 |
+| upi | up |
+| ven | come |
+| wa | walk |
+| wago | wake |
+| waka | cow |
+| waki | neighbor |
+| wan | want |
+| wasa | wash |
+| we | where |
+| weda | vegetable |
+| wen | when |
+| weno | wind |
+| wesi | evening |
+| wi | live |
+| wida | window |
+| wiko | week |
+| wila | village |
+| wina | win |
+| wiri | green |
+| wiso | meaning |
+| wo | work |
+| woka | job |
+| yabo | fly |
+| yade | weak |
+| yafi | arm |
+| yano | field |
 | ye | let's |
+| yeno | alone |
+| yisa | visit |
+| yo | only |
+| yoku | study |
+| yu | use |
+| yuga | game |
+| yuki | white |
+| yuni | young |
+| yusi | justice |
+| yuso | juice |
 
-The additional prepositions **te indo** (into) and **da afu** (out of) are phrases.
+## Derived grammatical forms
 
-## Comparison patterns
+- `mi → min` (we)
+- `tu → tun` (you all)
+- `li → lin` (they)
+- `babi → babin`
+- `nin → ninin`
 
-- More than: `be + ma + adjective + da`.
-- Less than: `be + me + adjective + da`.
-- As…as: `be + adjective + kuma`.
-- Superlative: `be + ma + adjective + da tota`, as in `Ni buku be ma bon da tota.`
+## Grammar-class notes
 
-## Additional official quantity and comparison examples
+- `mula` (many), `tota` (all/every), `dube` (some/any), `kada` (each), and `nehi` (none) are quantifiers. They precede a singular noun. `mula` and `tota` are not adjectives.
+- Feeling nouns used with `ha`: `goso` (joy), `doli` (pain), `hune` (hunger), `sede` (thirst), `pudo` (shame), `obo` (pride), `fida` (trust), `sope` (surprise).
+- Feeling adjectives used with `be`: `sadi` (sad), `iga` (angry).
+- `liwe` means light in weight; `lumi` means light in brightness.
+- “Kill” is expressed by the phrase `fa mo`; the standalone form `mata` is retired.
+- Retired standalone forms: `sensa`, `nuwe`, `mati`, `kami`, `mata`.
+
+## Official current renames
+
+| Meaning | Current form |
+|---|---|
+| news | tidi |
+| meaning | wiso |
+| morning | hiru |
+| paper | rimu |
+| over | ewa |
+| allow | pemu |
+| help | guyo |
+| hair | tawo |
+| weak | yade |
+| arm | yafi |
+| grass | dumi |
+| seed | kemu |
+| decide | fepo |
+| stop | tapu |
+
+## Quantifier examples
 
 | Ros | English |
 |---|---|
-| Dube nin ven. | Some person comes. |
+| Dube nin ven. | Some people come. |
 | Nehi nin be hi. | Nobody is here. |
 | Mula nin be hi. | Many people are here. |
 | Tota nin ven. | All people come. |
+
+## Feeling examples
+
+| Ros | English |
+|---|---|
 | Mi ha hune. | I am hungry. |
 | Li ha goso. | She is joyful. |
 | Mi be sadi. | I am sad. |
 | Li be iga. | He is angry. |
-| Li be ma gura da mi. | He is bigger than me. |
-| Mi domo be gura. | My house is big. |
-
-## Version 7.0 vocabulary notes
-
-- `liwe` = light in weight; `lumi` = light in brightness.
-- “Kill” is the phrase `fa mo`; `mata` is retired.
-- Current forms: `tidi` news, `wiso` meaning, `hiru` morning, `rimu` paper, `ewa` over, `pemu` allow, `guyo` help, `tawo` hair, `yade` weak, `yafi` arm, `dumi` grass, `kemu` seed, `fepo` decide, `tapu` stop.
-
-## Retired or superseded forms
-
-| Retired form | Current form |
-|---|---|
-| mata (kill) | fa mo (phrase) |
-
-Retired standalone forms removed from the active lexicon: **nuwe**, **sensa**, **mati**, **kami**, and **mata**.
-
-## Plural reminders
-
-- `mi → min`, `tu → tun`, `li → lin` (derived forms; excluded from the 509-entry base count).
-- `babi → babin`.
-- `nin → ninin`.
-- `dua babi` — two children (noun stays singular after a number).
-- Demonstratives `ni` and `na` do not pluralize.
