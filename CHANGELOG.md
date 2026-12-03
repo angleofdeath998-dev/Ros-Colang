@@ -8,7 +8,7 @@
 - Reused `ki`, `sa`, `we`, `wen`, and `ho` as mandatory relative markers; documented grammatical roles, preposition placement, nesting limit, and attachment rules.
 - Extended `na` as a content-clause marker; documented direct and indirect speech, independent tense, and embedded questions.
 - Formalized clause linking with existing `i`, `o`, and `ba`.
-- Proposed `nava` for progressive aspect and `yama` for emphasis; both require V8.0 lexicon registration and validation.
+- Approved `nava` for progressive aspect and `yama` for emphasis.
 - Kept habitual meaning contextual and retained existing `kapu`, `deba`, and `wan` rather than automatically adding modals.
 - Confirmed no question-tag particle; alternative questions use `o`.
 - Retained `no` as the sole general negative marker and clarified the near/far contrast between `ni` and `na`.
@@ -23,7 +23,7 @@
 - Removed the placeholder manner noun example; the `ho` pattern remains defined but needs a registered noun meaning “way/manner” for a natural model sentence.
 - Corrected the example verb phrase to use `li` (“he/she/it”), not `sa` (“what”).
 - Added an explicit progressive-negation order: `(pa/fu) + (no) + (nava) + verb`; documented modal + progressive and scope boundaries.
-- Connected negative nominal expressions to V7.1 `nehi`: `Nehi nin be hi` is an existing example; `Nehi kosa` is a compositional extension to validate; “nowhere” still requires a noun meaning “place”.
+- Connected negative nominal expressions to `nehi`: `Nehi nin be hi` is an existing example; `Nehi kosa` is a compositional extension to validate; “nowhere” still requires a noun meaning “place”.
 - Added `v` to the V8.0 consonant inventory to resolve the mismatch with existing `ven`.
 - Added guidance and examples for the two functions of `na`, and clarified that relative markers front while embedded-question words remain in-situ.
 - Replaced the malformed habitual example with `Semu mi kan koma.`
@@ -32,8 +32,8 @@
 
 - Corrected `suji` → `sugi` (“dirty”) in the V8.0 working lexicon.
 - Corrected `umba` → `unba` (“shadow”) in the V8.0 working lexicon.
-- Added `v` to the V8.0 working consonant inventory for inherited `ven`; preserved the original V7.1 list.
-- Updated `index.html` to identify itself as a V8.0 working quick reference with a V7.1 authority notice.
+- Set the official V8.0 consonant inventory to include `v`, matching `ven`.
+- Updated `index.html` as the official V8.0 quick reference.
 
 ## Version 7.1 — Corrected complete edition
 
@@ -42,9 +42,9 @@
 - Clarified that `be` links a subject to a noun, adjective, name, or feeling.
 - Version 7.1 supersedes Version 7.0 as the governing source.
 
-## Historical versions
+## V8.0 authorization
 
-Earlier Version 7.0 and Version 6.x revision notes are retained below as historical records.
+ROS Version 8.0 is the sole authorized and current standard. No legacy version is an active or parallel authority.
 
 
 ### V8.0 approval update — grammar and Batch 1 lexicon
