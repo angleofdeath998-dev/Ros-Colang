@@ -11,6 +11,9 @@
 - Corrected Lesson 3 Practice 4 to `Mana dia be ma bon da hodi.`
 - Retired `sensa`, `nuwe`, `mati`, `kami`, and `mata`; added the official replacement forms and additional function words.
 - Applied the approved near-homophone updates: `hiru`, `ewa`, `pemu`, `guyo`, `tawo`, `yade`, `yafi`, `dumi`, `kemu`, `fepo`, and `tapu`.
+- Supersedes the Version 6.0 form `kiba` (over) with `ewa`, and the Version 5.0 form `aba` (morning) with `hiru`.
+- Recorded additional near-homophone observations for review only; no further replacements were adopted.
+- Vocabulary editing must replace complete lexicon entries only, not matching character strings inside unrelated words.
 - Current project description: approximately 509 entries.
 
 ## Version 6.0 — Adjectives, comparison, and final renames
@@ -18,13 +21,13 @@
 - Added adjective-after-noun order: `domo gura`.
 - Kept `be` for predicate adjectives: `Domo be gura`, `Li be taka`.
 - Confirmed comparison uses `be`: `Li be ma gura da mi.`
-- Finalized `around → rudo`, `over → kiba`, and `none → nehi`.
+- Finalized `around → rudo`, `over → kiba`, and `none → nehi`. The over form was superseded by Version 6.1 `ewa`.
 - Added examples: `Dube nin ven.`, `Nehi nin be hi.`, `Li be ma gura da mi.`, `Mi domo be gura.`
 - Lesson 1 remains unchanged.
 
 ## Version 5.0 — Final core vocabulary decisions and Lesson 1
 
-- Finalized `news → tidi`, `meaning → wiso`, `morning → aba`, and `paper → rimu`.
+- Finalized `news → tidi`, `meaning → wiso`, `morning → aba`, and `paper → rimu`. The morning form was superseded by Version 6.1 `hiru`.
 - Replaced the single-word concept “kill” with `fa mo`; retired `mata`.
 - Recorded `liwe` as light (weight) and `lumi` as light (brightness).
 - Added Lesson 1: “Hello and I am”.
