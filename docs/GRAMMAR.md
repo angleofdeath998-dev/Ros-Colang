@@ -1,0 +1,139 @@
+# Ros Colang — Sound System and Grammar
+
+This document records the current canonical rules. It supersedes conflicting descriptions in earlier drafts and lessons.
+
+## 1. Sounds
+
+**Vowels:** a, e, i, o, u
+
+**Consonants:** p, t, k, b, d, g, m, n, s, f, h, l, r, w, y
+
+### Syllable structure
+
+A syllable has the form **(C)V(n)**:
+- A vowel is required.
+- One consonant may optionally appear before the vowel.
+- The syllable may optionally end in **n**.
+- Vowel-initial words are legal.
+
+Stress falls on the **second-to-last syllable** (penultimate stress).
+
+**Ros** is the one stated exception.
+
+## 2. Basic word order
+
+The normal word order is **Subject – Verb – Object (SVO)**.
+
+## 3. Verbs and particles
+
+There are no verb conjugations. Particles appear immediately before the verb:
+- **pa** — past
+- **fu** — future
+- **no** — negation
+
+Examples:
+- `Tun pa lo mi domo.` — You all saw my house.
+- `Ka li fu ven en dia?` — Will he come during the day?
+- `Mi no be feli.` — I am not happy.
+
+## 4. Questions
+
+- A yes/no question begins with **ka**.
+- Question words stay in the position where the answer would appear.
+
+Question words:
+- **ki** — who
+- **sa** — what
+- **we** — where
+- **wen** — when
+- **ho** — how
+
+Example: `Tu nami be sa?` — What is your name?
+
+## 5. Plural formation
+
+Only **nouns** and **personal pronouns** take plural marking.
+
+- Personal pronouns: `mi → min`, `tu → tun`, `li → lin`.
+- Nouns not ending in **n** add **-n**: `babi → babin`.
+- Nouns ending in **n** add **-in**: `nin → ninin`.
+
+Verbs, prepositions, and demonstratives never take the plural suffix. **ni** (this) and **na** (that) remain singular.
+
+Use **mula** (many) or **tota** (all) for quantity when needed.
+
+After a number, the noun remains singular: **dua babi** (two children).
+
+## 6. Possession
+
+The owner comes first, with no possessive particle:
+- `mi domo` — my house
+- `amiko nami` — the friend's name
+
+## 7. Adjectives
+
+In a noun phrase, the adjective follows the noun:
+- `domo gura` — a big house
+
+As a predicate, **be** remains:
+- `Domo be gura.` — The house is big.
+- `Li be taka.` — He is tall.
+- `Mi domo be gura.` — My house is big.
+
+## 8. Comparison
+
+The comparison pattern uses **be**:
+- `Li be ma gura da mi.` — He is bigger than me.
+
+## 9. Gender, articles, and copula
+
+- There is no grammatical gender.
+- There are no articles.
+- **be** links a subject to a name or a feeling and is also used in predicate adjective statements.
+
+## 10. Numbers
+
+The first ten numbers:
+| Ros | Number |
+|---|---:|
+| sero | 0 |
+| uni | 1 |
+| dua | 2 |
+| tiga | 3 |
+| kuwa | 4 |
+| pano | 5 |
+| seki | 6 |
+| sapa | 7 |
+| oto | 8 |
+| nobi | 9 |
+| deka | 10 |
+
+Additional number words:
+- **kenta** — 100
+- **mili** — 1000
+- **hafu** — half
+
+A noun after a numeral remains singular: `dua babi`.
+
+## 11. Final official vocabulary changes
+
+| English | Official Ros form | Status |
+|---|---|---|
+| news | tidi | replaces `nuwe` |
+| meaning | wiso | replaces earlier candidate `sensa` / proposed `mena` |
+| morning | aba | replaces `mati`; proposed `dawa` not adopted |
+| paper | rimu | replaces `kami`; proposed `papi` not adopted |
+| kill | fa mo | phrase; `mata` retired |
+| around | rudo | official replacement |
+| over | kiba | official replacement |
+| none | nehi | official replacement |
+
+Light distinction:
+- **liwe** — light in weight
+- **lumi** — light in brightness
+
+The forms **wiso**, **aba**, and **rimu** are final decisions. The alternatives **mena**, **dawa**, and **papi** are not official.
+
+## 12. Notes and unresolved details
+
+The examples are preserved as supplied. Any grammatical issue not explicitly defined by the creator should remain an open question rather than being silently resolved.
