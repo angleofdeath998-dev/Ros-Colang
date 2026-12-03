@@ -31,36 +31,41 @@ Ros currently has approximately 509 entries and a documented foundation for:
 ## Creator-confirmed conventions
 
 - “Ros” is the one stated exception.
-- Vowel-initial words are legal under the `(C)V(n)` syllable rule.
+- Vowels are `a, e, i, o, u`; consonants are `p, t, k, b, d, g, m, n, s, f, h, l, r, w, y`.
+- Each syllable contains a vowel, may begin with one consonant, and may optionally end in `n`: `(C)V(n)`. Vowel-initial words are legal.
+- Stress falls on the penultimate syllable.
 - Feeling words also function as adjectives.
 - `liwe` is light in weight; `lumi` is light in brightness.
-- The approved near-homophone replacements are hiru, ewa, pemu, guyo, tawo, yade, yafi, dumi, kemu, fepo, and tapu.
+- The approved near-homophone replacements are `hiru`, `ewa`, `pemu`, `guyo`, `tawo`, `yade`, `yafi`, `dumi`, `kemu`, `fepo`, and `tapu`.
 - Lesson 1 remains unchanged after the adjective and comparison updates.
 
 ## Editorial cautions
 
-The creator's lists are maintained as source vocabulary, including words that may overlap categories or whose part of speech is not fully specified. Approximate total vocabulary should not be calculated by simply adding category totals when a word is cross-listed. Do not invent grammatical rules beyond those explicitly stated.
+The creator's lists are maintained as source vocabulary, including words that may overlap categories or whose part of speech is not fully specified. Approximate total vocabulary should not be calculated by simply adding category totals when a word is cross-listed. Do not invent grammatical rules beyond those explicitly stated. Vocabulary edits must match complete Ros entries, never substrings inside unrelated words.
 
+## Near-homophone review — no changes adopted
 
-## Watch list — unchanged in Version 6.1
+These observations are recorded for review only. They do not authorize further renames.
 
-The following similar-looking forms remain unchanged pending a later review. If finalized, choose the rarest form in each group for possible replacement:
-
-- baka / baku / baki
-- kapa / kapo / kapu
-- kuta / kuto / kuti / kota
-- sagu / saga
-- luka / loka
-- gama / gema
-- sali / salu
-- bagi / baga
-- pesi / peso
-- mese / mesa
-- basi / basu
-- bota / boto
-- foto / fotu
-- hana / hani
-- pila / pili
-- posi / poso
-- rimu / riso
-- tidi / ti / tia
+- `atu` (preposition: after) and `ati` (noun: art) are similar in form but have different parts of speech.
+- Mild sound clusters: `fepo / fewa / feli`; `yafi / yade / yabo / yano`; `dumi / lumi / sumi`.
+- Short-particle cluster: `ye / yo / yu`.
+- Existing watch list remains unchanged:
+  - baka / baku / baki
+  - kapa / kapo / kapu
+  - kuta / kuto / kuti / kota
+  - sagu / saga
+  - luka / loka
+  - gama / gema
+  - sali / salu
+  - bagi / baga
+  - pesi / peso
+  - mese / mesa
+  - basi / basu
+  - bota / boto
+  - foto / fotu
+  - hana / hani
+  - pila / pili
+  - posi / poso
+  - rimu / riso
+  - tidi / ti / tia
