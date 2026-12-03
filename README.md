@@ -18,7 +18,7 @@ The Version 7.1 inventory contains 512 lexical forms: 509 single-word entries an
 
 ## Version 8.0 working scope
 
-The V8.0 working guide documents approved design decisions covering controlled word-class flexibility, hyphenated compounds and head-final pluralization, relative clauses, content clauses and reported speech, clause linking, progressive aspect, emphasis, questions, negation, demonstrative distance, pronoun reference, punctuation, and lexicon registration.
+The V8.0 working guide documents approved design decisions covering controlled word-class flexibility, hyphenated compounds and head-final pluralization, fronted relative-clause markers (distinct from in-situ embedded questions), content clauses and reported speech, clause linking, progressive aspect and its negation order, emphasis, questions, the existing `nehi` quantifier, demonstrative distance, pronoun reference, punctuation, and lexicon registration. V8.0 also adds `v` to the consonant inventory to account for the existing word `ven`.
 
 **Counterfactual conditionals are deferred** and are not defined in the V8.0 working guide. Proposed forms such as `nava` and `yama` are clearly labelled as new V8.0 forms requiring lexicon registration and further validation.
 
