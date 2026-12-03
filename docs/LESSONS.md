@@ -173,3 +173,12 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 - Comparisons use `be`; the superlative pattern is `be + ma + adjective + da tota`.
 - Lesson 3, Practice 4 answer: `Mana dia be ma bon da hodi.`
 - Time words go at the beginning of the sentence.
+
+
+## Version 7.0 lesson alignment
+
+- Lesson 2: plural pronouns are derived with -n; nouns ending in n take -in.
+- Lesson 3 comparisons use be; superlative pattern: be + ma + adjective + da tota.
+- Lesson 3 Practice 4 answer: Mana dia be ma bon da hodi.
+- Time words appear at the beginning of the sentence.
+- mula and tota are quantifiers, never adjectives.
