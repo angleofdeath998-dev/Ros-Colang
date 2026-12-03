@@ -1,6 +1,8 @@
-# ROS — Official Grammar, Version 7.1
+# ROS — Grammar and Sound System
 
-This edition replaces every earlier version. Where an older note conflicts with this guide, Version 7.1 wins.
+## Version authority
+
+**Version 7.1 is the authoritative published grammar.** Its rules are reproduced below. Version 8.0 additions are documented separately in [the expanded V8.0 working guide](ROS_V8_0_WORKING_GUIDE.md) and are not silently substituted into this official V7.1 reference.
 
 ## 1. Sounds and spelling
 
@@ -59,7 +61,7 @@ In a phrase, the adjective follows the noun: `domo gura`. As a predicate, keep `
 
 Examples:
 - More than: `Li be ma gura da mi.`
-- Less than: `Li be me gura da mi.` (He is less big than me).
+- Less than: `Li be me gura da mi.`
 - As…as: `Li be gura kuma mi.`
 - Superlative: `be + ma + adjective + da tota`: `Ni buku be ma bon da tota.`
 
@@ -98,4 +100,8 @@ Feeling adjectives used with `be`: `sadi` (sad), `iga` (angry). Examples: `Mi be
 
 ## 10. Count audit
 
-The creator-supplied category headings total 509 category entries. Version 7.1 restores the complete 30-noun category omitted from Version 7.0. The active inventory contains 512 lexical forms: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`).
+The active inventory contains 512 lexical forms: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`).
+
+## Version 8.0 working extension
+
+See [ROS Version 8.0 — Integrated Expanded Working Guide](ROS_V8_0_WORKING_GUIDE.md) for explanations, usage conditions, patterns, and examples for the approved V8.0 working decisions. It covers word-class metadata, compounds, relative and content clauses, reported speech, conjunctions, progressive aspect, emphasis, demonstrative distance, negation policy, reference, punctuation, and lexicon registration. Counterfactual conditionals remain deferred. V7.1 remains authoritative until formal adoption.
