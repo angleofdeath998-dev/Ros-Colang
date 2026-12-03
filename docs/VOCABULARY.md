@@ -2,6 +2,15 @@
 
 Version 7.1 is the authority and supersedes every earlier edition.
 
+## Version 8.0 working spelling corrections
+
+| Previous V7.1 spelling | Active V8.0 working spelling | Meaning |
+|---|---|---|
+| suji | sugi | dirty |
+| umba | unba | shadow |
+
+These replacements apply to the V8.0 working lexicon. The historical V7.1 guide remains unchanged and authoritative until V8.0 is formally adopted.
+
 ## Count reconciliation
 
 Version 7.1 restores the complete **Nouns (30)** category omitted from Version 7.0. The active inventory contains **512 lexical forms**: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`). Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
@@ -473,7 +482,7 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | su | on |
 | suba | rise |
 | sudi | south |
-| suji | dirty |
+| sugi | dirty |
 | suka | sugar |
 | suku | listen |
 | sulo | salt |
@@ -520,7 +529,7 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | tu | you |
 | tuli | trip |
 | tuwa | answer |
-| umba | shadow |
+| unba | shadow |
 | uni | 1 |
 | upi | up |
 | ven | come |
