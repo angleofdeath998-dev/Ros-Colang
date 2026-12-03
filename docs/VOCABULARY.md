@@ -596,6 +596,27 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | decide | fepo |
 | stop | tapu |
 
+## Approved replacements — revision history
+
+| Previous form | Current form | Meaning |
+|---|---|---|
+| dewa | pemu | allow |
+| ayu | guyo | help |
+| peli | tawo | hair |
+| debi | yade | weak |
+| ame | yafi | arm |
+| kusa | dumi | grass |
+| sema | kemu | seed |
+| desa | fepo | decide |
+| sepo | tapu | stop |
+| aba | hiru | morning |
+| kiba | ewa | over |
+| sensa | wiso | meaning |
+| nuwe | tidi | news |
+| mati | hiru | morning |
+| kami | rimu | paper |
+| mata | fa mo | kill (phrase; standalone form retired) |
+
 ## Quantifier examples
 
 | Ros | English |
