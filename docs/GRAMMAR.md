@@ -102,6 +102,12 @@ Feeling adjectives used with `be`: `sadi` (sad), `iga` (angry). Examples: `Mi be
 
 The active inventory contains 512 lexical forms: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`).
 
+## Version 8.0 sound and spelling additions
+
+- The V7.1 consonant inventory above remains unchanged in this historical foundation.
+- V8.0 adds **v**: `p t k b d g m n s f h l r w y v`. This resolves the inherited mismatch that V7.1 already contains `ven` (“come”) although `v` is absent from its listed consonants.
+- V8.0 working spellings: `sugi` (“dirty”), replacing `suji`; and `unba` (“shadow”), replacing `umba`.
+
 ## Version 8.0 working extension
 
 See [ROS Version 8.0 — Integrated Expanded Working Guide](ROS_V8_0_WORKING_GUIDE.md) for explanations, usage conditions, patterns, and examples for the approved V8.0 working decisions. It covers word-class metadata, compounds, relative and content clauses, reported speech, conjunctions, progressive aspect, emphasis, demonstrative distance, negation policy, reference, punctuation, and lexicon registration. Counterfactual conditionals remain deferred. V7.1 remains authoritative until formal adoption.
