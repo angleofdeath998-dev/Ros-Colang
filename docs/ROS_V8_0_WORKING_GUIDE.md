@@ -1,0 +1,317 @@
+# ROS Version 8.0 — Integrated Expanded Working Guide
+
+> **Status:** Working specification. Version 7.1 remains the authoritative published guide until Version 8.0 is reviewed, validated, and formally adopted.
+>
+> **Scope:** This file records the approved Version 8.0 design decisions with explanations, use cases, construction patterns, and examples. The original Version 7.1 grammar and lexicon remain the foundation. Counterfactual conditionals are deliberately deferred.
+
+## How to use this guide
+
+Rules identified as **V7.1 foundation** already exist in the official Version 7.1 guide. Rules identified as **V8.0 extension** are approved additions to the working specification. Examples preferentially use V7.1 vocabulary; proposed new forms are identified as such and must be entered in the V8.0 lexicon before final publication.
+
+## 1. Word classes and lexical records — Decision 1
+
+**Rule (V8.0):** Every word has a default grammatical category. Any additional category must be explicitly recorded in the lexicon. Category labels are lexicon metadata, not endings, and do not change the spelling of a word.
+
+**When to use:** Use a word in its default category unless a secondary use is explicitly approved in the lexicon. Do not assume that an English translation's noun/verb flexibility automatically applies to its ROS equivalent.
+
+**How:** Each entry records the ROS form, meaning, default category, and any approved secondary category. No new word-class suffixes are introduced.
+
+Example: `kan` = eat (verb); `koma` = food (noun).  
+`Mi kan koma.` — I eat food.
+
+Do not use `koma` as a verb unless the lexicon explicitly authorizes that use. Audit words such as `ama`, `suno`, and `luwi` before assigning additional categories.
+
+## 2. Compounds and noun phrases — Decisions 2–4 and 21–24
+
+### 2.1 Hyphenated compounds
+
+**Rule (V8.0):** Use a hyphen between compound components. Retain each component's spelling and pronounce the components separately. The compound behaves as one noun.
+
+**When to use:** Use a compound when two or three concepts form one named object, type, or category. Do not hyphenate an ordinary phrase just because its English translation is one word.
+
+**Order:** Modifier + head. The final component is the head and determines the compound's basic category. Context determines whether the modifier indicates material, purpose, location, type, or another relation.
+
+Illustrative structure only: `amiko-buku` — friend-book, a book associated with a friend. This illustrates the form; it is not asserted to be an established lexicon entry.
+
+### 2.2 Plural marking
+
+A compound is one noun. Attach the plural ending to the final head only, applying the V7.1 rule:
+- If the head does not end in `n`, add `-n`.
+- If the head ends in `n`, add `-in`.
+
+Keep the hyphen. These are morphological templates; verify the actual head before forming a plural.
+
+### 2.3 Length and multiword components
+
+A compound may contain up to three components. A multiword phrase may be used as one compound component only if it is explicitly registered for compound use in the lexicon.
+
+### 2.4 Multiple adjectives
+
+The V7.1 adjective-after-noun rule remains. Multiple adjectives may follow the noun, and their order is flexible rather than fixed.
+
+`domo gura lindi` — a big beautiful house.  
+`domo lindi gura` — a beautiful big house.
+
+Use context and emphasis to clarify the intended description. Rewrite the phrase if the adjective sequence becomes hard to parse.
+
+### 2.5 Relative clause attachment to compounds
+
+A relative clause following a compound modifies the compound as a whole by default, not only its final head.
+
+`Amiko-buku sa mi pa lo.` — The friend-book that I saw.
+
+The compound is a structural illustration, not a newly approved vocabulary item.
+
+## 3. Relative clauses — Decisions 5–6 and 13–20
+
+A relative clause describes or identifies a noun, as in “the person who came” or “the book that I saw.” V8.0 reuses V7.1 question words as relative markers; no new relative-pronoun forms are needed.
+
+| Marker | Relative meaning | Use |
+|---|---|---|
+| `ki` | who | Person |
+| `sa` | that / which | Thing |
+| `we` | where | Place |
+| `wen` | when | Time |
+| `ho` | how / in the manner that | Manner or way |
+
+### 3.1 Placement and obligatory marking
+
+The relative clause immediately follows the noun phrase it modifies. The relative marker is mandatory, even when English permits omission. The marker stays in the grammatical position of the participant/object inside the relative clause; it is not automatically fronted.
+
+`Amiko ki pa ven.` — The friend who came.  
+`Buku sa mi pa lo.` — The book that I saw.  
+`Domo we mi wi.` — The house where I live.
+
+### 3.2 Grammatical roles and prepositions
+
+A relative marker may represent a subject, direct object, or object of a preposition. Put a preposition immediately before the relative marker to preserve V7.1 preposition-before-object order.
+
+`Amiko ki pa ven.` — The friend who came. (`ki` is the subject.)  
+`Buku sa mi pa lo.` — The book that I saw. (`sa` is the object.)  
+`Amiko ko ki mi pa habu.` — The friend with whom I talked. (`ko ki` = with whom.)
+
+### 3.3 Time and manner markers
+
+Use `wen` for a time noun and `ho` for a manner/way noun. These uses are accepted in the design, but need more natural-sentence testing.
+
+Illustrative patterns:
+- `Dia wen mi pa ven.` — The day when I came.
+- `[MANNER-NOUN] ho li pa fa sa.` — The way in which he did it.
+
+The bracketed manner noun is a placeholder, not a ROS word. Do not add it to the lexicon.
+
+### 3.4 Multiple roles, nesting, compounds, and possessors
+
+Multiple markers may occur in one relative construction when they have different grammatical roles. Nesting is limited to one embedded relative-clause level. A relative clause may describe a possessor within a larger noun phrase. A relative clause following a compound modifies the compound as a whole.
+
+Structural test:
+`Amiko ki mi pa lo i mi pa habu ko ki.` — The friend whom I saw and with whom I talked.
+
+Nested structural test:
+`Amiko ki pa lo nin ki pa ven.` — The friend who saw the person who came.
+
+These complex examples need readability review. Repeated `ki` can make attachment unclear. If more than one noun could be modified, repeat the noun or split the sentence. The one-level nesting ceiling is a limit, not a recommendation to write long nested sentences.
+
+## 4. Content clauses and reported speech — Decisions 7–12
+
+A content clause is a complete subordinate clause used as the content of thinking, saying, knowing, asking, or a similar verb. V8.0 extends the existing form `na` with a clause-introducing function. This is distinct from demonstrative `na` (“that”).
+
+### 4.1 Basic content clauses
+
+**Pattern:** main clause + `na` + subordinate clause. The subordinate clause retains its own explicit subject and verb.
+
+`Mi pen na li be feli.` — I think that he is happy.  
+`Li di na li pa ven.` — He says that he came.
+
+Use demonstrative `na` before a noun (“that”); use complementizer `na` before a complete subordinate clause. Syntax and context distinguish them.
+
+### 4.2 Direct speech
+
+Use quotation marks when reproducing the speaker's exact words.
+
+`Li di: "Mi be feli."` — He says, “I am happy.”
+
+### 4.3 Indirect speech and independent tense
+
+Use reporting verb + `na` + reported clause. Keep an explicit subject and verb in the reported clause. The main clause and embedded clause each use their own `pa` or `fu`; there is no automatic tense backshift.
+
+`Li pa di na li fu ven.` — He said that he will come.
+
+Here `pa` marks the reporting event and `fu` marks the future event in the reported content.
+
+### 4.4 Embedded yes/no questions
+
+Use `na ka` before an embedded yes/no question. The complete sentence is a statement and ends with a period.
+
+`Mi pen na ka li be feli.` — I think about whether he is happy.  
+`Mi ke na ka tu fu ven.` — I ask whether you will come.
+
+### 4.5 Embedded questions with question words
+
+Keep `ki`, `sa`, `we`, `wen`, and `ho` in the position where the answer would occur. Do not move them to the beginning of the embedded clause.
+
+`Mi pen na li wan sa.` — I think about what he wants.
+
+This follows the V7.1 pattern `Tu wan sa?` (“What do you want?”). Treat it as a model for embedded word order; validate further examples with different main verbs.
+
+## 5. Conjunctions and clause linking — Decisions 25–29
+
+The forms already present in V7.1 are used: `i` = and, `o` = or, `ba` = but. V8.0 formalizes their use for words, phrases, independent clauses, and subordinate clauses. No new conjunctions are added.
+
+| Form | Meaning | Function |
+|---|---|---|
+| `i` | and | Adds or coordinates |
+| `o` | or | Presents alternatives |
+| `ba` | but | Contrasts or qualifies |
+
+`Mi pa kan i li pa bi.` — I ate and he drank.  
+`Ka tu wan aku o koma?` — Do you want water or food?  
+`Mi wan ven, ba mi no kapu.` — I want to come, but I cannot.
+
+Conjunctions may join independent or subordinate clauses. A subordinate clause may appear before or after the main clause; retain its marker and internal grammar.
+
+`Se tu ven, mi fu lo tu.` — If you come, I will see you.  
+`Mi fu lo tu se tu ven.` — I will see you if you come.
+
+## 6. Tense, aspect, habitual meaning, and modality — Decisions 30–33
+
+### 6.1 Progressive aspect: proposed `nava`
+
+`nava` is the proposed V8.0 progressive aspect particle. It presents an event as underway at the relevant time. It does not replace tense.
+
+**Pattern:** subject + ( `pa` / `fu` ) + `nava` + verb. Present progressive has no tense particle.
+
+`Mi nava kan.` — I am eating.  
+`Mi pa nava kan.` — I was eating.  
+`Mi fu nava kan.` — I will be eating.
+
+Use `nava` to emphasize an action in progress. Compare `Mi kan` (“I eat”) and `Mi nava kan` (“I am eating”).
+
+**Lexicon note:** `nava` is not in the V7.1 active lexicon. Register it in the V8.0 lexicon as an aspect particle (PART) before final adoption.
+
+### 6.2 Habitual actions
+
+No dedicated habitual marker is introduced. Use context and time expressions, which V7.1 places at the beginning of the sentence.
+
+`Semu mi kan koma.` — I always eat food.
+
+### 6.3 Modality
+
+Retain V7.1 `kapu` (can), `deba` (must), and `wan` (want), which take a bare verb directly after them. Do not add new modal verbs without a demonstrated need and a lexicon entry.
+
+`Mi kapu go.` — I can go.  
+`Mi deba kan.` — I must eat.  
+`Mi wan ven.` — I want to come.
+
+## 7. Questions and emphasis — Decisions 34–36
+
+### 7.1 Question tags
+
+No dedicated question-tag particle is introduced. Use an ordinary `ka` yes/no question for confirmation.
+
+`Ka tu be feli?` — Are you happy?
+
+### 7.2 Alternative questions
+
+Use existing `o` inside the ordinary `ka` question.
+
+`Ka tu wan aku o koma?` — Do you want water or food?
+
+### 7.3 Emphasis: proposed `yama`
+
+`yama` is a proposed general emphasis particle. Place it immediately before the constituent being emphasized. It does not change basic clause order.
+
+`Yama mi pa lo li.` — I myself saw him.  
+`Mi yama pa lo li.` — I really did see him.
+
+The first emphasizes the subject; the second emphasizes the predicate/action. Keep tense immediately before the lexical verb (`pa lo`).
+
+**Lexicon note:** `yama` is not in the V7.1 active lexicon. Register it as an emphasis particle (PART) and test placement with noun phrases, objects, and predicates before adoption.
+
+## 8. Negation, demonstrative distance, reference, punctuation, and word creation — Decisions 37–42
+
+### 8.1 Negation
+
+`no` remains the sole general negative marker. Preserve V7.1 order: before the present verb; after the tense marker in past/future (`pa no`, `fu no`). No separate negative-pronoun inventory is introduced.
+
+`Mi no kan.` — I do not eat.  
+`Mi pa no kan.` — I did not eat.  
+`Mi fu no kan.` — I will not eat.
+
+Meanings such as nobody, nothing, and nowhere should be formed compositionally, not by inventing separate negative pronouns. Exact preferred templates still require a dedicated syntax decision; do not treat an improvised pattern as canonical.
+
+### 8.2 Demonstrative distance: `ni` and `na`
+
+V7.1 already defines `ni` as this and `na` as that. V8.0 makes the distance contrast explicit:
+- `ni`: this, near the speaker or current discourse center.
+- `na`: that, farther away.
+
+Both are uninflected and never pluralize.
+
+`Ni buku be bon.` — This book is good.  
+`Na buku be bon.` — That book is good.
+
+Remember that `na` also introduces content clauses before a complete subordinate clause.
+
+### 8.3 Pronoun reference
+
+Use a pronoun when its referent is clear. Repeat the noun when two or more possible referents would make the sentence ambiguous. This is particularly important in reported speech and nested relative clauses.
+
+`Li pa di na li fu ven.` — He said that he will come.
+
+If both instances of `li` might refer to different people, repeat a name or noun.
+
+### 8.4 Punctuation and capitalization
+
+Use standard international punctuation: periods for statements, question marks for direct questions, commas where they help separate clauses, quotation marks for direct speech, and colons where introducing a quotation or list. Capitalize sentence beginnings and proper names.
+
+`Ka tu fu ven?` — Will you come?  
+`Li di: "Mi be feli."` — He says, “I am happy.”
+
+An embedded question does not make the whole sentence a direct question: `Mi pen na ka li be feli.` ends with a period.
+
+### 8.5 Coined words and derivations
+
+Both independently coined forms and systematic derivations are permitted. Every new form must be registered with its meaning and grammatical category. A predictable-looking form is not official until registered.
+
+Each lexicon record should contain:
+- ROS spelling
+- English meaning
+- Default grammatical category
+- Approved secondary categories, if any
+- Derivation or compound structure, if relevant
+- At least one validated example sentence
+
+All new forms must comply with the ROS sound system: vowels `a e i o u`; consonants `p t k b d g m n s f h l r w y`; syllable structure `(C)V(n)`; penultimate stress. `Ros` remains the stated exception.
+
+## 9. Practical construction workflow
+
+When composing or reviewing a V8.0 sentence:
+
+1. Identify the main clause and preserve SVO order unless a known V7.1 construction applies.
+2. Check the lexicon category; do not assume an unrecorded secondary use.
+3. Put tense immediately before the verb. For progressive meaning, put `nava` between tense and lexical verb.
+4. Apply negation with `no` in the established position.
+5. Add required subordinate markers: `na` for content clauses, `se` for conditionals, and a relative marker for relative clauses.
+6. Keep question words in answer position, including inside embedded questions.
+7. Use `i`, `o`, or `ba` to coordinate phrases or clauses.
+8. For compounds, use hyphens and modifier–head order; pluralize only the final head.
+9. Check pronoun reference, clause attachment, punctuation, and every new word against the lexicon.
+
+## 10. Implementation status and open validation
+
+| Area | Status |
+|---|---|
+| Decisions 1–42 | Approved as the current V8.0 working design register and documented here. |
+| `nava` and `yama` | Proposed new forms; add to the V8.0 lexicon and validate across sentence environments. |
+| Relative clauses | Core placement rules defined; complex nesting and multiple-role examples need readability testing. |
+| Negative expressions | `no` remains the sole negative marker; exact compositional templates for nobody/nothing/nowhere remain open. |
+| Compound morphology | Rule defined; test real compounds, especially heads ending in `n`. |
+| Counterfactual conditionals | **Deferred.** No construction is defined in this edition. |
+| Official publication | V7.1 remains authoritative until V8.0 is reviewed, validated, and formally adopted. |
+
+This is a complete working implementation of the approved design decisions, not a claim that every edge case has passed validation. Areas that still need testing are explicitly identified rather than treated as settled.
+
+## Source authority
+
+The original ROS Version 7.1 Corrected Complete Guide remains the governing source for the existing sound system, grammar, lessons, and 512-form active lexicon. This V8.0 file is an extension and should be read alongside that source.
