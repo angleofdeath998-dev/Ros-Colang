@@ -164,3 +164,12 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 2. **Ki ha mi buku?**
 3. **No bi aku.**
 4. **Mana dia be ma bon da hodi.**
+
+
+## Version 7.0 — authoritative corrections
+
+- Personal pronouns take `-n`: `mi → min`, `tu → tun`, `li → lin`. These are derived forms, not additional base lexicon entries.
+- Nouns ending in `n` take `-in`: `nin → ninin`.
+- Comparisons use `be`; the superlative pattern is `be + ma + adjective + da tota`.
+- Lesson 3, Practice 4 answer: `Mana dia be ma bon da hodi.`
+- Time words go at the beginning of the sentence.
