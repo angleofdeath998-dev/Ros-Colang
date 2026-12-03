@@ -1,6 +1,6 @@
-# ROS — Official Grammar, Version 7.0
+# ROS — Official Grammar, Version 7.1
 
-This edition replaces every earlier version. Where an older note conflicts with this guide, Version 7.0 wins.
+This edition replaces every earlier version. Where an older note conflicts with this guide, Version 7.1 wins.
 
 ## 1. Sounds and spelling
 
@@ -27,7 +27,7 @@ A negative past or future is `pa no` or `fu no`. The present has no tense partic
 
 `pele` means please. Commands use a bare verb: `Ven hi, pele.` Don't: `No go!`
 
-`be` links a subject to a noun or adjective: `Li be sensi.` / `Mi be feli.`
+`be` links a subject to a noun, adjective, name, or feeling: `Li be sensi.` / `Mi be feli.` / `Li be taka.`
 
 Verb chains: `kapu` (can), `deba` (must), and `wan` (want) take a bare verb: `Mi kapu go.` `Mi deba kan.` `Mi wan ven.`
 
@@ -98,4 +98,4 @@ Feeling adjectives used with `be`: `sadi` (sad), `iga` (angry). Examples: `Mi be
 
 ## 10. Count audit
 
-The creator-supplied category headings total 509 category entries. The audited repository inventory contains 482 lexical forms: 479 single-word spellings and three multiword phrases (`te indo`, `da afu`, and `fa mo`). The category total and unique-form count are different; the discrepancy is recorded rather than filled with invented vocabulary.
+The creator-supplied category headings total 509 category entries. Version 7.1 restores the complete 30-noun category omitted from Version 7.0. The active inventory contains 512 lexical forms: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`).
