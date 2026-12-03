@@ -16,6 +16,18 @@
 - **Counterfactual conditionals explicitly deferred.**
 - **Version 7.1 remains the authoritative published guide.** V8.0 is a working extension pending validation and formal adoption.
 
+### V8.0 clarification pass — relative clauses, aspect, phonology, and negative nominals
+
+- Corrected relative-clause word order: relative markers are fronted to the beginning of their clause; preposition + marker sequences move together (for example, `ko ki`). Embedded questions remain in-situ.
+- Corrected the multiple-relative-role example to `Amiko ki mi pa lo i ko ki mi pa habu.`
+- Removed the placeholder manner noun example; the `ho` pattern remains defined but needs a registered noun meaning “way/manner” for a natural model sentence.
+- Corrected the example verb phrase to use `li` (“he/she/it”), not `sa` (“what”).
+- Added an explicit progressive-negation order: `(pa/fu) + (no) + (nava) + verb`; documented modal + progressive and scope boundaries.
+- Connected negative nominal expressions to V7.1 `nehi`: `Nehi nin be hi` is an existing example; `Nehi kosa` is a compositional extension to validate; “nowhere” still requires a noun meaning “place”.
+- Added `v` to the V8.0 consonant inventory to resolve the mismatch with existing `ven`.
+- Added guidance and examples for the two functions of `na`, and clarified that relative markers front while embedded-question words remain in-situ.
+- Replaced the malformed habitual example with `Semu mi kan koma.`
+
 ## Version 7.1 — Corrected complete edition
 
 - Restored the complete 30-noun category omitted from the Version 7.0 lexicon.
