@@ -39,6 +39,8 @@ Learn to greet someone, say your name, describe a feeling, negate a statement, a
 2. **Ka tu be feli?**
 3. **Mi nami be ___.**
 
+The name Ana is an example name. Replace it with the name you want to say.
+
 
 ## Lesson 2 — Tense, “have,” and plurals
 
