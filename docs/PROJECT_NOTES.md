@@ -34,6 +34,13 @@ The V8.0 design covers:
 - Complex relative-clause examples and longer `na` content-clause sequences need readability validation.
 - V8.0 has not replaced V7.1 as the authoritative published standard.
 
+### V8.0 spelling and phonology corrections
+
+- `suji` → `sugi` (“dirty”).
+- `umba` → `unba` (“shadow”).
+- V8.0 adds `v` to the consonant inventory to account for inherited `ven`.
+- The original V7.1 consonant list remains unchanged as historical source material.
+
 ## Version 7.1 canonical examples
 
 - `Mi wan aku.` — I want water.
