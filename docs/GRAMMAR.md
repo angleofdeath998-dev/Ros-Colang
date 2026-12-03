@@ -9,7 +9,7 @@ This edition replaces every earlier version. Where an older note conflicts with 
 - Syllable pattern: `(C)V(n)`. A syllable has one vowel, may begin with one consonant, and may end in `n`. Vowel-initial syllables are legal (`ama`, `oko`, `ide`).
 - Stress falls on the second-to-last syllable.
 - Each letter has one sound, spoken as written.
-- Exception: `Ros` is the only word that breaks the syllable rule.
+- Exception: `Ros` is the only stated exception to the syllable pattern.
 
 ## 2. Word order and particles
 
