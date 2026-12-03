@@ -6,10 +6,10 @@ Ros is a constructed language created by the repository owner. This repository i
 
 ## Current status
 
-- Approximately 500 vocabulary entries (the initial 100 plus 400 additions).
+- Approximately 509 current vocabulary entries.
 - Defined sound inventory and syllable structure.
 - Core rules for word order, plurality, possession, tense, negation, questions, adjective placement, comparison, and numerals.
-- Lesson 1: **Hello and “I am”**.
+- Lessons 1–3: greetings, tense and plurals, commands, questions, and comparisons.
 
 ## Repository guide
 
@@ -24,16 +24,16 @@ Ros is a constructed language created by the repository owner. This repository i
 |---|---|
 | news | `tidi` |
 | meaning | `wiso` |
-| morning | `aba` |
+| morning | `hiru` |
 | paper | `rimu` |
 | kill | `fa mo` |
 | around | `rudo` |
-| over | `kiba` |
+| over | `ewa` |
 | none | `nehi` |
 
 Related distinction: `liwe` means **light (weight)**; `lumi` means **light (brightness)**.
 
-Earlier spellings are superseded by the official forms above. Suggested forms `mena`, `dawa`, and `papi` were considered but not adopted. The former single-word form `mata` is retired; use `fa mo`.
+Near-homophone forms updated in this revision: `dewa → pemu`, `ayu → guyo`, `peli → tawo`, `debi → yade`, `ame → yafi`, `kusa → dumi`, `sema → kemu`, `desa → fepo`, and `sepo → tapu`. The former single-word form `mata` is retired; use `fa mo`.
 
 ## Editorial policy
 
