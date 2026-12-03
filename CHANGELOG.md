@@ -1,5 +1,18 @@
 # Changelog
 
+## Version 7.0 — Official language guide
+
+- Declared Version 7.0 the authority, replacing all earlier versions.
+- Fixed the title-page count at 509 (the supplied category totals); derived `min`, `tun`, and `lin` are excluded as separate base forms.
+- Clarified `be` links a subject to a noun or adjective.
+- Confirmed time words go at the beginning of a sentence.
+- Corrected the superlative pattern to `be + ma + adjective + da tota`.
+- Added prepositions `sin`, `po`, `sobe`, `baho`, and `enti`.
+- Recorded `liwe` (light in weight) versus `lumi` (light in brightness).
+- Confirmed `fa mo` as the phrase for “kill”; `mata`, `sensa`, `nuwe`, `mati`, and `kami` remain retired.
+- Added Version 7.0 official rename list and consolidated reference requirements.
+
+
 ## Version 6.1 — Consolidated rules and vocabulary corrections
 
 - Classified mula and tota as quantifiers only; both precede a singular noun.
@@ -19,7 +32,7 @@
 - Supersedes the Version 6.0 form `kiba` (over) with `ewa`, and the Version 5.0 form `aba` (morning) with `hiru`.
 - Recorded additional near-homophone observations for review only; no further replacements were adopted.
 - Vocabulary editing must replace complete lexicon entries only, not matching character strings inside unrelated words.
-- Current project description: approximately 509 entries.
+- Current project description: 509 entries.
 
 ## Version 6.0 — Adjectives, comparison, and final renames
 
