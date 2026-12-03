@@ -6,9 +6,9 @@ Ros is a constructed language created by the repository owner. This repository i
 
 ## Current status
 
-**Version 7.0 is the current authority and supersedes all earlier editions.** The supplied category headings total 509 category entries. The audited consolidated inventory contains 477 single-word spellings plus two multiword phrases; cross-listing and category-count inconsistencies account for the difference.
+**Version 7.0 is the current authority and supersedes all earlier editions.** The supplied category headings total 509 category entries. The audited consolidated inventory contains 479 single-word spellings plus three multiword phrases; cross-listing and category-count inconsistencies account for the difference.
 
-- 479 audited lexical forms: 477 single-word spellings and two multiword prepositional phrases. Derived plural pronouns are excluded.
+- 482 audited lexical forms: 479 single-word spellings and three multiword phrases (two prepositional phrases and `fa mo`). Derived plural pronouns are excluded.
 - Defined sound inventory and syllable structure.
 - Core rules for word order, plurality, possession, tense, negation, questions, adjective placement, comparison, and numerals.
 - Lessons 1–3: greetings, tense and plurals, commands, questions, and comparisons.
