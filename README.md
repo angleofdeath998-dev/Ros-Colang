@@ -6,7 +6,7 @@ Ros is a constructed language created by the repository owner. This repository i
 
 ## Current status
 
-- Approximately 509 current vocabulary entries.
+- 509 current base vocabulary entries (derived plural pronouns are excluded).
 - Defined sound inventory and syllable structure.
 - Core rules for word order, plurality, possession, tense, negation, questions, adjective placement, comparison, and numerals.
 - Lessons 1–3: greetings, tense and plurals, commands, questions, and comparisons.
