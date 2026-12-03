@@ -59,7 +59,7 @@ In a phrase, the adjective follows the noun: `domo gura`. As a predicate, keep `
 
 Examples:
 - More than: `Li be ma gura da mi.`
-- Less than: `Li be me gura da mi.` (He is smaller than me).
+- Less than: `Li be me gura da mi.` (He is less big than me).
 - As…as: `Li be gura kuma mi.`
 - Superlative: `be + ma + adjective + da tota`: `Ni buku be ma bon da tota.`
 
