@@ -9,7 +9,7 @@ Learn to greet someone, say your name, describe a feeling, negate a statement, a
 ### Rules
 
 - Word order is subject–verb–object.
-- **be** links a subject to a name, noun, adjective, or feeling.
+- **be** links a subject to a noun, an adjective, a name, or a feeling.
 - **no** goes before the verb to negate it.
 - **ka** at the start turns a sentence into a yes/no question.
 - Question words stay where the answer would go.
@@ -38,8 +38,6 @@ Learn to greet someone, say your name, describe a feeling, negate a statement, a
 1. **Mi no be feli.**
 2. **Ka tu be feli?**
 3. **Mi nami be ___.**
-
-Lesson 1 is unchanged in the latest creator update.
 
 
 ## Lesson 2 — Tense, “have,” and plurals
