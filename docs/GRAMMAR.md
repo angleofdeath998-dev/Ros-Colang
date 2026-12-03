@@ -63,25 +63,35 @@ Examples: `Tu nami be sa?` — What is your name?; `Po sa tu no wan kan?` — Wh
 - A negative command uses **no** before the bare verb: `No go!` (Don't go!).
 - **ye** before the verb means “let's”: `Ye kan!` (Let's eat!).
 
+## Verb chains
+
+**kapu** (can), **deba** (must), and **wan** (want) take a verb directly after them:
+- `Mi kapu go.` — I can go.
+- `Mi deba kan.` — I must eat.
+- `Mi wan ven.` — I want to come.
+- `Mi pa wan go.` — I wanted to go.
+
 ## 6. Plural formation
 
 Only **nouns** and **personal pronouns** take plural marking.
 
-- Personal pronouns: `mi → min`, `tu → tun`, `li → lin`.
+- Personal pronouns add **-n**: `mi → min`, `tu → tun`, `li → lin`.
+- Nouns not ending in **n** add **-n**: `babi → babin`.
+- Nouns ending in **n** add **-in**: `nin → ninin`.
 - Nouns not ending in **n** add **-n**: `babi → babin`. After a numeral, the noun remains singular: `dua babi`.
 - Nouns ending in **n** add **-in**: `nin → ninin`.
 
 Verbs, prepositions, and demonstratives never take the plural suffix. **ni** (this) and **na** (that) remain singular.
 
-Use **mula** (many) or **tota** (all) for quantity when needed.
+Quantifiers go before the noun, and the noun remains singular: **dube** (some/any), **kada** (each), **nehi** (none), **tota** (all/every), **mula** (many).
+
+Examples: `Dube nin ven.` — Some people come. `Nehi nin be hi.` — Nobody is here. `Mula nin be hi.` — Many people are here.
 
 After a number, the noun remains singular: **dua babi** (two children).
 
 ## 7. Indefinite quantity word: dube
 
-**dube** means “some” or “any” and appears immediately before a **singular noun**. It does not make the noun plural.
-
-Example: `Dube nin ven.` — Some person comes.
+**dube** means “some” or “any” and appears before a **singular noun**. It does not make the noun plural.
 
 ## 8. Possession
 
@@ -101,13 +111,14 @@ As a predicate, **be** remains:
 
 ## 10. Comparison
 
-The comparison pattern uses **be**:
+Comparisons use **be**:
 - `Li be ma gura da mi.` — He is bigger than me.
+- `Li be gura kuma mi.` — He is as big as me.
 
 Comparison patterns:
-- **ma + adjective + da** — more … than
-- **me + adjective + da** — less … than
-- **adjective + kuma** — as … as (as in `Li be gura kuma mi.`)
+- **be + ma + adjective + da** — more … than
+- **be + me + adjective + da** — less … than
+- **be + adjective + kuma** — as … as
 - **ma + adjective + da tota** — the most / adjective-est (literally, “more … than all”), as in `Ni buku be ma bon da tota.` — This book is the best.
 
 ## 11. Gender, articles, and copula
@@ -138,27 +149,53 @@ Additional number words:
 - **mili** — 1000
 - **hafu** — half
 
+Number formation:
+- Teens: **deka + digit** (`deka uni` = 11).
+- Tens: **digit + deka** (`dua deka` = 20); append a unit for numbers such as 21 (`dua deka uni`).
+- Hundreds: **digit + kenta** (`dua kenta` = 200).
+- Combine from largest to smallest: `tiga kenta pano deka` = 350.
+- Order matters: `deka dua` = 12, while `dua deka` = 20.
+
 A noun after a numeral remains singular: `dua babi`.
 
-## 13. Final official vocabulary changes
+## 13. Prepositions
+
+| Ros | Meaning |
+|---|---|
+| en | in / at |
+| su | on |
+| de | of |
+| ko | with |
+| te | to |
+| da | from / than |
+| bepu | by |
+| atu | after |
+| fore | before |
+| gewi | through |
+| rudo | around |
+| ewa | over |
+| te indo | into (phrase) |
+| da afu | out of (phrase) |
+
+## 14. Final official vocabulary changes
 
 | English | Official Ros form | Status |
 |---|---|---|
 | news | tidi | replaces `nuwe` |
 | meaning | wiso | replaces earlier candidate `sensa` / proposed `mena` |
-| morning | aba | replaces `mati`; proposed `dawa` not adopted |
+| morning | hiru | replaces `mati` and `aba` |
 | paper | rimu | replaces `kami`; proposed `papi` not adopted |
 | kill | fa mo | phrase; `mata` retired |
 | around | rudo | official replacement |
-| over | kiba | official replacement |
+| over | ewa | replaces `ewa` |
 | none | nehi | official replacement |
 
 Light distinction:
 - **liwe** — light in weight
 - **lumi** — light in brightness
 
-The forms **wiso**, **aba**, and **rimu** are final decisions. The alternatives **mena**, **dawa**, and **papi** are not official.
+The forms **tidi**, **wiso**, **hiru**, and **rimu** are current official forms.
 
-## 14. Notes and unresolved details
+## 15. Notes and unresolved details
 
 The examples are preserved as supplied. Any grammatical issue not explicitly defined by the creator should remain an open question rather than being silently resolved.
