@@ -52,9 +52,18 @@ Question words:
 - **wen** — when
 - **ho** — how
 
-Example: `Tu nami be sa?` — What is your name?
+Examples: `Tu nami be sa?` — What is your name?; `Po sa tu no wan kan?` — Why don't you want to eat?
 
-## 5. Plural formation
+**po sa** means “why” (literally, “for what”).
+
+## 5. Commands and suggestions
+
+- Commands use a bare verb without an expressed subject: `Ven hi!` (Come here!).
+- Add **pele** for “please”: `Gi mi aku, pele.`
+- A negative command uses **no** before the bare verb: `No go!` (Don't go!).
+- **ye** before the verb means “let's”: `Ye kan!` (Let's eat!).
+
+## 6. Plural formation
 
 Only **nouns** and **personal pronouns** take plural marking.
 
@@ -68,19 +77,19 @@ Use **mula** (many) or **tota** (all) for quantity when needed.
 
 After a number, the noun remains singular: **dua babi** (two children).
 
-## 6. Indefinite quantity word: dube
+## 7. Indefinite quantity word: dube
 
 **dube** means “some” or “any” and appears immediately before a **singular noun**. It does not make the noun plural.
 
 Example: `Dube nin ven.` — Some person comes.
 
-## 7. Possession
+## 8. Possession
 
 The owner comes first, with no possessive particle:
 - `mi domo` — my house
 - `amiko nami` — the friend's name
 
-## 8. Adjectives
+## 9. Adjectives
 
 In a noun phrase, the adjective follows the noun:
 - `domo gura` — a big house
@@ -90,18 +99,24 @@ As a predicate, **be** remains:
 - `Li be taka.` — He is tall.
 - `Mi domo be gura.` — My house is big.
 
-## 9. Comparison
+## 10. Comparison
 
 The comparison pattern uses **be**:
 - `Li be ma gura da mi.` — He is bigger than me.
 
-## 10. Gender, articles, and copula
+Comparison patterns:
+- **ma + adjective + da** — more … than
+- **me + adjective + da** — less … than
+- **adjective + kuma** — as … as (as in `Li be gura kuma mi.`)
+- **ma + adjective + da tota** — the most / adjective-est (literally, “more … than all”), as in `Ni buku be ma bon da tota.` — This book is the best.
+
+## 11. Gender, articles, and copula
 
 - There is no grammatical gender.
 - There are no articles.
 - **be** links a subject to a name or a feeling and is also used in predicate adjective statements.
 
-## 11. Numbers
+## 12. Numbers
 
 The first ten numbers:
 | Ros | Number |
@@ -125,7 +140,7 @@ Additional number words:
 
 A noun after a numeral remains singular: `dua babi`.
 
-## 12. Final official vocabulary changes
+## 13. Final official vocabulary changes
 
 | English | Official Ros form | Status |
 |---|---|---|
@@ -144,6 +159,6 @@ Light distinction:
 
 The forms **wiso**, **aba**, and **rimu** are final decisions. The alternatives **mena**, **dawa**, and **papi** are not official.
 
-## 13. Notes and unresolved details
+## 14. Notes and unresolved details
 
 The examples are preserved as supplied. Any grammatical issue not explicitly defined by the creator should remain an open question rather than being silently resolved.
