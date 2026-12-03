@@ -82,7 +82,7 @@ Only **nouns** and **personal pronouns** take plural marking.
 
 Verbs, prepositions, and demonstratives never take the plural suffix. **ni** (this) and **na** (that) remain singular.
 
-Quantifiers go before the noun, and the noun remains singular: **dube** (some/any), **kada** (each), **nehi** (none), **tota** (all/every), **mula** (many).
+Quantifiers go before the noun, and the noun remains singular: **dube** (some/any), **kada** (each), **nehi** (none), **tota** (all/every), **mula** (many). Both **mula** and **tota** are quantifiers only, not adjectives: `mula nin`, `tota nin`; never `nin mula` or `nin tota`.
 
 Examples: `Dube nin ven.` — Some people come. `Nehi nin be hi.` — Nobody is here. `Mula nin be hi.` — Many people are here.
 
@@ -118,15 +118,22 @@ Comparison patterns:
 - **be + ma + adjective + da** — more … than
 - **be + me + adjective + da** — less … than
 - **be + adjective + kuma** — as … as
-- **ma + adjective + da tota** — the most / adjective-est (literally, “more … than all”), as in `Ni buku be ma bon da tota.` — This book is the best.
+- **be + ma + adjective + da tota** — the most / adjective-est (literally, “more … than all”), as in `Ni buku be ma bon da tota.` — This book is the best.
 
-## 11. Gender, articles, and copula
+## 11. Feeling nouns and feeling adjectives
+
+The former mixed feelings list is split by part of speech to avoid ambiguity with owner-first possession.
+
+- Feeling nouns: **goso** (joy), **doli** (pain), **hune** (hunger), **sede** (thirst), **pudo** (shame), **obo** (pride), **fida** (trust), **sope** (surprise). Use **ha**: `Mi ha hune.` (I am hungry.) `Li ha goso.` (She is joyful.)
+- Feeling adjectives: **sadi** (sad), **iga** (angry). Use **be**: `Mi be sadi.` (I am sad.) `Li be iga.` (He is angry.)
+
+## 12. Gender, articles, and copula
 
 - There is no grammatical gender.
 - There are no articles.
 - **be** links a subject to a name or a feeling and is also used in predicate adjective statements.
 
-## 12. Numbers
+## 13. Numbers
 
 The first ten numbers:
 | Ros | Number |
@@ -157,7 +164,7 @@ Number formation:
 
 A noun after a numeral remains singular: `dua babi`.
 
-## 13. Prepositions
+## 14. Prepositions
 
 | Ros | Meaning |
 |---|---|
@@ -176,7 +183,7 @@ A noun after a numeral remains singular: `dua babi`.
 | te indo | into (phrase) |
 | da afu | out of (phrase) |
 
-## 14. Final official vocabulary changes
+## 15. Final official vocabulary changes
 
 | English | Official Ros form | Status |
 |---|---|---|
@@ -195,6 +202,6 @@ Light distinction:
 
 The forms **tidi**, **wiso**, **hiru**, and **rimu** are current official forms.
 
-## 15. Notes and unresolved details
+## 16. Notes and unresolved details
 
 The examples are preserved as supplied. Any grammatical issue not explicitly defined by the creator should remain an open question rather than being silently resolved.
