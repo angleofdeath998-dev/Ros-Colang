@@ -1,4 +1,6 @@
-# Ros Colang — Sound System and Grammar
+# ROS — Official Language Guide, Version 7.0
+
+This edition supersedes every earlier version. Where older notes conflict with this guide, Version 7.0 wins.
 
 This document records the current canonical rules. It supersedes conflicting descriptions in earlier drafts and lessons.
 
@@ -20,7 +22,7 @@ Stress falls on the **second-to-last syllable** (penultimate stress).
 
 **Ros** is the one stated exception.
 
-The present tense has no tense particle. Time expressions such as **ayi** (yesterday), **hodi** (today), and **mana** (tomorrow) may be placed at the beginning of the sentence.
+The present tense has no tense particle. Time words go at the beginning of the sentence: `Ayi mi pa lo amiko.`
 
 ## 2. Basic word order
 
@@ -131,7 +133,7 @@ The former mixed feelings list is split by part of speech to avoid ambiguity wit
 
 - There is no grammatical gender.
 - There are no articles.
-- **be** links a subject to a name or a feeling and is also used in predicate adjective statements.
+- **be** links a subject to a noun or an adjective: `Li be sensi.` / `Mi be feli.`
 
 ## 13. Numbers
 
@@ -180,6 +182,11 @@ A noun after a numeral remains singular: `dua babi`.
 | gewi | through |
 | rudo | around |
 | ewa | over |
+| sin | without |
+| po | for |
+| sobe | about |
+| baho | under |
+| enti | between |
 | te indo | into (phrase) |
 | da afu | out of (phrase) |
 
@@ -205,3 +212,15 @@ The forms **tidi**, **wiso**, **hiru**, and **rimu** are current official forms.
 ## 16. Notes and unresolved details
 
 The examples are preserved as supplied. Any grammatical issue not explicitly defined by the creator should remain an open question rather than being silently resolved.
+
+
+## 17. Version 7.0 vocabulary distinctions
+
+- `liwe` means light in weight; `lumi` means light in brightness.
+- “Kill” is expressed by the phrase `fa mo`; the single word `mata` is retired.
+- Retired standalone forms: `sensa`, `nuwe`, `mati`, `kami`, `mata`.
+- Current renames: `tidi` (news), `wiso` (meaning), `hiru` (morning), `rimu` (paper), `ewa` (over), `pemu` (allow), `guyo` (help), `tawo` (hair), `yade` (weak), `yafi` (arm), `dumi` (grass), `kemu` (seed), `fepo` (decide), `tapu` (stop).
+
+## 18. Edition count
+
+The category counts supplied for Version 7.0 sum to **509**. Some grammatical forms are listed in more than one category; derived plural pronouns `min`, `tun`, and `lin` are not additional base entries.
