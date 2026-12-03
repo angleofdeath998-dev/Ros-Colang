@@ -1,12 +1,12 @@
 # ROS Version 8.0 — Integrated Expanded Working Guide
 
-> **Status:** Working specification. Version 7.1 remains the authoritative published guide until Version 8.0 is reviewed, validated, and formally adopted.
+> **Status:** Version 8.0 is the active and approved ROS standard. Version 7.1 is retained as the historical foundation and source record.
 >
-> **Scope:** This file records the approved Version 8.0 design decisions with explanations, use cases, construction patterns, and examples. The original Version 7.1 grammar and lexicon remain the foundation. Counterfactual conditionals are deliberately deferred.
+> **Scope:** This file records the approved Version 8.0 design decisions with explanations, use cases, construction patterns, and examples. The original Version 7.1 grammar and lexicon remain the foundation. Counterfactual conditionals are defined in this guide under the approved `vu` construction.
 
 ## How to use this guide
 
-Rules identified as **V7.1 foundation** already exist in the official Version 7.1 guide. Rules identified as **V8.0 extension** are approved additions to the working specification. Examples preferentially use V7.1 vocabulary; proposed new forms are identified as such and must be entered in the V8.0 lexicon before final publication.
+Rules identified as **V7.1 foundation** already exist in the official Version 7.1 guide. Rules identified as **V8.0 extension** are approved additions to the working specification. Examples preferentially use V7.1 vocabulary; new forms approved for V8.0 are included in the V8.0 lexicon.
 
 ## 1. Word classes and lexical records — Decision 1
 
@@ -96,7 +96,7 @@ Use `wen` for a time noun and `ho` for a manner/way noun. These uses are accepte
 
 `Dia wen mi pa ven.` — The day when I came.
 
-The manner-marker rule is defined, but a natural example requires a registered ROS noun meaning “way/manner.” No unregistered placeholder is presented as a ROS word. Until such a noun is selected or coined, treat the manner pattern as a grammatical template only.
+The approved noun `wayo` means “way/manner” and supplies a natural manner-relative construction: `Wayo ho li fa ni be bon.` — The way he does this is good.
 
 ### 3.4 Multiple roles, nesting, compounds, and possessors
 
@@ -197,7 +197,7 @@ Conjunctions may join independent or subordinate clauses. A subordinate clause m
 
 Use `nava` to emphasize an action in progress. Compare `Mi kan` (“I eat”) and `Mi nava kan` (“I am eating”).
 
-**Lexicon note:** `nava` is not in the V7.1 active lexicon. Register it in the V8.0 lexicon as an aspect particle (PART) before final adoption.
+**Lexicon note:** `nava` is an approved V8.0 progressive aspect particle (PART).
 
 ### 6.2 Progressive negation: explicit particle order
 
@@ -255,7 +255,7 @@ Use existing `o` inside the ordinary `ka` question.
 
 The first emphasizes the subject; the second emphasizes the predicate/action. Keep tense immediately before the lexical verb (`pa lo`).
 
-**Lexicon note:** `yama` is not in the V7.1 active lexicon. Register it as an emphasis particle (PART) and test placement with noun phrases, objects, and predicates before adoption.
+**Lexicon note:** `yama` is an approved V8.0 emphasis particle (PART).
 
 ## 8. Negation, demonstrative distance, reference, punctuation, and word creation — Decisions 37–42
 
@@ -350,10 +350,10 @@ When composing or reviewing a V8.0 sentence:
 | Relative clauses | Core placement rules defined; complex nesting and multiple-role examples need readability testing. |
 | Negative expressions | `no` remains the sole negative marker; exact compositional templates for nobody/nothing/nowhere remain open. |
 | Compound morphology | Rule defined; test real compounds, especially heads ending in `n`. |
-| Counterfactual conditionals | **Deferred.** No construction is defined in this edition. |
-| Official publication | V7.1 remains authoritative until V8.0 is reviewed, validated, and formally adopted. |
+| Counterfactual conditionals | Approved: `se` introduces the condition; `vu` marks counterfactuality in each clause. |
+| Version status | V8.0 is active; V7.1 remains as historical foundation. |
 
-This is a complete working implementation of the approved design decisions, not a claim that every edge case has passed validation. Areas that still need testing are explicitly identified rather than treated as settled.
+This is the active V8.0 specification. It defines the approved grammar and lexicon additions; open edge-case validation is explicitly identified rather than treated as settled.
 
 ## V8.0 spelling corrections
 
@@ -366,4 +366,43 @@ Use `sugi` and `unba` in new V8.0 working material. The previous spellings are h
 
 ## Source authority
 
-The original ROS Version 7.1 Corrected Complete Guide remains the governing source for the existing sound system, grammar, lessons, and 512-form active lexicon. This V8.0 file is an extension and should be read alongside that source.
+The original ROS Version 7.1 Corrected Complete Guide is retained as a historical source. Where V8.0 explicitly changes or extends the inherited system, this V8.0 guide and lexicon take precedence.
+
+
+## 11. Counterfactual conditionals — approved `vu` construction
+
+`vu` marks counterfactual or irrealis meaning. It follows an optional tense particle and precedes negation, progressive aspect, and the lexical verb.
+
+**Order:** `(pa/fu) + vu + no + nava + lexical verb`. Tense is optional.
+
+`Se mi vu ha dina, mi vu bu domo.` — If I had money, I would buy a house.  
+`Se tu pa vu ven, mi pa vu lo tu.` — If you had come, I would have seen you.  
+`Mi pa vu no lo tu.` — I would not have seen you.
+
+The conditional marker `se` introduces the condition. Counterfactual marking is expressed independently in each clause. Ordinary open or future-possible conditionals continue to use `se` without `vu`.
+
+## 12. Sentence-initial adverbs
+
+Sentence-level adverbs may appear before the subject. When a sentence adverb and a time expression are both present, use sentence adverb + time expression + subject as the default order.
+
+`Denu mi fu lo tu.` — I will see you again.  
+`Yete li be hi.` — He is still here.
+
+## 13. Place and manner nouns
+
+`pare` means “place” [noun]; `wayo` means “way/manner” [noun]. They enable natural place and manner relative clauses:
+
+`Pare we mi wi be hi.` — The place where I live is here.  
+`Wayo ho li fa ni be bon.` — The way he does this is good.  
+`Mi wan go te dube pare.` — I want to go somewhere.
+
+## 14. Reciprocal and reflexive pronouns
+
+`mutu` means “each other” [reciprocal pronoun]. `oti` means “self” [reflexive pronoun]. Neither takes the personal-pronoun plural suffix.
+
+`Li lo oti.` — He sees himself.  
+`Lin lo mutu.` — They see each other.
+
+## 15. Version 8.0 Batch 1 vocabulary
+
+The 53 approved entries are recorded in [the active V8.0 lexicon](VOCABULARY.md). The V8.0 inventory combines the inherited 512-form foundation with these 53 additions for a total of 565 lexical forms, including the three inherited multiword phrases.
