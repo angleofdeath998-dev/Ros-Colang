@@ -4,7 +4,7 @@ Version 7.1 is the authority and supersedes every earlier edition.
 
 ## Count reconciliation
 
-Version 7.1 restores the complete **Nouns (30)** category omitted from Version 7.0. The active inventory contains **512 lexical forms**: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`). Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries. Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
+Version 7.1 restores the complete **Nouns (30)** category omitted from Version 7.0. The active inventory contains **512 lexical forms**: 509 single-word entries and three multiword phrases (`te indo`, `da afu`, and `fa mo`). Derived plural pronouns `min`, `tun`, and `lin` are grammatical forms, not separate entries.
 
 ## Restored Nouns (30)
 
