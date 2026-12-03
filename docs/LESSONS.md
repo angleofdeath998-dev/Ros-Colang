@@ -107,7 +107,7 @@ Learn to give commands, make requests, suggest shared actions, ask different kin
 - Comparisons use **be**: `Li be ma gura da mi.` and `Li be gura kuma mi.`
 - **ma + adjective + da** means “more … than”; **me + adjective + da** means “less … than”.
 - **kuma** means “as … as”.
-- The superlative uses **ma + adjective + da tota** (“more … than all”).
+- The superlative uses **be + ma + adjective + da tota** (“more … than all”).
 
 ### Verb chains
 
