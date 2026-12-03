@@ -53,7 +53,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | afu | outside |
 | aku | water |
 | ale | street |
-| allow | pemu |
 | ama | love |
 | amiko | friend |
 | ani | animal |
@@ -61,7 +60,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | apu | app |
 | ari | air |
 | ariba | arrive |
-| arm | yafi |
 | asu | sour |
 | ati | art |
 | atu | after |
@@ -113,7 +111,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | dato | data |
 | de | of |
 | deba | must |
-| decide | fepo |
 | dedo | finger |
 | deka | 10 |
 | dena | tooth |
@@ -134,7 +131,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | dowa | door |
 | dua | 2 |
 | dube | some / any |
-| Dube nin ven. | Some people come. |
 | dumi | grass |
 | dun | sleep |
 | duro | hard |
@@ -181,7 +177,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | gobe | government |
 | gomu | heavy |
 | goso | joy |
-| grass | dumi |
 | guda | keep |
 | gupu | group |
 | gura | big |
@@ -189,14 +184,12 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | ha | have |
 | habu | talk |
 | hafu | half |
-| hair | tawo |
 | hali | breathe |
 | hama | beach |
 | hana | flower |
 | hani | honey |
 | hati | hat |
 | hawa | laugh |
-| help | guyo |
 | hemi | shirt |
 | hena | fix |
 | hi | here |
@@ -283,8 +276,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | leon | lion |
 | leti | milk |
 | li | he / she / it |
-| Li be iga. | He is angry. |
-| Li ha goso. | She is joyful. |
 | liba | freedom |
 | liko | link |
 | lindi | beautiful |
@@ -309,8 +300,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | masin | machine |
 | mate | partner |
 | me | less |
-| meaning | wiso |
-| Meaning | Current form |
 | medi | doctor |
 | meka | shop |
 | meko | important |
@@ -321,8 +310,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | mesa | table |
 | mese | month |
 | mi | I |
-| Mi be sadi. | I am sad. |
-| Mi ha hune. | I am hungry. |
 | mida | center |
 | mili | 1000 |
 | mimo | remember |
@@ -333,13 +320,11 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | mo | die |
 | mono | monkey |
 | monti | mountain |
-| morning | hiru |
 | moti | show |
 | moto | engine |
 | mu | very |
 | mubi | move |
 | mula | many |
-| Mula nin be hi. | Many people are here. |
 | mundo | world |
 | muro | wall |
 | musi | music |
@@ -351,10 +336,8 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | nawi | understand |
 | ne | need |
 | nehi | none |
-| Nehi nin be hi. | Nobody is here. |
 | nesa | necessary |
 | neto | internet |
-| news | tidi |
 | ni | this |
 | nibe | snow |
 | nigu | black |
@@ -383,7 +366,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | oso | bear |
 | ota | other |
 | oto | 8 |
-| over | ewa |
 | owe | west |
 | owo | egg |
 | pado | foot |
@@ -392,7 +374,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | pani | bread |
 | pano | 5 |
 | papa | father |
-| paper | rimu |
 | pasi | peace |
 | pasu | password |
 | pati | road |
@@ -440,7 +421,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | riyo | river |
 | ro | close |
 | robo | robot |
-| Ros | English |
 | rota | stone |
 | ru | run |
 | rubi | red |
@@ -461,7 +441,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | sawa | save |
 | se | if |
 | sede | thirst |
-| seed | kemu |
 | segu | safe |
 | seka | search |
 | seki | 6 |
@@ -491,7 +470,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | soni | sound |
 | sope | surprise |
 | sori | sorry |
-| stop | tapu |
 | su | on |
 | suba | rise |
 | sudi | south |
@@ -539,7 +517,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | tori | bird |
 | toru | return |
 | tota | all / every |
-| Tota nin ven. | All people come. |
 | tu | you |
 | tuli | trip |
 | tuwa | answer |
@@ -554,7 +531,6 @@ This is the active, deduplicated list. Each spelling appears once. Retired forms
 | wan | want |
 | wasa | wash |
 | we | where |
-| weak | yade |
 | weda | vegetable |
 | wen | when |
 | weno | wind |
